@@ -1125,3 +1125,17 @@
   overflow-y: hidden;
   padding: 0.3rem 0.2rem;
 }
+
+/* Boutons de l'accueil avec une ligne d'explication sous le libellé. */
+.btn--mode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.btn__hint {
+  font-size: 0.8rem;
+  font-weight: 400;
+  opacity: 0.8;
+}

@@ -255,7 +255,10 @@ export function App() {
       default:
         return (
           <HomeScreen
-            onNewGame={() => setScreen('themes')}
+            onNewGame={(mode) => {
+              setSetup((current) => ({ ...current, mode }));
+              setScreen('themes');
+            }}
             onRules={() => setScreen('rules')}
             onResume={saved ? resume : undefined}
             resumeInfo={saved ? resumeLabel(saved.game, saved.savedAt) : undefined}

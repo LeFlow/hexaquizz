@@ -339,6 +339,16 @@ function playCoop(correct: boolean) {
 }
 
 describe('mode coopératif', () => {
+  it('se lance directement depuis le bouton « Partie coopérative » de l’accueil', () => {
+    clickText(t.home.coopGame);
+    clickText(t.themes.continue);
+    expect(heading()).toBe(t.setup.title);
+    expect(root.querySelector<HTMLInputElement>('input[name=mode][value=coop]')!.checked).toBe(
+      true,
+    );
+    expect(root.textContent).toContain(t.coop.level);
+  });
+
   it('se choisit sur les réglages et accepte une équipe d’un seul joueur', () => {
     goToSetup();
     chooseCoop();

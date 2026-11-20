@@ -18,6 +18,9 @@ export const t = {
     tagline: GAME.tagline,
     menu: 'Menu principal',
     newGame: 'Nouvelle partie',
+    newGameHint: 'Chacun pour soi, de 2 à 6 joueurs',
+    coopGame: 'Partie coopérative',
+    coopGameHint: "Toute l'équipe contre l'adversaire, de 1 à 6 joueurs",
     resume: 'Reprendre la partie',
     resumeInfo: (players: string, theme: string, date: string) =>
       `${players} · ${theme} · sauvegardée le ${date}`,
