@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitest/config';
 import preact from '@preact/preset-vite';
-import { GAME } from './src/config';
+import { GAME } from './src/config.ts';
 
 export default defineConfig({
   // Chemins relatifs : le build fonctionne sur GitHub Pages ou tout hébergeur statique.
