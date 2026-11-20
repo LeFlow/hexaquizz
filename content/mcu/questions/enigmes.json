@@ -949,5 +949,569 @@
     "answer": "Captain America: Civil War",
     "explanation": "L'équipe de Steve et celle de Tony s'affrontent à Leipzig-Halle.",
     "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0567",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé quand le dieu arrogant se fait fracasser contre le sol comme une poupée de chiffon par le géant vert. »",
+    "choices": ["Avengers", "Avengers : L'Ère d'Ultron", "Thor: Ragnarok", "L'Incroyable Hulk"],
+    "answer": "Avengers",
+    "explanation": "Hulk malmène Loki dans la tour Stark pendant la bataille de New York.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0568",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Restez bien après le générique : les héros, épuisés après la grosse baston, mangent des chawarmas en silence. »",
+    "choices": [
+      "Avengers",
+      "Avengers : L'Ère d'Ultron",
+      "Avengers: Endgame",
+      "Captain America: Civil War"
+    ],
+    "answer": "Avengers",
+    "explanation": "Tony avait proposé d'aller goûter un restaurant de chawarmas après la bataille.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0569",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le dieu se fait raser la tête de force par un petit vieux aux mains qui tremblent. »",
+    "choices": [
+      "Thor: Ragnarok",
+      "Thor : Le Monde des ténèbres",
+      "Thor: Love and Thunder",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Sur Sakaar, Thor se fait couper les cheveux avant ses combats de gladiateur ; c'est un caméo de Stan Lee.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0570",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai pleuré quand l'arbre qui ne sait dire que trois mots entoure ses amis de ses branches pour les protéger du crash. »",
+    "choices": [
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "Groot se sacrifie quand le vaisseau de Ronan s'écrase sur Xandar.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0571",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La meilleure scène d'ouverture : pendant que l'équipe affronte un monstre géant, un bébé arbre danse tranquillement au premier plan. »",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 2",
+    "explanation": "Bébé Groot danse sur la musique pendant le combat contre l'Abilisk.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0572",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé quand l'équipe enfile des combinaisons spatiales colorées pour infiltrer une base entièrement faite de chair… afin de sauver son pote raton laveur. »",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie",
+      "The Marvels"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 3",
+    "explanation": "Les Gardiens s'infiltrent chez Orgocorp pour trouver de quoi sauver Rocket.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0573",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai pleuré quand le jeune héros dit au milliardaire qu'il ne se sent pas bien… avant de partir en poussière dans ses bras. »",
+    "choices": [
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Spider-Man: Far From Home",
+      "Spider-Man: No Way Home"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "Peter Parker disparaît sur Titan, dans les bras de Tony Stark.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0574",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Mon passage préféré : le dieu du tonnerre, avec du ventre et une longue barbe, passe ses journées à jouer aux jeux vidéo avec ses potes. »",
+    "choices": [
+      "Avengers: Endgame",
+      "Thor: Love and Thunder",
+      "Thor: Ragnarok",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "Cinq ans après le claquement, Thor s'est laissé aller au Nouvel Asgard.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0575",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai hurlé quand des dizaines de portails s'ouvrent et que tous les héros disparus débarquent pour la bataille finale. »",
+    "choices": [
+      "Avengers: Endgame",
+      "Avengers: Infinity War",
+      "Avengers",
+      "Spider-Man: No Way Home"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "Doctor Strange et les sorciers ramènent tous les héros sur le champ de bataille.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0576",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé quand le héros, coincé, déclenche la “fête” : des dizaines d'armures pilotées à distance débarquent en pleine nuit. »",
+    "choices": ["Iron Man 3", "Iron Man 2", "Avengers : L'Ère d'Ultron", "Iron Man"],
+    "answer": "Iron Man 3",
+    "explanation": "Pour la bataille finale, Tony fait venir toutes ses armures sur le port.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0577",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, ivre dans son armure à sa propre fête d'anniversaire, finit par se battre contre son meilleur ami. »",
+    "choices": ["Iron Man 2", "Iron Man 3", "Iron Man", "Captain America: Civil War"],
+    "answer": "Iron Man 2",
+    "explanation": "Rhodey enfile une autre armure pour arrêter Tony, ce qui donnera War Machine.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0578",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré la scène de l'ascenseur où le héros se retrouve coincé avec une dizaine de faux collègues armés jusqu'aux dents. »",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Captain America: Civil War",
+      "Avengers",
+      "Black Widow"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "Les agents d'HYDRA infiltrés tentent de neutraliser Steve dans l'ascenseur du Triskelion.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0579",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où le héros, devenu costaud, fait d'abord des spectacles en collants sur scène pour vendre des bons de guerre. »",
+    "choices": [
+      "Captain America: First Avenger",
+      "Captain America : Le Soldat de l'hiver",
+      "Falcon et le Soldat de l'hiver",
+      "Captain America: Civil War"
+    ],
+    "answer": "Captain America: First Avenger",
+    "explanation": "Avant d'aller au front, Steve est utilisé comme mascotte pour la propagande.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0580",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où la bataille finale saute d'un monde à l'autre à travers des portails… et où le héros accroche son marteau à un portemanteau. »",
+    "choices": ["Thor : Le Monde des ténèbres", "Thor", "Thor: Ragnarok", "Doctor Strange"],
+    "answer": "Thor : Le Monde des ténèbres",
+    "explanation": "Pendant la Convergence, le combat contre Malekith traverse les royaumes ; chez Jane, Mjolnir finit sur le portemanteau.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0581",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le chirurgien arrogant essaie de faire rire le bibliothécaire impassible en lui parlant de Beyoncé. »",
+    "choices": [
+      "Doctor Strange",
+      "Doctor Strange in the Multiverse of Madness",
+      "Spider-Man: No Way Home",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Doctor Strange",
+    "explanation": "Wong ne réagit pas à l'humour de Strange à Kamar-Taj.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0582",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai kiffé quand le petit cambrioleur s'introduit dans le QG des Avengers et se bat contre l'un d'eux, qui ne le voit même pas. »",
+    "choices": [
+      "Ant-Man",
+      "Ant-Man et la Guêpe",
+      "Captain America: Civil War",
+      "Avengers: Endgame"
+    ],
+    "answer": "Ant-Man",
+    "explanation": "Scott Lang affronte Sam Wilson pour récupérer un appareil dans le complexe des Avengers.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0583",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros boit une potion, se fait enterrer dans le sable rouge et se réveille dans une savane violette pour parler à son père. »",
+    "choices": [
+      "Black Panther",
+      "Black Panther: Wakanda Forever",
+      "Captain America: Civil War",
+      "Doctor Strange"
+    ],
+    "answer": "Black Panther",
+    "explanation": "L'herbe en forme de cœur permet au roi de rejoindre le plan ancestral.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0584",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où un ado, en voyage scolaire en Europe, se fait piéger par un super-héros à cape verte… qui est en fait un ancien employé vexé. »",
+    "choices": [
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Spider-Man: No Way Home",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "Spider-Man: Far From Home",
+    "explanation": "Mysterio, ancien employé de Stark, met en scène de fausses menaces.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0585",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film qui commence alors que le monde entier vient d'apprendre l'identité secrète du héros, et que des gens hurlent sous ses fenêtres. »",
+    "choices": [
+      "Spider-Man: No Way Home",
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Captain America: Civil War"
+    ],
+    "answer": "Spider-Man: No Way Home",
+    "explanation": "Après la révélation de Mysterio, Peter, MJ et Ned voient leur vie bouleversée.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0586",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'héroïne découvre que ses pouvoirs étaient bridés depuis des années par un petit implant posé par ses chefs. »",
+    "choices": ["Captain Marvel", "The Marvels", "Black Widow", "Les Éternels"],
+    "answer": "Captain Marvel",
+    "explanation": "En retirant l'implant kree, Carol libère toute sa puissance.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0587",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où la nouvelle héroïne au marteau cherche désespérément une réplique classe à lancer avant chaque attaque. »",
+    "choices": ["Thor: Love and Thunder", "Thor: Ragnarok", "The Marvels", "Captain Marvel"],
+    "answer": "Thor: Love and Thunder",
+    "explanation": "Jane Foster essaie plusieurs formules d'action, avec plus ou moins de succès.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0588",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai fondu pour le chien très moche, langue pendante, qui devient la mascotte d'un mercenaire en costume rouge. »",
+    "choices": ["Deadpool & Wolverine", "Hawkeye", "Loki", "Les Gardiens de la Galaxie Vol. 3"],
+    "answer": "Deadpool & Wolverine",
+    "explanation": "Dogpool accompagne les variantes de Deadpool dans le Vide.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0589",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série qui commence par une fausse série policière où la sorcière se prend pour une inspectrice… avant de se réveiller. »",
+    "choices": ["Agatha All Along", "WandaVision", "Loki", "Miss Marvel"],
+    "answer": "Agatha All Along",
+    "explanation": "Agatha est d'abord prisonnière de l'illusion créée par Wanda à Westview.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0590",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré quand la voisine fouineuse révèle dans une chanson que c'était elle depuis le début ! »",
+    "choices": ["WandaVision", "Agatha All Along", "Loki", "Hawkeye"],
+    "answer": "WandaVision",
+    "explanation": "Agnes se dévoile comme Agatha Harkness, en musique.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0591",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où le héros et sa variante se retrouvent coincés sur une lune minière qui va être percutée par sa planète. »",
+    "choices": ["Loki", "WandaVision", "Les Éternels", "The Marvels"],
+    "answer": "Loki",
+    "explanation": "Sur Lamentis-1, Loki et Sylvie apprennent à se connaître… juste avant l'apocalypse.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0592",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La série où les héros assistent, consternés, à une comédie musicale sur Captain America qui chante la bataille de New York. »",
+    "choices": ["Hawkeye", "Falcon et le Soldat de l'hiver", "Miss Marvel", "WandaVision"],
+    "answer": "Hawkeye",
+    "explanation": "Clint Barton voit le spectacle « Rogers : The Musical » avec ses enfants.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0593",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La soirée où tous les héros essaient de soulever le marteau du dieu, sans jamais y arriver. »",
+    "choices": ["Avengers : L'Ère d'Ultron", "Avengers", "Thor", "Avengers: Endgame"],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "Pendant la fête à la tour des Avengers, Steve fait légèrement bouger Mjolnir.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0594",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, avec un costume en panne, se retrouve coincé à la taille d'un enfant… dans une école. »",
+    "choices": [
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Spider-Man: Homecoming"
+    ],
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "Le costume de Scott dysfonctionne pendant une mission ; il passe inaperçu parmi les élèves.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0595",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où un prince africain, après l'attentat qui a tué son père, traque un assassin en costume de félin. »",
+    "choices": [
+      "Captain America: Civil War",
+      "Black Panther",
+      "Black Panther: Wakanda Forever",
+      "Captain America : Le Soldat de l'hiver"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "T'Challa fait sa première apparition en Black Panther et poursuit Bucky.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0596",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le moment où le dieu du tonnerre est recueilli dans l'espace par une bande de marginaux… puis part forger une hache avec un raton laveur et un arbre ado accro aux jeux vidéo. »",
+    "choices": [
+      "Avengers: Infinity War",
+      "Thor: Ragnarok",
+      "Avengers: Endgame",
+      "Les Gardiens de la Galaxie Vol. 3"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "Thor, Rocket et Groot partent à Nidavellir forger Stormbreaker.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0597",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le grand méchant, pour obtenir un caillou magique, doit sacrifier la personne qu'il aime le plus au sommet d'une falaise. »",
+    "choices": [
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "Sur Vormir, Thanos sacrifie Gamora pour la Pierre de l'Âme.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0598",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où le héros, rongé par son passé d'assassin, tient une liste des gens à qui il doit demander pardon. »",
+    "choices": ["Falcon et le Soldat de l'hiver", "Hawkeye", "Loki", "Black Widow"],
+    "answer": "Falcon et le Soldat de l'hiver",
+    "explanation": "Bucky essaie de réparer ses torts, en suivant une thérapie.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0599",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où la sorcière, rongée par le chagrin, finit par faire s'effondrer une montagne sur elle pour détruire un livre maudit. »",
+    "choices": [
+      "Doctor Strange in the Multiverse of Madness",
+      "WandaVision",
+      "Agatha All Along",
+      "Doctor Strange"
+    ],
+    "answer": "Doctor Strange in the Multiverse of Madness",
+    "explanation": "Wanda détruit le mont Wundagore et toutes les copies du Darkhold.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0600",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'héroïne arrête un géant cosmique sortant de la Terre… en le transformant en statue. »",
+    "choices": [
+      "Les Éternels",
+      "Les 4 Fantastiques : Premiers pas",
+      "The Marvels",
+      "Captain Marvel"
+    ],
+    "answer": "Les Éternels",
+    "explanation": "Sersi, unie aux autres Éternels, change Tiamut en pierre.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0601",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où le méchant, qui tue des dieux, demande au final juste qu'on lui rende sa fille. »",
+    "choices": [
+      "Thor: Love and Thunder",
+      "Thor: Ragnarok",
+      "Les Éternels",
+      "Shang-Chi et la Légende des Dix Anneaux"
+    ],
+    "answer": "Thor: Love and Thunder",
+    "explanation": "Face à l'Éternité, Gorr choisit de ressusciter sa fille plutôt que de se venger.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0602",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où une ado bricole une machine pour contacter le monde microscopique… et aspire toute sa famille dedans. »",
+    "choices": [
+      "Ant-Man et la Guêpe : Quantumania",
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "The Marvels"
+    ],
+    "answer": "Ant-Man et la Guêpe : Quantumania",
+    "explanation": "Le signal envoyé par l'appareil de Cassie les entraîne dans le Royaume quantique.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0603",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où la messagère argentée du géant dévoreur de planètes surfe dans l'espace. »",
+    "choices": [
+      "Les 4 Fantastiques : Premiers pas",
+      "Les Éternels",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "The Marvels"
+    ],
+    "answer": "Les 4 Fantastiques : Premiers pas",
+    "explanation": "Shalla-Bal, la Surfeuse d'argent, annonce l'arrivée de Galactus.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
   }
 ]

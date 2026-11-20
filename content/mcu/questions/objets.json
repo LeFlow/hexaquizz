@@ -760,5 +760,111 @@
     "answer": "La magie du chaos",
     "explanation": "Une magie si rare qu'elle relève de la légende.",
     "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0257",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, quelle arme cache le bras mécanique d'Ulysses Klaue ?",
+    "choices": [
+      "Un canon sonique en vibranium",
+      "Un lance-flammes",
+      "Une lame en adamantium",
+      "Un lance-toile"
+    ],
+    "answer": "Un canon sonique en vibranium",
+    "explanation": "Klaue s'en sert pendant le braquage du musée et lors de la course-poursuite à Busan.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0258",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), quel objet abîmé Stephen Strange garde-t-il, cadeau de Christine Palmer ?",
+    "choices": ["Une montre", "Une bague", "Un stylo", "Un pendentif"],
+    "answer": "Une montre",
+    "explanation": "Le cadran est fissuré depuis son accident ; une phrase sur le temps y est gravée.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0259",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, quel objet appartenant à la femme de Clint est volé lors de la vente aux enchères ?",
+    "choices": ["Une montre", "Un collier", "Une bague", "Un arc"],
+    "answer": "Une montre",
+    "explanation": "Cette montre de luxe cache un lien avec le passé de Laura Barton au SHIELD.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0260",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Loki, quel appareil permet aux agents de la TVA d'ouvrir des portes dans le temps ?",
+    "choices": ["Un TemPad", "L'Œil d'Agamotto", "Le Tesseract", "Un bracelet quantique"],
+    "answer": "Un TemPad",
+    "explanation": "Sylvie en vole un pour s'échapper avec Loki.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0261",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, quel vaisseau du Grand Maître Thor et ses alliés volent-ils pour fuir Sakaar ?",
+    "choices": ["Le Commodore", "Le Milano", "Le Statesman", "Le Benatar"],
+    "answer": "Le Commodore",
+    "explanation": "C'est le vaisseau de fête du Grand Maître.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0262",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), comment s'appelle le vaisseau de Peter Quill ?",
+    "choices": ["Le Milano", "Le Benatar", "Le Commodore", "L'Eclector"],
+    "answer": "Le Milano",
+    "explanation": "Il l'a baptisé du nom d'une actrice des années 1980 dont il était fan.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0263",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie, comment Yondu contrôle-t-il sa flèche ?",
+    "choices": ["En sifflant", "Par la pensée", "Avec une télécommande", "En claquant des doigts"],
+    "answer": "En sifflant",
+    "explanation": "Une petite crête sur sa tête lui permet de la diriger.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0264",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), quel problème Tony découvre-t-il lors de son premier vol à très haute altitude ?",
+    "choices": [
+      "Son armure gèle",
+      "Il n'a plus d'oxygène",
+      "Son réacteur surchauffe",
+      "Il perd le contact radio"
+    ],
+    "answer": "Son armure gèle",
+    "explanation": "Il s'en souviendra pour vaincre Obadiah Stane, dont l'armure a le même défaut.",
+    "tags": ["film:iron-man"]
   }
 ]

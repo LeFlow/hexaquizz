@@ -792,5 +792,200 @@
     "answer": "Aux Pays-Bas",
     "explanation": "Happy Hogan vient l'y chercher pour le ramener à Londres.",
     "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0167",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Captain Marvel, sur quelle planète l'unité Starforce tombe-t-elle dans un piège tendu par les Skrulls ?",
+    "choices": ["Torfa", "Hala", "Xandar", "Morag"],
+    "answer": "Torfa",
+    "explanation": "Vers y est capturée par Talos.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0168",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), comment s'appelle la dimension gouvernée par Dormammu ?",
+    "choices": ["La Dimension noire", "Le Royaume quantique", "Le Vide", "Le plan astral"],
+    "answer": "La Dimension noire",
+    "explanation": "L'Ancien en tirait secrètement une partie de son pouvoir.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0169",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), comment s'appelle le plan où l'esprit peut quitter le corps ?",
+    "choices": ["Le plan astral", "La Dimension miroir", "Le Vide", "Le Royaume des ombres"],
+    "answer": "Le plan astral",
+    "explanation": "Strange s'y bat contre un fanatique pendant qu'on l'opère.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0170",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, comment s'appelle la montagne du Wakanda qui renferme le vibranium ?",
+    "choices": ["Le mont Bashenga", "Le mont Wundagore", "Le Kilimandjaro", "Le mont Talokan"],
+    "answer": "Le mont Bashenga",
+    "explanation": "Elle porte le nom du premier roi Panthère.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0171",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Captain America : Le Soldat de l'hiver, quel navire du SHIELD Steve et Natasha reprennent-ils à des pirates ?",
+    "choices": ["Le Lemurian Star", "L'Héliporteur", "Le Raft", "Le Milano"],
+    "answer": "Le Lemurian Star",
+    "explanation": "Natasha y récupère en secret des données pour Nick Fury.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0172",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Falcon et le Soldat de l'hiver, dans quelle ville de Lettonie Sam, Bucky et Zemo traquent-ils Karli ?",
+    "choices": ["Riga", "Vilnius", "Tallinn", "Varsovie"],
+    "answer": "Riga",
+    "explanation": "Ils y rencontrent aussi Ayo, venue du Wakanda pour récupérer Zemo.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0173",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, dans quelle ville du New Jersey vit Kamala Khan ?",
+    "choices": ["Jersey City", "Westview", "Newark", "Princeton"],
+    "answer": "Jersey City",
+    "explanation": "Elle y vit avec ses parents et son frère Aamir.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0174",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans The Marvels, quelle planète où se sont réfugiés les Skrulls Dar-Benn attaque-t-elle ?",
+    "choices": ["Tarnax", "Torfa", "Hala", "Aladna"],
+    "answer": "Tarnax",
+    "explanation": "Dar-Benn y vole l'atmosphère pour sauver Hala.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0175",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, comment s'appelle la planète copiée sur la Terre par le Maître de l'Évolution ?",
+    "choices": ["La Contre-Terre", "Xandar", "Sakaar", "Titan"],
+    "answer": "La Contre-Terre",
+    "explanation": "Il y a créé une société d'animaux humanoïdes, pensée comme parfaite.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0176",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, dans quelle ville vivent Sersi et Sprite au début du film ?",
+    "choices": ["Londres", "Paris", "New York", "Chicago"],
+    "answer": "Londres",
+    "explanation": "Sersi y travaille au Muséum d'histoire naturelle.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0177",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, dans quelle ville américaine Phastos vit-il avec son mari et son fils ?",
+    "choices": ["Chicago", "Boston", "San Francisco", "Seattle"],
+    "answer": "Chicago",
+    "explanation": "Il a renoncé à aider l'humanité après Hiroshima.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0178",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, où Gorr retient-il les enfants d'Asgard enlevés ?",
+    "choices": [
+      "Dans le Royaume des ombres",
+      "Dans le Vide",
+      "Sur Sakaar",
+      "Dans la Dimension noire"
+    ],
+    "answer": "Dans le Royaume des ombres",
+    "explanation": "Un monde sans couleur où seule la lumière d'Asgard apporte un peu de couleur.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0179",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, dans quelle ville Tony découvre-t-il le repaire du « Mandarin » ?",
+    "choices": ["Miami", "Malibu", "Rose Hill", "Washington"],
+    "answer": "Miami",
+    "explanation": "Il y trouve Trevor Slattery, l'acteur qui joue le Mandarin.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0180",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, d'où Natasha et Yelena font-elles évader Red Guardian ?",
+    "choices": [
+      "D'une prison en Sibérie",
+      "Du Raft",
+      "De la Chambre Rouge",
+      "D'un goulag en Norvège"
+    ],
+    "answer": "D'une prison en Sibérie",
+    "explanation": "Alexei y est enfermé depuis des années.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0181",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Endgame, où vit Tony Stark avec Pepper et leur fille ?",
+    "choices": [
+      "Dans un chalet au bord d’un lac",
+      "Dans sa villa de Malibu",
+      "Dans la tour des Avengers",
+      "Au Wakanda"
+    ],
+    "answer": "Dans un chalet au bord d’un lac",
+    "explanation": "Tony s'y est retiré après le claquement de doigts.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

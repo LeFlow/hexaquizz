@@ -803,5 +803,163 @@
     "answer": "2022",
     "explanation": "Elle présente Kamala Khan, qu'on retrouve ensuite dans The Marvels.",
     "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0464",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en dernier ?",
+    "choices": [
+      "Spider-Man: Homecoming",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Doctor Strange",
+      "Captain America: Civil War"
+    ],
+    "answer": "Spider-Man: Homecoming",
+    "explanation": "Civil War (printemps 2016), Doctor Strange (automne 2016), Les Gardiens Vol. 2 (printemps 2017), Homecoming (été 2017).",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0465",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Spider-Man: No Way Home ?",
+    "choices": ["2021", "2019", "2020", "2022"],
+    "answer": "2021",
+    "explanation": "Il est sorti en décembre 2021.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0466",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Ant-Man et la Guêpe ?",
+    "choices": ["2018", "2016", "2017", "2019"],
+    "answer": "2018",
+    "explanation": "Il est sorti à l'été 2018, quelques mois après Infinity War.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0467",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2018 ?",
+    "choices": ["3", "2", "4", "5"],
+    "answer": "3",
+    "explanation": "Black Panther, Avengers: Infinity War et Ant-Man et la Guêpe.",
+    "tags": ["film:black-panther", "film:avengers-infinity-war", "film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0468",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2019 ?",
+    "choices": ["3", "2", "4", "5"],
+    "answer": "3",
+    "explanation": "Captain Marvel, Avengers: Endgame et Spider-Man: Far From Home.",
+    "tags": ["film:captain-marvel", "film:avengers-endgame", "film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0469",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Thor : Le Monde des ténèbres ?",
+    "choices": ["2013", "2011", "2012", "2014"],
+    "answer": "2013",
+    "explanation": "Il est sorti à l'automne 2013, après Iron Man 3.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0470",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, combien de temps Scott Lang pense-t-il avoir passé dans le Royaume quantique ?",
+    "choices": ["Cinq heures", "Cinq minutes", "Cinq jours", "Cinq mois"],
+    "answer": "Cinq heures",
+    "explanation": "Il y est resté cinq ans en temps terrestre.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0471",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "vrai-faux",
+    "prompt": "Captain America: Brave New World est sorti au cinéma avant Thunderbolts*.",
+    "answer": true,
+    "explanation": "Brave New World est sorti en février 2025, Thunderbolts* au printemps 2025.",
+    "tags": ["film:captain-america-brave-new-world", "film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0472",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Clint Barton (Hawkeye) apparaît-il pour la première fois ?",
+    "choices": ["Thor", "Avengers", "Iron Man 2", "Captain America: First Avenger"],
+    "answer": "Thor",
+    "explanation": "On l'aperçoit, arc en main, près du cratère où est tombé Mjolnir.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0473",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Nick Fury apparaît-il pour la première fois ?",
+    "choices": ["Iron Man", "L'Incroyable Hulk", "Iron Man 2", "Avengers"],
+    "answer": "Iron Man",
+    "explanation": "Il surgit dans la scène après le générique pour parler du projet Avengers.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0474",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Wanda Maximoff apparaît-elle pour la première fois ?",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Avengers : L'Ère d'Ultron",
+      "Captain America: Civil War",
+      "Avengers"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "On la découvre avec son frère dans la scène de mi-générique, prisonniers d'HYDRA.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0475",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film la Panthère noire apparaît-elle pour la première fois ?",
+    "choices": [
+      "Captain America: Civil War",
+      "Black Panther",
+      "Avengers : L'Ère d'Ultron",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "T'Challa entre en scène deux ans avant son propre film.",
+    "tags": ["film:captain-america-civil-war"]
   }
 ]

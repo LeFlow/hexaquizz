@@ -1027,5 +1027,237 @@
     "answer": "Sentry",
     "explanation": "Bob est le fruit d'une expérience ; ses pouvoirs cachent une part très sombre.",
     "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0373",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, qui claque des doigts avec le nouveau gant pour ramener les disparus ?",
+    "choices": ["Hulk", "Iron Man", "Thor", "Captain Marvel"],
+    "answer": "Hulk",
+    "explanation": "Bruce Banner, le plus résistant aux radiations gamma, s'en charge et se brûle le bras.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0374",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, quel geste de Steve convainc le docteur Erskine qu'il est le bon candidat ?",
+    "choices": [
+      "Il se jette sur une grenade pour protéger les autres",
+      "Il grimpe au mât du drapeau",
+      "Il bat un soldat au combat",
+      "Il réussit tous les tests physiques"
+    ],
+    "answer": "Il se jette sur une grenade pour protéger les autres",
+    "explanation": "La grenade était factice, mais Steve a été le seul à se sacrifier.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0375",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, quel héros donne vie au corps de Vision grâce à un éclair ?",
+    "choices": ["Thor", "Iron Man", "Hulk", "Wanda"],
+    "answer": "Thor",
+    "explanation": "Thor a eu une vision lui montrant l'importance de la Pierre de l'Esprit.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0376",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, quel Avenger reste partiellement paralysé après une chute pendant la bataille ?",
+    "choices": ["James Rhodes", "Sam Wilson", "Clint Barton", "Scott Lang"],
+    "answer": "James Rhodes",
+    "explanation": "Touché par erreur par un tir de Vision, War Machine s'écrase au sol.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0377",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, pourquoi Gamora révèle-t-elle à Thanos où se trouve la Pierre de l'Âme ?",
+    "choices": [
+      "Pour faire cesser la torture de Nébula",
+      "Pour sauver Peter Quill",
+      "Parce qu'elle a rejoint Thanos",
+      "Par erreur, sous un sort"
+    ],
+    "answer": "Pour faire cesser la torture de Nébula",
+    "explanation": "Thanos fait souffrir Nébula sous ses yeux jusqu'à ce qu'elle parle.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0378",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, pourquoi Doctor Strange donne-t-il la Pierre du Temps à Thanos ?",
+    "choices": [
+      "En échange de la vie de Tony Stark",
+      "Sous la torture",
+      "Par erreur",
+      "Pour sauver Wong"
+    ],
+    "answer": "En échange de la vie de Tony Stark",
+    "explanation": "Il a vu l'unique avenir où les Avengers gagnent.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0379",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, que devient Clint Barton après avoir perdu sa famille lors du claquement de doigts ?",
+    "choices": [
+      "Un justicier impitoyable, Ronin",
+      "Un fermier solitaire",
+      "Le nouveau directeur du SHIELD",
+      "Un agent de la TVA"
+    ],
+    "answer": "Un justicier impitoyable, Ronin",
+    "explanation": "Il traque les criminels à travers le monde.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0380",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, contre qui Steve Rogers doit-il se battre en 2012 ?",
+    "choices": ["Contre lui-même", "Contre Bucky", "Contre Thanos", "Contre Crâne Rouge"],
+    "answer": "Contre lui-même",
+    "explanation": "Le Steve de 2012 le prend pour Loki déguisé.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0381",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, depuis combien de temps Bruce Banner est-il resté coincé sous la forme de Hulk ?",
+    "choices": ["Deux ans", "Six mois", "Cinq ans", "Dix ans"],
+    "answer": "Deux ans",
+    "explanation": "Depuis son départ en quinjet à la fin d'Avengers : L'Ère d'Ultron.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0382",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), que fait Ronan une fois en possession de la Pierre du Pouvoir ?",
+    "choices": [
+      "Il trahit Thanos et la garde pour lui",
+      "Il la remet à Thanos",
+      "Il la cache sur Morag",
+      "Il la vend au Collectionneur"
+    ],
+    "answer": "Il trahit Thanos et la garde pour lui",
+    "explanation": "Il l'insère dans son marteau et menace même Thanos.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0383",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Black Panther, que choisit Killmonger, mortellement blessé ?",
+    "choices": [
+      "De mourir plutôt que d’être emprisonné",
+      "De rejoindre les Dora Milaje",
+      "De s'exiler à Oakland",
+      "De devenir le conseiller du roi"
+    ],
+    "answer": "De mourir plutôt que d’être emprisonné",
+    "explanation": "Il refuse les soins que lui propose T'Challa.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0384",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), quel secret de l'Ancien Mordo découvre-t-il avec dégoût ?",
+    "choices": [
+      "Elle puise son pouvoir dans la Dimension noire",
+      "Elle travaille pour Dormammu",
+      "Elle est une variante de Strange",
+      "Elle a volé la Pierre du Temps"
+    ],
+    "answer": "Elle puise son pouvoir dans la Dimension noire",
+    "explanation": "C'est ainsi qu'elle a prolongé sa vie pendant des siècles.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0385",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), qui a laissé entrer des Géants des glaces dans Asgard pendant le couronnement de Thor ?",
+    "choices": ["Loki", "Laufey", "Heimdall", "Sif"],
+    "answer": "Loki",
+    "explanation": "Il voulait gâcher la cérémonie et prouver que Thor n'était pas prêt.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0386",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Loki (saison 1), que fait Sylvie à l'homme qui contrôle la TVA, au bout du temps ?",
+    "choices": [
+      "Elle le tue",
+      "Elle l'enferme dans le Vide",
+      "Elle s'allie à lui",
+      "Elle l'envoie en 2012"
+    ],
+    "answer": "Elle le tue",
+    "explanation": "Ce geste libère le multivers… et les nombreuses variantes de cet homme.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0387",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thunderbolts*, qui tente de faire disparaître les anti-héros en les envoyant s'entretuer dans un même coffre-fort ?",
+    "choices": ["Valentina Allegra de Fontaine", "Thaddeus Ross", "Dreykov", "Nick Fury"],
+    "answer": "Valentina Allegra de Fontaine",
+    "explanation": "Elle veut effacer les traces de ses propres programmes secrets.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0388",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les 4 Fantastiques : Premiers pas, quel est le nom de la messagère de Galactus, avant de devenir la Surfeuse d'argent ?",
+    "choices": ["Shalla-Bal", "Sue Storm", "Ayesha", "Dar-Benn"],
+    "answer": "Shalla-Bal",
+    "explanation": "Elle a accepté de servir Galactus pour sauver son peuple.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
   }
 ]

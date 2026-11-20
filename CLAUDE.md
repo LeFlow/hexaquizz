@@ -142,8 +142,9 @@ Autres fichiers clés :
    (« gemme ») vient de `vocabulary` du thème.
 10. **Aucun nom de marque** dans le nom, le titre ou le logo du jeu : seulement dans le contenu des questions.
 11. `id` de question unique et **stable** (`<theme>-NNNN`), ne jamais réutiliser un id supprimé.
-    MCU : une centaine par fichier (personnages 00xx, lieux 01xx, objets 02xx, intrigue 03xx,
-    chronologie 04xx, enigmes 05xx) ; continuer la numérotation du fichier concerné.
+    Nouvel id = **plus grand id existant du thème + 1**, tous fichiers confondus (les anciennes
+    tranches par catégorie, 00xx, 01xx…, sont pleines : ne plus s'y fier). Le validateur refuse
+    les doublons.
 12. Toujours lancer `npm run validate-content` après un ajout.
 
 ## Jalons
@@ -155,4 +156,4 @@ Autres fichiers clés :
 - [x] 5. Finition visuelle
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
-- [ ] 8. Contenu étendu (lots) — lots 1 à 3 faits : MCU 409 questions, Culture générale 31
+- [ ] 8. Contenu étendu (lots) — lots 1 à 4 faits : MCU 519 questions, Culture générale 31
