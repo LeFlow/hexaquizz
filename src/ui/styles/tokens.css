@@ -1,0 +1,21 @@
+/* Variables de design. Le thème actif surcharge ces valeurs (jalon 5). */
+:root {
+  --bg: #0b0d17;
+  --surface: #161a2b;
+  --surface-2: #20253a;
+  --text: #f2f4fa;
+  --text-muted: #a9b0c7;
+  --accent: #f5c518;
+  --accent-text: #0b0d17;
+  --focus: #7cc4ff;
+  --radius: 14px;
+  --gap: 1rem;
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --duration: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0ms;
+  }
+}
