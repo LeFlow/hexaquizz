@@ -1905,5 +1905,41 @@
     "answer": "Iron Man 3",
     "explanation": "Tony avait posé un lapin à Aldrich Killian, qui ne l'a jamais oublié.",
     "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0939",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai pleuré de rire quand les deux frères, coincés dans un ascenseur, répètent leur plan baptisé “À l'aide !”. »",
+    "choices": ["Thor: Ragnarok", "Thor : Le Monde des ténèbres", "Avengers: Infinity War", "Loki"],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Thor et Loki utilisent ce stratagème pour s'échapper sur Sakaar.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0940",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le dieu, dans un café, adore son breuvage… et brise sa tasse par terre pour en réclamer une autre. »",
+    "choices": ["Thor", "Thor: Ragnarok", "Avengers", "Thor: Love and Thunder"],
+    "answer": "Thor",
+    "explanation": "Les coutumes d'Asgard ne passent pas très bien sur Terre.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0941",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, en pleine déprime, prend son petit-déjeuner assis dans un énorme beignet publicitaire… avant qu'un agent ne le prie d'en sortir. »",
+    "choices": ["Iron Man 2", "Iron Man", "Iron Man 3", "Avengers"],
+    "answer": "Iron Man 2",
+    "explanation": "Nick Fury vient parler à Tony, installé dans l'enseigne géante d'un vendeur de beignets.",
+    "tags": ["film:iron-man-2"]
   }
 ]

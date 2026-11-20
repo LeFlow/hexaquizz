@@ -1428,5 +1428,56 @@
     "answer": "Les 4 Fantastiques : Premiers pas",
     "explanation": "Il sort à l'été 2025.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0928",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film du MCU Stan Lee fait-il son tout dernier caméo ?",
+    "choices": [
+      "Avengers: Endgame",
+      "Captain Marvel",
+      "Spider-Man: Far From Home",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "On l'aperçoit au volant d'une voiture, dans la scène qui se déroule en 1970.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0929",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Ulysses Klaue apparaît-il pour la première fois ?",
+    "choices": [
+      "Avengers : L'Ère d'Ultron",
+      "Black Panther",
+      "Captain America: Civil War",
+      "Iron Man 3"
+    ],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "Ultron lui coupe un bras, ce qui explique son bras mécanique dans Black Panther.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0930",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Quel est le film le plus long de la saga de l'Infini, avec environ trois heures ?",
+    "choices": [
+      "Avengers: Endgame",
+      "Avengers: Infinity War",
+      "Captain America: Civil War",
+      "Avengers : L'Ère d'Ultron"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "Il dure un peu plus de trois heures.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

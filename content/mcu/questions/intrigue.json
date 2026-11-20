@@ -2310,5 +2310,22 @@
     "answer": "Elle meurt et revient sous forme de fantôme",
     "explanation": "Elle accompagne alors Billy dans sa quête.",
     "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0936",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), pourquoi Drax veut-il tuer Ronan ?",
+    "choices": [
+      "Ronan a tué sa femme et sa fille",
+      "Ronan a détruit Xandar",
+      "Ronan lui a volé l’Orbe",
+      "Ronan a trahi les Ravageurs"
+    ],
+    "answer": "Ronan a tué sa femme et sa fille",
+    "explanation": "Drax cherche à venger sa famille, ce qui le rend parfois imprudent.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
   }
 ]

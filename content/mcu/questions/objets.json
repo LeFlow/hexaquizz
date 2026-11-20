@@ -1180,5 +1180,53 @@
     "answer": "Des écailles de dragon",
     "explanation": "Ces écailles du Grand Protecteur résistent aux coups des anneaux.",
     "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0931",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Comment s'appelle le vaisseau des Gardiens à partir de la fin du Vol. 2 ?",
+    "choices": ["Le Benatar", "Le Milano", "Le Statesman", "L'Eclector"],
+    "answer": "Le Benatar",
+    "explanation": "Il remplace le Milano, détruit pendant le film.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2", "film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0932",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Infinity War, comment s'appelle le vaisseau des réfugiés asgardiens attaqué par Thanos ?",
+    "choices": ["Le Statesman", "Le Commodore", "Le Benatar", "Le Sanctuary II"],
+    "answer": "Le Statesman",
+    "explanation": "Les survivants d'Asgard y voyageaient vers la Terre.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0933",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Comment s'appelle le vaisseau de Yondu et de ses Ravageurs ?",
+    "choices": ["L'Eclector", "Le Milano", "Le Benatar", "Le Dark Aster"],
+    "answer": "L'Eclector",
+    "explanation": "Il est détruit pendant la mutinerie du Vol. 2.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0934",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Comment s'appelle l'avion furtif utilisé par les Avengers ?",
+    "choices": ["Le Quinjet", "L'Héliporteur", "Le Milano", "Le Benatar"],
+    "answer": "Le Quinjet",
+    "explanation": "On le voit dès Avengers (2012).",
+    "tags": ["film:avengers"]
   }
 ]

@@ -1333,5 +1333,22 @@
     "answer": "En Amazonie",
     "explanation": "Il a choisi de s'isoler loin des autres Éternels.",
     "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0935",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À quelle adresse new-yorkaise se trouve le sanctuaire de Doctor Strange ?",
+    "choices": [
+      "177A Bleecker Street",
+      "10880 Malibu Point",
+      "20 Ingram Street",
+      "890 Fifth Avenue"
+    ],
+    "answer": "177A Bleecker Street",
+    "explanation": "Le sanctuaire est situé dans le quartier de Greenwich Village.",
+    "tags": ["film:doctor-strange"]
   }
 ]
