@@ -5,7 +5,7 @@ import { workImage } from '../../content/personalImages';
 import { boolLabel, t } from '../../i18n/fr';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
-import { Shape } from './Shape';
+import { TokenIcon } from './TokenIcon';
 
 interface Props {
   game: GameState;
@@ -57,7 +57,7 @@ export function ResultPanel({ game, bank, question, skin, dispatch }: Props) {
 
       {result.tokenWon && (
         <p class="token-won">
-          <Shape shape={skin.tokenShape} color={category.color} size={36} />
+          <TokenIcon skin={skin} category={result.category} size={44} />
           <span>
             <span aria-hidden="true">{category.icon} </span>
             {t.result.tokenWon(player.name, skin.vocabulary, category.name)}

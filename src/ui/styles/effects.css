@@ -644,3 +644,30 @@
     object-fit: cover;
   }
 }
+
+/* ---------- Jetons en image (ex. pierres du thème) ---------- */
+.token-img {
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px var(--c));
+}
+
+/* Jeton pas encore gagné : estompé, mais assez coloré pour reconnaître la pierre. */
+.token-img--missing {
+  filter: saturate(0.35) brightness(0.85);
+  opacity: 0.5;
+}
+
+.token--owned > .token-img {
+  filter: drop-shadow(0 0 7px var(--c)) drop-shadow(0 0 2px var(--c));
+}
+
+.category-badge__token {
+  width: 1.4em;
+  height: 1.4em;
+  object-fit: contain;
+  filter: drop-shadow(0 0 4px var(--c));
+}
+
+.die__face > .token-img {
+  grid-area: 1 / 1;
+}

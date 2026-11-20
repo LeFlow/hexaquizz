@@ -3,6 +3,7 @@ import type { GameState, PlayerState } from '../../engine';
 import { t } from '../../i18n/fr';
 import type { Skin } from '../skin';
 import { Shape } from './Shape';
+import { TokenIcon } from './TokenIcon';
 
 interface Props {
   game: GameState;
@@ -76,8 +77,9 @@ function PlayerCard({
               style={{ '--c': cat.color }}
               title={cat.name}
             >
-              <Shape shape={skin.tokenShape} color={cat.color} filled={has} size={30} />
-              <span class="token__icon">{cat.icon}</span>
+              <TokenIcon skin={skin} category={c} owned={has} size={30} />
+              {/* Avec une image de jeton, l'emoji ferait doublon. */}
+              {!skin.images.tokens[c] && <span class="token__icon">{cat.icon}</span>}
               {!has && progress ? (
                 <span class="token__progress">
                   {t.game.progress(progress, game.config.answersPerToken)}

@@ -5,6 +5,7 @@ import { Confetti } from '../components/Confetti';
 import { Scoreboard } from '../components/Scoreboard';
 import { Shape } from '../components/Shape';
 import { ThemeBar } from '../components/ThemeBar';
+import { TokenIcon } from '../components/TokenIcon';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
 
@@ -31,13 +32,7 @@ export function EndScreen({ game, skin, onPlayAgain, onHome }: Props) {
             <Shape shape={winner.pawn} color={winner.color} size={96} />
             <span class="end__tokens">
               {winner.tokens.map((c) => (
-                <Shape
-                  key={c}
-                  shape={skin.tokenShape}
-                  color={skin.categories[c].color}
-                  size={34}
-                  class="end__token"
-                />
+                <TokenIcon key={c} skin={skin} category={c} size={44} class="end__token" />
               ))}
             </span>
           </div>

@@ -75,7 +75,7 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
             <span aria-hidden="true">{skin.themeTags[question.theme]!.name}</span>
           </span>
         )}
-        <CategoryBadge skin={category} large />
+        <CategoryBadge skin={category} large token={skin.images.tokens[current.category]} />
         <span class="tag">{t.questionTypes[question.type]}</span>
         <span class="tag" title={t.question.difficulty(t.difficulty[question.difficulty]!)}>
           <span aria-hidden="true">

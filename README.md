@@ -179,6 +179,9 @@ fond.jpg                    image de fond pendant la partie
 victoire.jpg                image de l'écran de victoire
 categorie-lieux.jpg         image de la catégorie (personnages, lieux, objets, intrigue,
                             chronologie, enigmes) : dé, question
+jeton-lieux.png             jeton de la catégorie (gemme…) : remplace la forme dessinée
+                            dans les scores, sur le dé et dans les badges (PNG transparent,
+                            256 px suffisent)
 film-iron-man.jpg           image d'un film ou d'une série, affichée APRÈS la réponse
 serie-loki.png              (pour ne pas donner la solution)
 ```

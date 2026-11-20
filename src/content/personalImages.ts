@@ -9,6 +9,7 @@
  *   fond.*                       image de fond de la partie
  *   victoire.*                   image de l'écran de victoire
  *   categorie-<id>.*             image d'une catégorie (ex. categorie-lieux.jpg)
+ *   jeton-<id>.*                 jeton de la catégorie (gemme…), à la place de la forme dessinée
  *   film-<slug>.* / serie-<slug>.*  image d'une œuvre, d'après les tags des questions
  *                                (tag « film:iron-man » → film-iron-man.jpg)
  */

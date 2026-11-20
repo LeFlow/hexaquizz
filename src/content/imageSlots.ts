@@ -8,11 +8,13 @@ export interface PersonalImages {
   background?: string;
   victory?: string;
   categories: Partial<Record<CategoryId, string>>;
+  /** Image du jeton (gemme…) de chaque catégorie, à la place de la forme dessinée. */
+  tokens: Partial<Record<CategoryId, string>>;
   /** Image par tag d'œuvre (« film:iron-man » → url). */
   works: Record<string, string>;
 }
 
-export const emptyImages = (): PersonalImages => ({ categories: {}, works: {} });
+export const emptyImages = (): PersonalImages => ({ categories: {}, tokens: {}, works: {} });
 
 /** Analyse un chemin « /content/<theme>/<images|perso>/<nom>.<ext> ». */
 export function parseImagePath(path: string): { theme: string; slot: string } | null {
@@ -33,10 +35,11 @@ export function collectImages(entries: [string, string][]): Record<string, Perso
     const { slot } = parsed;
     if (slot === 'fond') images.background = url;
     else if (slot === 'victoire') images.victory = url;
-    else if (slot.startsWith('categorie-')) {
-      const id = slot.slice('categorie-'.length);
+    else if (slot.startsWith('categorie-') || slot.startsWith('jeton-')) {
+      const [kind, id] = [slot.slice(0, slot.indexOf('-')), slot.slice(slot.indexOf('-') + 1)];
       if ((CATEGORY_IDS as readonly string[]).includes(id)) {
-        images.categories[id as CategoryId] = url;
+        const target = kind === 'jeton' ? images.tokens : images.categories;
+        target[id as CategoryId] = url;
       }
     } else if (/^(film|serie)-[a-z0-9-]+$/.test(slot)) {
       images.works[slot.replace('-', ':')] = url;

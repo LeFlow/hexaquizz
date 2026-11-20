@@ -38,6 +38,12 @@ for (const { theme, questions } of packs) {
     console.log(`    ${status(`categorie-${id}`)}  categorie-${id}`.padEnd(42) + `(${name})`);
   }
 
+  console.log('\n  Jetons (remplacent la forme dessinée : scores, dé, badges)');
+  for (const id of CATEGORY_IDS) {
+    const name = theme.categories.find((c) => c.id === id)?.name ?? id;
+    console.log(`    ${status(`jeton-${id}`)}  jeton-${id}`.padEnd(42) + `(${name})`);
+  }
+
   const works = new Map<string, number>();
   for (const q of questions) {
     for (const tag of q.tags) {

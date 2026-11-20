@@ -17,11 +17,13 @@ describe('images des thèmes', () => {
       ['/content/mcu/perso/vacances.jpg', 'u5'],
       ['/content/mcu/perso/film-iron-man.jpg', 'u6'],
       ['/content/mcu/perso/serie-loki.png', 'u7'],
+      ['/content/mcu/images/jeton-objets.png', 'u8'],
     ]);
     expect(images.mcu).toEqual({
       background: 'u1',
       victory: 'u2',
       categories: { lieux: 'u3' },
+      tokens: { objets: 'u8' },
       works: { 'film:iron-man': 'u6', 'serie:loki': 'u7' },
     });
   });

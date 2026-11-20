@@ -98,8 +98,9 @@ Autres fichiers clés :
   `prefers-reduced-motion`.
 - Images : `content/<theme>/images/` = illustrations ORIGINALES du jeu (SVG dessinés à la main,
   versionnés) ; `content/<theme>/perso/` = images de l'utilisateur (ignoré par git), prioritaires.
-  Noms : `fond.*`, `victoire.*`, `categorie-<id>.*`, `film-<slug>.*` / `serie-<slug>.*` (d'après les
-  tags). Logique pure dans `src/content/imageSlots.ts`, chargement Vite dans `personalImages.ts`.
+  Noms : `fond.*`, `victoire.*`, `categorie-<id>.*` (bandeau), `jeton-<id>.*` (jeton en image via
+  `TokenIcon`, sinon forme `Shape`), `film-<slug>.*` / `serie-<slug>.*` (d'après les tags).
+  Images lourdes : en faire des copies optimisées (256 px suffisent pour un jeton). Logique pure dans `src/content/imageSlots.ts`, chargement Vite dans `personalImages.ts`.
   L'image d'œuvre ne s'affiche qu'APRÈS la réponse (sinon elle donnerait la solution).
   `npm run images` liste les noms attendus. Ne jamais télécharger ni ajouter d'images sous droit
   d'auteur : seul l'utilisateur alimente `perso/`.

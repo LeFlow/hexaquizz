@@ -53,7 +53,7 @@ export function ChoosePanel({ game, bank, skin, dispatch }: PanelProps) {
           const owned = player.tokens.includes(c);
           return (
             <button key={c} type="button" class="btn category-choice" onClick={() => choose(c)}>
-              <CategoryBadge skin={skin.categories[c]} />
+              <CategoryBadge skin={skin.categories[c]} token={skin.images.tokens[c]} />
               <span class={`tag${owned ? '' : ' tag--accent'}`}>
                 {owned ? t.game.owned : t.game.toWin}
               </span>

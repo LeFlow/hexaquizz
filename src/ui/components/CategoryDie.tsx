@@ -3,7 +3,7 @@ import { CATEGORY_IDS, type CategoryId } from '../../content/categories';
 import { t } from '../../i18n/fr';
 import { motionMs, useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
-import { Shape } from './Shape';
+import { TokenIcon } from './TokenIcon';
 
 /** Orientation du cube qui amène chaque face devant (dans l'ordre de CATEGORY_IDS). */
 const FACE_ROTATIONS: [number, number][] = [
@@ -66,8 +66,8 @@ export function CategoryDie({ category, skin, onDone }: Props) {
               const face = skin.categories[c];
               return (
                 <div key={c} class={`die__face die__face--${i}`} style={{ '--c': face.color }}>
-                  <Shape shape={skin.tokenShape} color={face.color} size={44} />
-                  <span class="die__icon">{face.icon}</span>
+                  <TokenIcon skin={skin} category={c} size={skin.images.tokens[c] ? 76 : 44} />
+                  {!skin.images.tokens[c] && <span class="die__icon">{face.icon}</span>}
                 </div>
               );
             })}
