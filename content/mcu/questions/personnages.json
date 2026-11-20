@@ -5254,5 +5254,29 @@
     "answer": "Michael Giacchino",
     "explanation": "Il est surtout connu comme compositeur de musiques de films.",
     "tags": ["serie:werewolf-by-night"]
+  },
+  {
+    "id": "mcu-1372",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Yondu dans Les Gardiens de la Galaxie ?",
+    "choices": ["Michael Rooker", "Sean Gunn", "Dave Bautista", "John C. Reilly"],
+    "answer": "Michael Rooker",
+    "explanation": "Sean Gunn, frère du réalisateur, joue Kraglin.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1373",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Helmut Zemo dans Captain America: Civil War ?",
+    "choices": ["Daniel Brühl", "Frank Grillo", "Georges St-Pierre", "Toby Jones"],
+    "answer": "Daniel Brühl",
+    "explanation": "Il reprend le rôle dans Falcon et le Soldat de l’hiver.",
+    "tags": ["film:captain-america-civil-war"]
   }
 ]

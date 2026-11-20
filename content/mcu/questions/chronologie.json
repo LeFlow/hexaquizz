@@ -1784,5 +1784,370 @@
     "answer": "Marvel Spotlight",
     "explanation": "Ses cinq épisodes ont été mis en ligne d’un coup, en janvier 2024.",
     "tags": ["serie:echo"]
+  },
+  {
+    "id": "mcu-1347",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film le Spider-Man joué par Tom Holland apparaît-il pour la première fois ?",
+    "choices": [
+      "Captain America: Civil War",
+      "Spider-Man: Homecoming",
+      "Avengers: Infinity War",
+      "Avengers : L'Ère d'Ultron"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "Tony Stark le recrute dans le Queens avant la bataille de l’aéroport.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1348",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Natasha Romanoff apparaît-elle pour la première fois ?",
+    "choices": ["Iron Man 2", "Avengers", "Iron Man", "Captain America: First Avenger"],
+    "answer": "Iron Man 2",
+    "explanation": "Elle s’infiltre chez Stark Industries sous une fausse identité.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1349",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film l'agent Phil Coulson apparaît-il pour la première fois ?",
+    "choices": ["Iron Man (2008)", "Iron Man 2", "Thor", "Avengers"],
+    "answer": "Iron Man (2008)",
+    "explanation": "Il tente sans relâche d’obtenir un rendez-vous avec Tony et Pepper.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1350",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film l'agente Maria Hill apparaît-elle pour la première fois ?",
+    "choices": [
+      "Avengers (2012)",
+      "Captain America : Le Soldat de l’hiver",
+      "Iron Man 2",
+      "Captain Marvel"
+    ],
+    "answer": "Avengers (2012)",
+    "explanation": "Elle seconde Nick Fury dès la scène d’ouverture.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1351",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Mantis apparaît-elle pour la première fois ?",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie",
+      "Avengers: Infinity War",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 2",
+    "explanation": "Elle vit alors auprès d’Ego, sur sa planète.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-1352",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Valkyrie apparaît-elle pour la première fois ?",
+    "choices": [
+      "Thor: Ragnarok",
+      "Thor : Le Monde des ténèbres",
+      "Avengers: Endgame",
+      "Thor: Love and Thunder"
+    ],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Elle chasse des gladiateurs pour le Grand Maître sur Sakaar.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1353",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Yelena Belova apparaît-elle pour la première fois ?",
+    "choices": ["Black Widow", "Hawkeye", "Thunderbolts*", "Avengers: Endgame"],
+    "answer": "Black Widow",
+    "explanation": "Elle y retrouve Natasha, sa « sœur » d’enfance.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-1354",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Monica Rambeau apparaît-elle pour la première fois, encore enfant ?",
+    "choices": ["Captain Marvel", "WandaVision", "The Marvels", "Avengers: Endgame"],
+    "answer": "Captain Marvel",
+    "explanation": "Fille de Maria Rambeau, elle admire Carol Danvers.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-1355",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film le général Thaddeus Ross apparaît-il pour la première fois ?",
+    "choices": ["L'Incroyable Hulk", "Captain America: Civil War", "Avengers", "Iron Man"],
+    "answer": "L'Incroyable Hulk",
+    "explanation": "Il y traque Bruce Banner ; on le retrouve dans Civil War, devenu secrétaire d’État.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-1356",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film l'agent de la CIA Everett Ross apparaît-il pour la première fois ?",
+    "choices": [
+      "Captain America: Civil War",
+      "Black Panther",
+      "Captain America : Le Soldat de l’hiver",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "Il surveille Bucky après son arrestation à Bucarest.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1357",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quelle œuvre Valentina Allegra de Fontaine apparaît-elle pour la première fois ?",
+    "choices": [
+      "Falcon et le Soldat de l'hiver",
+      "Black Widow",
+      "Thunderbolts*",
+      "Black Panther: Wakanda Forever"
+    ],
+    "answer": "Falcon et le Soldat de l'hiver",
+    "explanation": "Elle y recrute John Walker, quelques mois avant la sortie de Black Widow.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1358",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel film Sharon Carter apparaît-elle pour la première fois ?",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Captain America: Civil War",
+      "Falcon et le Soldat de l'hiver",
+      "Captain America: First Avenger"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "Elle se fait passer pour la voisine de Steve.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1359",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Wong apparaît-il pour la première fois ?",
+    "choices": [
+      "Doctor Strange (2016)",
+      "Avengers: Infinity War",
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Doctor Strange (2016)",
+    "explanation": "Il veille sur la bibliothèque de Kamar-Taj.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1360",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quelle œuvre une variante de Kang apparaît-elle pour la première fois ?",
+    "choices": [
+      "La série Loki",
+      "Ant-Man et la Guêpe : Quantumania",
+      "What If…?",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "La série Loki",
+    "explanation": "Celui qui demeure apparaît dans le dernier épisode de la saison 1.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-1361",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": [
+      "Doctor Strange",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Spider-Man: Homecoming",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Doctor Strange",
+    "explanation": "Doctor Strange sort fin 2016 ; les trois autres en 2017.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1362",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Laquelle de ces séries est sortie en dernier ?",
+    "choices": ["Moon Knight", "WandaVision", "Loki", "Hawkeye"],
+    "answer": "Moon Knight",
+    "explanation": "Moon Knight sort en mars 2022, après les trois séries de 2021.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1363",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Thor: Love and Thunder",
+      "Black Panther: Wakanda Forever",
+      "Ant-Man et la Guêpe : Quantumania"
+    ],
+    "answer": "Doctor Strange in the Multiverse of Madness",
+    "explanation": "Il sort en mai 2022, avant Thor (juillet), Wakanda Forever (novembre) et Quantumania (2023).",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-1364",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Laquelle de ces séries est sortie en dernier ?",
+    "choices": ["She-Hulk : Avocate", "Moon Knight", "Miss Marvel", "WandaVision"],
+    "answer": "She-Hulk : Avocate",
+    "explanation": "Elle sort en août 2022, après Moon Knight (mars), Miss Marvel (juin) et WandaVision (2021).",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1365",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Lequel de ces deux films de 2008 est sorti en premier : Iron Man ou L'Incroyable Hulk ?",
+    "choices": [
+      "Iron Man",
+      "L'Incroyable Hulk",
+      "Ils sont sortis le même jour",
+      "Aucun des deux n’est sorti en 2008"
+    ],
+    "answer": "Iron Man",
+    "explanation": "Iron Man sort en mai 2008, L’Incroyable Hulk en juin.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1366",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces deux films de 2011 est sorti en premier : Thor ou Captain America: First Avenger ?",
+    "choices": [
+      "Thor",
+      "Captain America: First Avenger",
+      "Ils sont sortis le même jour",
+      "Aucun des deux n’est sorti en 2011"
+    ],
+    "answer": "Thor",
+    "explanation": "Thor sort au printemps 2011, Captain America en été.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1367",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule la bataille de New York contre les Chitauris ?",
+    "choices": ["2012", "2008", "2010", "2014"],
+    "answer": "2012",
+    "explanation": "C’est l’année de sortie d’Avengers.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1368",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année Thanos claque-t-il des doigts, dans l’histoire du MCU ?",
+    "choices": ["2018", "2016", "2019", "2023"],
+    "answer": "2018",
+    "explanation": "Les disparus reviennent cinq ans plus tard, en 2023.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1369",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule principalement Black Widow ?",
+    "choices": ["2016", "2012", "2018", "2023"],
+    "answer": "2016",
+    "explanation": "L’action se situe entre Civil War et Infinity War.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-1370",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule Spider-Man: Far From Home ?",
+    "choices": ["2024", "2019", "2022", "2026"],
+    "answer": "2024",
+    "explanation": "L’histoire se passe environ huit mois après Avengers: Endgame.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-1371",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année précise se déroule l’essentiel de Captain Marvel ?",
+    "choices": ["1995", "1989", "1992", "1999"],
+    "answer": "1995",
+    "explanation": "Carol s’écrase dans un vidéoclub de Los Angeles cette année-là.",
+    "tags": ["film:captain-marvel"]
   }
 ]
