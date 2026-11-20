@@ -37,7 +37,9 @@ Autres fichiers clés :
 - `src/content/` — schéma, validation et chargement des packs.
 - `src/storage/save.ts` — sauvegarde `localStorage` (clés préfixées par `STORAGE_PREFIX`) : partie en
   cours (`saveGame` à chaque coup, `loadGame` vérifie qu'elle est encore jouable avec le contenu
-  actuel, sinon l'ignore) et préférences (thèmes, joueurs, réglages). Tout accès est en try/catch.
+  actuel, sinon l'ignore) et préférences (thèmes, joueurs, réglages, mode et options coop).
+  Tout accès est en try/catch. Format de partie **v2** (`SAVE_VERSION`) pour les deux modes ;
+  `migrateSave` convertit une sauvegarde v1 (compétitive, sans `mode`).
 
 ## Modèle de jeu (décisions validées)
 
@@ -53,12 +55,25 @@ Autres fichiers clés :
 - Chrono facultatif (désactivé par défaut) ; temps écoulé = mauvaise réponse.
 - Mélange de thèmes : le tirage choisit d'abord un thème au hasard (parmi ceux qui ont des
   questions éligibles), puis une question : un petit pack n'est pas écrasé par un gros.
+- **Mode coopératif** (`state.mode === 'coop'`) : équipe de 1 à 6 contre un adversaire qui avance
+  d'une étape par erreur ou temps écoulé ; victoire = 6 jetons d'équipe avant le bout de la piste
+  (victoire testée avant défaite). L'équipe choisit la catégorie (ou tirage), porte-parole tournant
+  à chaque question. Pas de bonus ni de rejouer.
 - Difficulté épuisée dans une catégorie : repli sur la difficulté la plus proche (`difficultyFallback`).
   Plus aucune question nulle part : fin de partie `endReason: 'exhausted'` (sans vainqueur).
 
 ## Moteur (`src/engine/`)
 
 - Point d'entrée : `src/engine/index.ts`. L'UI n'importe que depuis là.
+- Modes : `game.ts` (compétitif), `coop.ts` (coopératif), logique de tour commune dans `turn.ts`
+  (tirage, évaluation d'une réponse). `modes.ts` aiguille `gameReducer` selon `state.mode`
+  (`AnyGameState = GameState | CoopState`, garde `isCoop`). Ajouter un mode = un fichier +
+  une entrée dans `modes.ts`.
+- **Équilibrage coopératif : uniquement `src/engine/balance.ts`** (pistes 8 / 6 / 5, bornes du niveau
+  perso, seuils des messages). `pool.ts` : stock nécessaire = réponses par jeton + piste − 1 par
+  catégorie, vérifié avant la partie (`checkCoopPool`).
+- Le moteur ne contient aucun mot d'un thème (test : pas de « Thanos » ni « gant » dans `src/engine`).
+  Adversaire, but, messages : bloc `coop` facultatif de `theme.json`, sinon `content/coop.json`.
 - `createGame(config, players, bank, seed)` puis `gameReducer(state, action, bank)` ; la banque
   (`createQuestionBank(packs, themeIds)`) est passée en paramètre et **ne fait pas partie de l'état**.
 - L'état (`GameState`) est 100 % JSON (ids de questions + graine RNG) : sauvegardable tel quel.
@@ -74,6 +89,9 @@ Autres fichiers clés :
 
 ## Interface (`src/ui/`)
 
+- Mode coopératif : `CoopGameScreen` (piste `AntagonistTrack` en `role="progressbar"`, `TeamTokens`,
+  porte-parole, `CoopPanels` pour le choix et le résultat « l'adversaire avance ») et `CoopEndScreen`
+  (bilan `coopStats`). `QuestionPanel` est commun aux deux modes. `skin.coop` = adversaire du thème.
 - `App.tsx` : navigation entre écrans (`home`, `rules`, `themes`, `setup`, `game`) et branchement
   du moteur (`dispatch` = `gameReducer` ; une action invalide est ignorée et loguée, jamais d'écran cassé).
 - `screens/` : un composant par écran. `components/` : panneaux de tour (`TurnPanels`,
@@ -113,7 +131,7 @@ Autres fichiers clés :
 
 (Ne pas les coder maintenant, mais ne pas les bloquer.)
 
-- Coop contre un boss, duel chronométré, cartes bonus,
+- Duel chronométré, cartes bonus,
   équipes, tournoi, plateau circulaire, saisie avec correspondance approximative, sons.
 
 ## Conventions de code
@@ -160,4 +178,5 @@ Autres fichiers clés :
 - [x] 5. Finition visuelle
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
+- [x] Mode coopératif contre l'adversaire (jalons C1 à C4)
 - [ ] 8. Contenu étendu (lots) — lots 1 à 8 faits : MCU 848 questions, Culture générale 31

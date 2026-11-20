@@ -51,6 +51,17 @@ const themesOf = (ids: string[]) =>
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
 
+/** Résumé de la partie à reprendre (joueurs ou équipe, thème, date). */
+function resumeLabel(game: AnyGameState, savedAt: string) {
+  const savedSkin = getSkin(themesOf(game.config.themeIds));
+  const names = game.players.map((p) => p.name).join(', ');
+  return t.home.resumeInfo(
+    isCoop(game) ? t.home.resumeTeam(savedSkin.coop.antagonist.name, names) : names,
+    savedSkin.label,
+    formatDate(savedAt),
+  );
+}
+
 export function App() {
   // Préférences mémorisées (derniers thèmes, joueurs, réglages), lues une seule fois.
   const [prefs] = useState(() => loadPreferences(themePacks));
@@ -72,8 +83,6 @@ export function App() {
   useEffect(() => {
     if (!game) return;
     recordHistory(game.askedIds);
-    // Sauvegarde du mode coopératif : jalon C4.
-    if (isCoop(game)) return;
     if (game.phase === 'finished') clearSavedGame();
     else saveGame(game);
   }, [game]);
@@ -249,15 +258,7 @@ export function App() {
             onNewGame={() => setScreen('themes')}
             onRules={() => setScreen('rules')}
             onResume={saved ? resume : undefined}
-            resumeInfo={
-              saved
-                ? t.home.resumeInfo(
-                    saved.game.players.map((p) => p.name).join(', '),
-                    getSkin(themesOf(saved.game.config.themeIds)).label,
-                    formatDate(saved.savedAt),
-                  )
-                : undefined
-            }
+            resumeInfo={saved ? resumeLabel(saved.game, saved.savedAt) : undefined}
           />
         );
     }

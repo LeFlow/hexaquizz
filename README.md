@@ -4,12 +4,17 @@
 
 Jeu de société de culture générale dans le navigateur : de 2 à 6 joueurs, sur un même écran
 (ordinateur, tablette ou téléphone), répondent à des questions pour réunir 6 jetons, un par catégorie.
+En **mode coopératif**, de 1 à 6 joueurs font équipe contre l'adversaire du thème.
 Le jeu est conçu pour accueillir plusieurs **thèmes** et les mélanger dans une même partie.
 
 ## Fonctionnalités
 
 - 2 à 6 joueurs sur le même écran, dé de catégorie, 5 types de questions (QCM, vrai/faux,
   énigme emoji, « avis à chaud », question ouverte validée par l'animateur), chrono facultatif.
+- **Mode coopératif** : toute l'équipe contre l'adversaire du thème (Thanos pour le MCU,
+  « Le Chaos » sinon). Chaque erreur le fait avancer sur sa piste ; l'équipe gagne si elle réunit
+  les 6 jetons avant qu'il n'arrive au bout. Un porte-parole tournant donne la réponse finale.
+  Niveaux Facile / Normal / Difficile / Personnalisé ; bilan de fin de partie.
 - **Mélange de thèmes** : coche plusieurs thèmes ; le dé tire équitablement dans chacun et chaque
   question affiche le badge de son thème.
 - **Sauvegarde automatique** : la partie en cours est enregistrée dans le navigateur à chaque coup.
@@ -46,6 +51,7 @@ content/            Packs de thèmes (JSON) : questions et habillage
   <id-du-theme>/    Un dossier par thème
 src/content/        Schéma, validation et chargement des packs
 src/engine/         Moteur de jeu (règles, tours, scores), sans interface
+  balance.ts        Équilibrage du mode coopératif (longueurs de piste…), seul fichier à retoucher
 src/ui/             Écrans, composants et styles
 src/i18n/fr.ts      Tous les textes de l'interface
 src/config.ts       Nom du jeu et réglages globaux
@@ -105,6 +111,28 @@ Tous les thèmes partagent **6 catégories universelles** : `personnages`, `lieu
 - `style.emblem` (facultatif) : emoji affiché à côté du nom du thème dans le bandeau.
 - `shortName` (facultatif) : nom court affiché sur les questions en mode mélange et dans le bandeau.
 
+#### Bloc `coop` (facultatif) : l'adversaire du mode coopératif
+
+```jsonc
+"coop": {
+  "antagonist": { "name": "Thanos", "description": "Le Titan fou…", "icon": "🟣" },
+  "goalLabel": "le Gant de l'Infini",
+  "goalIcon": "🧤",
+  "trackLabel": "La marche de Thanos",
+  "stageMessages": {
+    "start": "…",   // début de piste
+    "middle": "…",  // à partir d'un tiers
+    "danger": "…",  // à partir des deux tiers
+    "last": "…"     // plus qu'une erreur permise
+  },
+  "victoryMessage": "…",
+  "defeatMessage": "…"
+}
+```
+
+Sans ce bloc (ou en mélange de thèmes), l'adversaire générique de `content/coop.json` est utilisé.
+Icônes : emojis uniquement (aucune image sous droit d'auteur).
+
 ### 3. Écrire les questions
 
 Chaque fichier de `questions/` contient un **tableau** de questions. Champs communs :
@@ -158,7 +186,8 @@ npm run validate-content
 
 Le script affiche le nombre de questions par catégorie et par difficulté, puis la liste précise des
 erreurs (`fichier › id › champ : message`). Le build et les tests échouent si le contenu est invalide.
-Prévoir **au moins 5 questions par catégorie** (sinon un avertissement s'affiche).
+Prévoir **au moins 5 questions par catégorie** (sinon un avertissement s'affiche), et **au moins 8**
+pour jouer en mode coopératif sur la piste la plus longue (sinon le jeu propose une piste plus courte).
 
 Les règles de qualité du contenu (exactitude, emojis, droits d'auteur…) sont détaillées dans
 [`CLAUDE.md`](CLAUDE.md#règles-de-contenu-obligatoires-pour-tout-ajout-de-questions).

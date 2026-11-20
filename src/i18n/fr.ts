@@ -21,6 +21,7 @@ export const t = {
     resume: 'Reprendre la partie',
     resumeInfo: (players: string, theme: string, date: string) =>
       `${players} · ${theme} · sauvegardée le ${date}`,
+    resumeTeam: (enemy: string, players: string) => `Équipe contre ${enemy} : ${players}`,
     newGameWarning: 'Une nouvelle partie remplacera la partie sauvegardée.',
     rules: 'Règles du jeu',
     version: `Version ${GAME.version}`,
@@ -39,6 +40,17 @@ export const t = {
     ],
     openQuestions:
       'Questions sans choix (ouvertes, énigmes, avis à chaud) : répondez à voix haute, révélez la réponse, puis l’animateur valide ou non.',
+    competitiveTitle: 'Mode compétitif',
+    coopTitle: 'Mode coopératif',
+    coopIntro:
+      'De 1 à 6 joueurs font équipe contre l’adversaire du thème, qui avance sur sa piste à chaque erreur.',
+    coopSteps: [
+      'L’équipe choisit une catégorie encore à gagner (ou laisse le dé décider).',
+      'Tout le monde discute, puis le porte-parole du tour donne la réponse finale. Le rôle tourne à chaque question.',
+      'Bonne réponse : l’équipe gagne le jeton de la catégorie.',
+      'Mauvaise réponse ou temps écoulé : l’adversaire avance d’une étape.',
+      'L’équipe gagne si elle réunit les 6 jetons avant que l’adversaire n’atteigne le bout de sa piste.',
+    ],
   },
 
   themes: {

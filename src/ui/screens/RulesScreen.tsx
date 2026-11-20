@@ -15,9 +15,17 @@ export function RulesScreen({ onBack }: Props) {
       <h1 ref={titleRef} tabIndex={-1}>
         {t.rules.title}
       </h1>
+      <h2>{t.rules.competitiveTitle}</h2>
       <p>{t.rules.intro}</p>
       <ol class="rules-list">
         {t.rules.steps.map((step) => (
+          <li key={step}>{step}</li>
+        ))}
+      </ol>
+      <h2>{t.rules.coopTitle}</h2>
+      <p>{t.rules.coopIntro}</p>
+      <ol class="rules-list">
+        {t.rules.coopSteps.map((step) => (
           <li key={step}>{step}</li>
         ))}
       </ol>

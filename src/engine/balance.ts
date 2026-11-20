@@ -5,8 +5,12 @@
 import type { CoopLevel } from './types';
 
 export const COOP_BALANCE = {
-  /** Longueur de la piste selon le niveau de l'adversaire (erreurs permises = longueur − 1). */
-  trackLength: { facile: 10, normal: 8, difficile: 6 } as Record<
+  /**
+   * Longueur de la piste selon le niveau de l'adversaire (erreurs permises = longueur − 1).
+   * Chances de victoire (1 bonne réponse par gemme) selon le taux de bonnes réponses :
+   *   piste 8 : 71 % à 50 %, 90 % à 60 % ; piste 6 : 50 % / 75 % ; piste 5 : 38 % / 63 %.
+   */
+  trackLength: { facile: 8, normal: 6, difficile: 5 } as Record<
     Exclude<CoopLevel, 'perso'>,
     number
   >,

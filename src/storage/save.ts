@@ -6,7 +6,15 @@
 import { STORAGE_PREFIX } from '../config';
 import { CATEGORY_IDS, DIFFICULTIES } from '../content/categories';
 import type { ThemePack } from '../content/types';
-import { createQuestionBank, type GameConfig, type GameState, type PlayerSetup } from '../engine';
+import {
+  COOP_BALANCE,
+  createQuestionBank,
+  type AnyGameState,
+  type CoopLevel,
+  type GameConfig,
+  type GameModeId,
+  type PlayerSetup,
+} from '../engine';
 
 const GAME_KEY = `${STORAGE_PREFIX}partie`;
 const PREFS_KEY = `${STORAGE_PREFIX}preferences`;
@@ -43,15 +51,32 @@ const isObject = (x: unknown): x is Record<string, unknown> =>
 // Partie en cours
 // ---------------------------------------------------------------------------
 
+/**
+ * Format de sauvegarde.
+ * - v1 : parties compétitives uniquement (sans champ `mode`).
+ * - v2 : les deux modes ; `game.mode` vaut 'competitive' ou 'coop'.
+ */
+export const SAVE_VERSION = 2;
+
 export interface SavedGame {
-  version: 1;
+  version: typeof SAVE_VERSION;
   savedAt: string;
-  game: GameState;
+  game: AnyGameState;
 }
 
-export function saveGame(game: GameState, now = new Date()) {
-  const save: SavedGame = { version: 1, savedAt: now.toISOString(), game };
+export function saveGame(game: AnyGameState, now = new Date()) {
+  const save: SavedGame = { version: SAVE_VERSION, savedAt: now.toISOString(), game };
   write(GAME_KEY, save);
+}
+
+/** Convertit une sauvegarde v1 (compétitive, sans mode) au format v2 ; null si inconnue. */
+export function migrateSave(raw: unknown): Record<string, unknown> | null {
+  if (!isObject(raw) || typeof raw.savedAt !== 'string') return null;
+  if (raw.version === SAVE_VERSION) return raw;
+  if (raw.version === 1 && isObject(raw.game)) {
+    return { ...raw, version: SAVE_VERSION, game: { mode: 'competitive', ...raw.game } };
+  }
+  return null;
 }
 
 export function clearSavedGame() {
@@ -62,8 +87,10 @@ export function clearSavedGame() {
  * Vérifie qu'une partie sauvegardée est encore jouable avec le contenu actuel :
  * thèmes présents, questions posées toujours existantes, état cohérent.
  */
-export function isPlayable(game: unknown, packs: readonly ThemePack[]): game is GameState {
+export function isPlayable(game: unknown, packs: readonly ThemePack[]): game is AnyGameState {
   if (!isObject(game) || game.version !== 1) return false;
+  const coop = game.mode === 'coop';
+  if (!coop && game.mode !== undefined && game.mode !== 'competitive') return false;
   if (!['roll', 'choose', 'question', 'result'].includes(game.phase as string)) return false;
   if (!isObject(game.config) || !Array.isArray(game.players) || !Array.isArray(game.askedIds)) {
     return false;
@@ -74,11 +101,12 @@ export function isPlayable(game: unknown, packs: readonly ThemePack[]): game is 
   if (!config.difficulties?.every((d) => DIFFICULTIES.includes(d))) return false;
 
   const players = game.players as unknown[];
-  if (players.length < 2) return false;
+  if (players.length < (coop ? COOP_BALANCE.players.min : 2)) return false;
   for (const p of players) {
     if (!isObject(p) || typeof p.name !== 'string' || !Array.isArray(p.tokens)) return false;
     if (!(p.tokens as unknown[]).every((c) => CATEGORY_IDS.includes(c as never))) return false;
   }
+  if (coop && !isPlayableCoop(game)) return false;
   if (
     typeof game.currentPlayer !== 'number' ||
     game.currentPlayer < 0 ||
@@ -96,10 +124,21 @@ export function isPlayable(game: unknown, packs: readonly ThemePack[]): game is 
   return true;
 }
 
+/** Champs propres au mode coopératif : équipe, piste et position de l'adversaire. */
+function isPlayableCoop(game: Record<string, unknown>): boolean {
+  const config = game.config as Record<string, unknown>;
+  const length = config.trackLength;
+  if (typeof length !== 'number' || length < COOP_BALANCE.customTrack.min) return false;
+  if (typeof game.threat !== 'number' || game.threat < 0 || game.threat >= length) return false;
+  const team = game.team;
+  if (!isObject(team) || !Array.isArray(team.tokens) || !isObject(team.progress)) return false;
+  return (team.tokens as unknown[]).every((c) => CATEGORY_IDS.includes(c as never));
+}
+
 /** Partie sauvegardée, ou null si absente / illisible / plus compatible avec le contenu. */
 export function loadGame(packs: readonly ThemePack[]): SavedGame | null {
-  const save = read(GAME_KEY);
-  if (!isObject(save) || save.version !== 1 || typeof save.savedAt !== 'string') return null;
+  const save = migrateSave(read(GAME_KEY));
+  if (!save) return null;
   if (!isPlayable(save.game, packs)) {
     clearSavedGame();
     return null;
@@ -111,10 +150,35 @@ export function loadGame(packs: readonly ThemePack[]): SavedGame | null {
 // Préférences (derniers thèmes, joueurs et réglages)
 // ---------------------------------------------------------------------------
 
+/** Réglages mémorisés : ceux du mode compétitif, plus le mode et les options coopératives. */
+export type PreferredConfig = Omit<GameConfig, 'themeIds'> & {
+  mode?: GameModeId;
+  coopLevel?: CoopLevel;
+  coopTrack?: number;
+  categoryPick?: 'choice' | 'random';
+};
+
 export interface Preferences {
   themeIds: string[];
   players: PlayerSetup[];
-  config: Omit<GameConfig, 'themeIds'>;
+  config: PreferredConfig;
+}
+
+/** Retire les options coopératives invalides (les valeurs par défaut s'appliqueront). */
+function cleanConfig(raw: Record<string, unknown>): PreferredConfig {
+  const config = { ...raw };
+  if (config.mode !== 'competitive' && config.mode !== 'coop') delete config.mode;
+  if (!['facile', 'normal', 'difficile', 'perso'].includes(config.coopLevel as string)) {
+    delete config.coopLevel;
+  }
+  const { min, max } = COOP_BALANCE.customTrack;
+  if (typeof config.coopTrack !== 'number' || config.coopTrack < min || config.coopTrack > max) {
+    delete config.coopTrack;
+  }
+  if (config.categoryPick !== 'choice' && config.categoryPick !== 'random') {
+    delete config.categoryPick;
+  }
+  return config as unknown as PreferredConfig;
 }
 
 export function savePreferences(prefs: Preferences) {
@@ -135,13 +199,14 @@ export function loadPreferences(packs: readonly ThemePack[]): Preferences | null
       typeof p.color === 'string' &&
       typeof p.pawn === 'string',
   );
-  if (players.length < 2) return null;
+  // Une équipe coopérative peut ne compter qu'un joueur.
+  if (players.length < COOP_BALANCE.players.min) return null;
   return {
     themeIds: (raw.themeIds as unknown[]).filter(
       (id): id is string => typeof id === 'string' && packs.some((p) => p.theme.id === id),
     ),
     players,
-    config: raw.config as unknown as Preferences['config'],
+    config: cleanConfig(raw.config),
   };
 }
 

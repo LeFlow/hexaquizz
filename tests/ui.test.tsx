@@ -364,6 +364,19 @@ describe('mode coopératif', () => {
     expect(findButton(t.setup.start)!.disabled).toBe(true);
   });
 
+  it('une partie coopérative quittée se reprend depuis l’accueil', () => {
+    goToSetup();
+    chooseCoop();
+    clickText(t.setup.start);
+    click(root.querySelector('.category-choice'));
+    clickText(t.game.quit);
+    clickText(t.game.quitYes);
+    expect(root.textContent).toContain('Équipe contre Thanos');
+    clickText(t.home.resume);
+    expect(root.querySelector('[role=progressbar]')).not.toBeNull();
+    expect(root.querySelector('#question-prompt')).not.toBeNull();
+  });
+
   it('victoire : l’équipe valide les 6 catégories', () => {
     vi.useFakeTimers();
     const errors = vi.spyOn(console, 'error');
@@ -388,7 +401,7 @@ describe('mode coopératif', () => {
     expect(root.textContent).toContain(t.coop.enemyAdvances('Thanos'));
     const bar = root.querySelector('[role=progressbar]')!;
     expect(bar.getAttribute('aria-valuenow')).toBe('1');
-    expect(bar.getAttribute('aria-valuetext')).toContain('Erreurs encore permises : 6');
+    expect(bar.getAttribute('aria-valuetext')).toContain('Erreurs encore permises : 4');
     click(root.querySelector('.result .btn--primary'));
     playCoop(false);
     expect(heading()).toContain(t.coop.defeatTitle('Thanos'));
