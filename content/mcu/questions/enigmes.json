@@ -2279,5 +2279,352 @@
     "answer": "Avengers: Endgame",
     "explanation": "Sur Morag, Nébula et Rhodey observent Peter Quill de 2014, qu’ils assomment ensuite.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1374",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🐜🐝👻",
+    "hint": "Un film",
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "🐜 Ant-Man ; 🐝 la Guêpe ; 👻 Ghost, leur adversaire qui traverse la matière.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-1375",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🟣🧤💎💨",
+    "hint": "Un film",
+    "answer": "Avengers: Infinity War",
+    "explanation": "🟣 Thanos ; 🧤 le Gant de l’Infini ; 💎 les Pierres ; 💨 la moitié des êtres vivants réduits en poussière.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1376",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🛡️🏛️🟥💪",
+    "hint": "Un film",
+    "answer": "Captain America: Brave New World",
+    "explanation": "🛡️ Sam Wilson, nouveau Captain America ; 🏛️ la présidence américaine ; 🟥💪 le président Ross devenu un colosse rouge.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-1377",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🟥⚔️🟨🐾",
+    "hint": "Un film",
+    "answer": "Deadpool & Wolverine",
+    "explanation": "🟥⚔️ Deadpool en rouge et ses katanas ; 🟨🐾 Wolverine, en costume jaune, et ses griffes.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-1378",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "4️⃣🔥🪨👶🪐",
+    "hint": "Un film",
+    "answer": "Les 4 Fantastiques : Premiers pas",
+    "explanation": "4️⃣ les quatre héros ; 🔥 la Torche humaine ; 🪨 la Chose ; 👶 le bébé de Reed et Sue ; 🪐 Galactus, dévoreur de planètes.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-1379",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "⏳🌍🌋🗿",
+    "hint": "Un film",
+    "answer": "Les Éternels",
+    "explanation": "⏳ des immortels présents depuis 7 000 ans ; 🌍 la Terre ; 🌋 le Céleste qui veut en émerger ; 🗿 changé en pierre à la fin.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1380",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🦝🌳🎧🔮",
+    "hint": "Un film",
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "🦝 Rocket ; 🌳 Groot ; 🎧 le baladeur de Peter Quill ; 🔮 l’Orbe qui renferme une Pierre.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1381",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🪐👨‍👦🏹",
+    "hint": "Un film",
+    "answer": "Les Gardiens de la Galaxie Vol. 2",
+    "explanation": "🪐 Ego, la planète vivante ; 👨‍👦 un père et son fils ; 🏹 la flèche de Yondu, le vrai père de cœur.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-1382",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "⚡*️⃣🌑",
+    "hint": "Un film",
+    "answer": "Thunderbolts*",
+    "explanation": "⚡ le nom de l’équipe ; *️⃣ l’astérisque du titre ; 🌑 l’ombre qui engloutit New York.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-1383",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "😈⚖️🕶️🏙️",
+    "hint": "Une série",
+    "answer": "Daredevil: Born Again",
+    "explanation": "😈 le « diable » de Hell’s Kitchen ; ⚖️ l’avocat Matt Murdock ; 🕶️ ses lunettes noires ; 🏙️ New York, dont Fisk devient maire.",
+    "tags": ["serie:daredevil-born-again"]
+  },
+  {
+    "id": "mcu-1384",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🤟🏞️👊",
+    "hint": "Une série",
+    "answer": "Echo",
+    "explanation": "🤟 Maya communique en langue des signes ; 🏞️ l’Oklahoma de sa famille ; 👊 une combattante redoutable.",
+    "tags": ["serie:echo"]
+  },
+  {
+    "id": "mcu-1385",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🦾❤️🧥😈",
+    "hint": "Une série",
+    "answer": "Ironheart",
+    "explanation": "🦾 l’armure ; ❤️ le cœur du nom ; 🧥 la cape magique de Parker Robbins ; 😈 Méphisto, qui apparaît à la fin.",
+    "tags": ["serie:ironheart"]
+  },
+  {
+    "id": "mcu-1386",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🐺🌕⬛⬜",
+    "hint": "Un téléfilm",
+    "answer": "Werewolf by Night",
+    "explanation": "🐺 le loup-garou ; 🌕 la pleine lune ; ⬛⬜ le noir et blanc.",
+    "tags": ["serie:werewolf-by-night"]
+  },
+  {
+    "id": "mcu-1387",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "❓👁️🌌",
+    "hint": "Une série",
+    "answer": "What If…?",
+    "explanation": "❓ « Et si… ? » ; 👁️ Uatu, qui observe sans intervenir ; 🌌 le multivers.",
+    "tags": ["serie:what-if"]
+  },
+  {
+    "id": "mcu-1388",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🎄🎁🥓🚀",
+    "hint": "Un téléfilm",
+    "answer": "Les Gardiens de la Galaxie : Joyeuses Fêtes",
+    "explanation": "🎄 Noël ; 🎁 un cadeau pour Peter ; 🥓 Kevin Bacon (bacon !) ; 🚀 les Gardiens.",
+    "tags": ["serie:les-gardiens-de-la-galaxie-joyeuses-fetes"]
+  },
+  {
+    "id": "mcu-1389",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé la course-poursuite où le raton laveur pilote comme un fou à travers un champ d'astéroïdes… poursuivi par une flotte de drones dorés. »",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 2",
+    "explanation": "Les Souverains, vexés par le vol de Rocket, pilotent leurs vaisseaux à distance.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-1390",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré l'immortel devenu star de Bollywood, qui fait filmer toute la mission par son valet… pour son documentaire. »",
+    "choices": [
+      "Les Éternels",
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Black Panther",
+      "Thor: Love and Thunder"
+    ],
+    "answer": "Les Éternels",
+    "explanation": "Kingo entraîne Karun dans l’aventure, caméra au poing.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1391",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'héroïne, déprimée, confie qu'elle se sent vide… avant d'affronter une ombre qui engloutit les habitants de New York. »",
+    "choices": [
+      "Thunderbolts*",
+      "Black Widow",
+      "Hawkeye",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "Thunderbolts*",
+    "explanation": "Yelena Belova finit par aider Bob à affronter sa propre noirceur.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-1392",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le président des États-Unis se transforme en géant rouge en pleine crise… et où le nouveau Captain America doit l'arrêter. »",
+    "choices": [
+      "Captain America: Brave New World",
+      "Falcon et le Soldat de l'hiver",
+      "L'Incroyable Hulk",
+      "Captain America: Civil War"
+    ],
+    "answer": "Captain America: Brave New World",
+    "explanation": "Thaddeus Ross devient le Hulk rouge ; Sam Wilson l’affronte.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-1393",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où une famille de héros, dans un New York rétro des années 60, tente d'empêcher un géant cosmique d'avaler la Terre… quitte à déplacer la planète. »",
+    "choices": [
+      "Les 4 Fantastiques : Premiers pas",
+      "Les Éternels",
+      "The Marvels",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Les 4 Fantastiques : Premiers pas",
+    "explanation": "Reed Richards imagine de téléporter la Terre loin de Galactus.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-1394",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La série où l'agente britannique prend le sérum à la place du petit gars de Brooklyn… et devient la super-soldate. »",
+    "choices": ["What If…?", "Captain America: First Avenger", "Agent Carter", "Loki"],
+    "answer": "What If…?",
+    "explanation": "Peggy Carter devient Captain Carter dans le premier épisode.",
+    "tags": ["serie:what-if"]
+  },
+  {
+    "id": "mcu-1395",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le téléfilm en noir et blanc où des chasseurs de monstres s'affrontent dans un manoir… et où le héros cache un secret très poilu. »",
+    "choices": ["Werewolf by Night", "Moon Knight", "Doctor Strange", "Agatha All Along"],
+    "answer": "Werewolf by Night",
+    "explanation": "Jack Russell est lui-même un loup-garou.",
+    "tags": ["serie:werewolf-by-night"]
+  },
+  {
+    "id": "mcu-1396",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où une combattante sourde rentre dans sa famille en Oklahoma… pour échapper au caïd qui l'a élevée. »",
+    "choices": ["Echo", "Hawkeye", "Daredevil: Born Again", "Ironheart"],
+    "answer": "Echo",
+    "explanation": "Maya Lopez fuit Wilson Fisk et renoue avec ses racines choctaws.",
+    "tags": ["serie:echo"]
+  },
+  {
+    "id": "mcu-1397",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où une jeune génie de Chicago, virée de sa fac, bricole une armure… et s'associe à un voleur à la cape magique. »",
+    "choices": [
+      "Ironheart",
+      "Spider-Man: Homecoming",
+      "Iron Man",
+      "Black Panther: Wakanda Forever"
+    ],
+    "answer": "Ironheart",
+    "explanation": "Riri Williams rejoint la bande de Parker Robbins pour financer son armure.",
+    "tags": ["serie:ironheart"]
+  },
+  {
+    "id": "mcu-1398",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La série où l'avocat aveugle reprend du service après la mort de son meilleur ami… pendant que son pire ennemi devient maire. »",
+    "choices": ["Daredevil: Born Again", "Echo", "She-Hulk : Avocate", "Hawkeye"],
+    "answer": "Daredevil: Born Again",
+    "explanation": "Foggy Nelson est tué ; Wilson Fisk est élu maire de New York.",
+    "tags": ["serie:daredevil-born-again"]
+  },
+  {
+    "id": "mcu-1399",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le spécial de Noël où deux héros débarquent à Hollywood pour kidnapper un acteur… en guise de cadeau pour leur chef. »",
+    "choices": [
+      "Les Gardiens de la Galaxie : Joyeuses Fêtes",
+      "Hawkeye",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Thor: Love and Thunder"
+    ],
+    "answer": "Les Gardiens de la Galaxie : Joyeuses Fêtes",
+    "explanation": "Mantis et Drax enlèvent Kevin Bacon pour Peter Quill.",
+    "tags": ["serie:les-gardiens-de-la-galaxie-joyeuses-fetes"]
   }
 ]
