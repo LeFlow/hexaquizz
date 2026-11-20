@@ -29,6 +29,10 @@ export const DEFAULT_CONFIG: Omit<GameConfig, 'themeIds'> = {
 export interface PlayerSetup {
   name: string;
   color: string;
+  /**
+   * Ancien symbole du pion. Conservé pour la compatibilité des sauvegardes ;
+   * l'interface affiche désormais une silhouette commune, seule la couleur se choisit.
+   */
   pawn: string;
 }
 

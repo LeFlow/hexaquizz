@@ -269,3 +269,23 @@ describe('légende des jetons', () => {
     expect(titles).toContain('Temps — Chronologie, dates, ordre des films');
   });
 });
+
+describe('couleurs des joueurs', () => {
+  it('ne propose plus de choix de pion, seulement la couleur', () => {
+    goToSetup();
+    const labels = [...root.querySelectorAll('.field__label')].map((l) => l.textContent);
+    expect(labels).toContain(t.setup.color);
+    expect(labels).not.toContain('Pion');
+  });
+
+  it('refuse deux joueurs de la même couleur, avec un message clair', () => {
+    goToSetup();
+    const [first, second] = root.querySelectorAll<HTMLSelectElement>('.player-setup select');
+    act(() => {
+      second!.value = first!.value;
+      second!.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    act(() => root.querySelector('form')!.requestSubmit());
+    expect(root.querySelector('[role=alert]')?.textContent).toContain('même couleur');
+  });
+});

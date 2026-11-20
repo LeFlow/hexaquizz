@@ -57,6 +57,12 @@ export function validateSetup(config: GameConfig, players: PlayerSetup[], bank: 
   const names = players.map((p) => p.name.trim().toLowerCase());
   if (names.some((n) => n.length === 0)) throw new GameError('Chaque joueur doit avoir un nom.');
   if (new Set(names).size !== names.length) throw new GameError('Deux joueurs ont le même nom.');
+  const colors = players.map((p) => p.color.toLowerCase());
+  if (new Set(colors).size !== colors.length) {
+    throw new GameError(
+      'Deux joueurs ont la même couleur : choisis-en une différente pour chacun.',
+    );
+  }
   if (bank.questions.length === 0) throw new GameError('Aucune question pour ces thèmes.');
 }
 

@@ -81,6 +81,11 @@ describe('createGame', () => {
       { players: [PLAYERS[0]!, { ...PLAYERS[1]!, name: 'alice' }] },
       /même nom/,
     ],
+    [
+      'deux couleurs identiques',
+      { players: [PLAYERS[0]!, { ...PLAYERS[1]!, color: PLAYERS[0]!.color.toUpperCase() }] },
+      /même couleur/,
+    ],
     ['aucune difficulté', { config: { difficulties: [] } }, /difficulté/],
     ['0 jeton à gagner', { config: { tokensToWin: 0 } }, /jetons/],
     ['7 jetons à gagner', { config: { tokensToWin: 7 } }, /jetons/],
@@ -359,7 +364,7 @@ describe('simulation de parties complètes (vrai contenu)', () => {
     const bank = createQuestionBank(themePacks, themeIds);
     const players = Array.from({ length: playerCount }, (_, i) => ({
       name: `Joueur ${i + 1}`,
-      color: '#000000',
+      color: `#00000${i}`,
       pawn: 'cercle',
     }));
     let state = newGame(bank, { ...DEFAULT_CONFIG, themeIds }, seed, players);

@@ -3,7 +3,6 @@ import { LIMITS } from '../../config';
 import { DIFFICULTIES, type Difficulty } from '../../content/categories';
 import { DEFAULT_CONFIG, type GameConfig, type PlayerSetup } from '../../engine';
 import { t } from '../../i18n/fr';
-import { PAWN_SHAPES } from '../components/Shape';
 import { CategoryLegend } from '../components/CategoryLegend';
 import { ThemeBar } from '../components/ThemeBar';
 import { useAutoFocus } from '../hooks';
@@ -22,8 +21,8 @@ export function defaultPlayers(count = 2): PlayerSetup[] {
 function newPlayer(index: number, existing: PlayerSetup[]): PlayerSetup {
   const color =
     PLAYER_COLORS.find((c) => !existing.some((p) => p.color === c)) ?? PLAYER_COLORS[0]!;
-  const pawn = PAWN_SHAPES.find((s) => !existing.some((p) => p.pawn === s)) ?? PAWN_SHAPES[0]!;
-  return { name: t.setup.defaultName(index + 1), color, pawn };
+  // Le pion est désormais une silhouette commune : seule la couleur se choisit.
+  return { name: t.setup.defaultName(index + 1), color, pawn: 'joueur' };
 }
 
 export type SetupValues = Omit<GameConfig, 'themeIds'>;
@@ -79,7 +78,7 @@ export function SetupScreen(props: Props) {
           <ol class="player-setup-list">
             {players.map((p, i) => (
               <li key={i} class="player-setup">
-                <Pawn pawn={p.pawn} color={p.color} size={40} />
+                <Pawn color={p.color} size={44} />
                 <label class="field field--grow">
                   <span class="sr-only">{t.setup.playerName(i + 1)}</span>
                   <input
@@ -100,19 +99,6 @@ export function SetupScreen(props: Props) {
                     {PLAYER_COLORS.map((c) => (
                       <option key={c} value={c}>
                         {t.playerColors[c]}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label class="field">
-                  <span class="field__label">{t.setup.pawn}</span>
-                  <select
-                    value={p.pawn}
-                    onChange={(e) => updatePlayer(i, { pawn: e.currentTarget.value })}
-                  >
-                    {PAWN_SHAPES.map((s) => (
-                      <option key={s} value={s}>
-                        {t.pawns[s]}
                       </option>
                     ))}
                   </select>

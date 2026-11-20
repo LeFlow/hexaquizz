@@ -90,6 +90,10 @@ Autres fichiers clés :
 - Déroulé d'un tour à l'écran : `TurnIntro` (transition plein cadre au changement de joueur) →
   `RollPanel` → `CategoryDie` (dé 3D, le moteur a déjà tiré la catégorie ; état local `rolling`)
   → `QuestionPanel` (verdict visible ~1 s avant `ANSWER`) → `ResultPanel`.
+- Joueurs : pion = silhouette « utilisateur » (`Pawn`) à la couleur du joueur ; seule la couleur se
+  choisit et elle doit être unique (contrôlé par le moteur). Le nom est toujours affiché à côté du pion,
+  donc un joueur n'est jamais identifié par la seule couleur. Le champ `pawn` n'est gardé que pour
+  la compatibilité des sauvegardes.
 - Joueur actif toujours visible : variable CSS `--player` sur `.game` → cadre `.player-frame`,
   `.turn-banner`, carte de score agrandie.
 - Ambiance : `ThemeBar` (emblème + nom du thème, toujours visible), `Backdrop` (fond `cosmos` /

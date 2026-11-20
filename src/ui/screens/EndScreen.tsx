@@ -65,7 +65,7 @@ export function EndScreen({ game, skin, onPlayAgain, onHome }: Props) {
             </div>
           )}
           <div class="end__trophy" aria-hidden="true">
-            <Pawn pawn={winner.pawn} color={winner.color} size={104} />
+            <Pawn color={winner.color} size={104} />
             {/* Sans bandeau, les jetons du vainqueur s'affichent sous son pion. */}
             {!skin.images.victory && (
               <span class="end__tokens">
@@ -95,7 +95,7 @@ export function EndScreen({ game, skin, onPlayAgain, onHome }: Props) {
           {ranking(game).map(({ player, rank }) => (
             <li key={player.id} class="ranking__row">
               <span class="ranking__rank">{t.end.rankLine(rank)}</span>
-              <Pawn pawn={player.pawn} color={player.color} size={30} />
+              <Pawn color={player.color} size={30} />
               <span class="ranking__name">{player.name}</span>
               <span class="muted small">
                 {t.game.tokensCount(

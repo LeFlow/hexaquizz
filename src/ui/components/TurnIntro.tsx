@@ -17,7 +17,7 @@ export function TurnIntro({ player, tokensToWin, skin, onGo }: Props) {
   return (
     <section class="turn-intro" style={{ '--player': player.color }}>
       <div class="turn-intro__pawn" aria-hidden="true">
-        <Pawn pawn={player.pawn} color={player.color} size={120} />
+        <Pawn color={player.color} size={120} />
       </div>
       <h2 ref={titleRef} tabIndex={-1} class="turn-intro__title">
         {t.game.turnOf(player.name)}

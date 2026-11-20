@@ -52,7 +52,7 @@ function PlayerCard({
       aria-current={active ? 'true' : undefined}
     >
       <div class="player-card__head">
-        <Pawn pawn={player.pawn} color={player.color} size={26} />
+        <Pawn color={player.color} size={26} />
         <span class="player-card__name">{player.name}</span>
         {active && <span class="player-card__turn">{t.game.yourTurn}</span>}
         <span class="player-card__count" aria-hidden="true">

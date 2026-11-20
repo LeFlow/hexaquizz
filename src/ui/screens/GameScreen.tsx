@@ -86,7 +86,7 @@ export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
         ) : (
           <>
             <div class="turn-banner">
-              <Pawn pawn={player.pawn} color={player.color} size={30} />
+              <Pawn color={player.color} size={30} />
               <span>{t.game.turnOf(player.name)}</span>
             </div>
 

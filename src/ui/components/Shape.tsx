@@ -47,5 +47,3 @@ export function Shape({ shape, color, filled = true, size = 24, class: className
     </svg>
   );
 }
-
-export const PAWN_SHAPES = ['cercle', 'carre', 'triangle', 'losange', 'etoile', 'hexagone'];

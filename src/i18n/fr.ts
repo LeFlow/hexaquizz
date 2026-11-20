@@ -57,7 +57,6 @@ export const t = {
     playerName: (n: number) => `Nom du joueur ${n}`,
     defaultName: (n: number) => `Joueur ${n}`,
     color: 'Couleur',
-    pawn: 'Pion',
     removePlayer: (name: string) => `Retirer ${name}`,
     addPlayer: 'Ajouter un joueur',
     optionsTitle: 'Options',
@@ -89,15 +88,6 @@ export const t = {
     '#F472B6': 'Rose',
     '#FBBF24': 'Ambre',
     '#A78BFA': 'Lavande',
-  } as Record<string, string>,
-
-  pawns: {
-    cercle: 'Cercle',
-    carre: 'Carré',
-    triangle: 'Triangle',
-    losange: 'Losange',
-    etoile: 'Étoile',
-    hexagone: 'Hexagone',
   } as Record<string, string>,
 
   questionTypes: {

@@ -24,9 +24,8 @@ describe('accords du français', () => {
 });
 
 describe('joueurs par défaut', () => {
-  it('ont chacun une couleur et un pion différents', () => {
+  it('ont chacun une couleur différente', () => {
     const players = defaultPlayers(6);
     expect(new Set(players.map((p) => p.color)).size).toBe(6);
-    expect(new Set(players.map((p) => p.pawn)).size).toBe(6);
   });
 });
