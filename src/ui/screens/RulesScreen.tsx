@@ -11,7 +11,7 @@ export function RulesScreen({ onBack }: Props) {
   useEffect(() => titleRef.current?.focus(), []);
 
   return (
-    <main class="screen">
+    <main class="screen screen--narrow">
       <h1 ref={titleRef} tabIndex={-1}>
         {t.rules.title}
       </h1>

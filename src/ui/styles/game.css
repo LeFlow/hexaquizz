@@ -239,7 +239,7 @@ select:focus-visible {
 
 /* ---------- Partie ---------- */
 .game {
-  max-width: 56rem;
+  max-width: 76rem;
   margin: 0 auto;
   padding: 1rem;
 }
@@ -266,7 +266,7 @@ select:focus-visible {
 /* Tableau des scores */
 .scoreboard__list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
   gap: 0.5rem;
   margin: 0;
   padding: 0;
@@ -624,4 +624,20 @@ select:focus-visible {
 .history p {
   flex: 1 1 18rem;
   margin: 0;
+}
+
+/* Le nom peut se raccourcir, jamais le badge « à toi » ni le compteur. */
+.player-card__name {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.player-card__turn,
+.player-card__count {
+  flex: none;
+  white-space: nowrap;
+}
+
+.player-card__count {
+  margin-left: 0;
 }

@@ -35,7 +35,7 @@ h1:focus {
 
 /* Mise en page des écrans */
 .screen {
-  max-width: 40rem;
+  max-width: 60rem;
   margin: 0 auto;
   padding: 2rem 1rem;
 }
@@ -131,4 +131,17 @@ h1:focus {
 
 .small {
   font-size: 0.875rem;
+}
+
+/* Grand écran d'ordinateur : tout est légèrement agrandi (textes, boutons, pierres en rem). */
+@media (min-width: 1200px) {
+  html {
+    font-size: 112.5%;
+  }
+}
+
+/* Les écrans de pure lecture (accueil, règles) restent plus étroits pour le confort de lecture. */
+.screen--center,
+.screen--narrow {
+  max-width: 44rem;
 }
