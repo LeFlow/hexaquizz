@@ -5,15 +5,9 @@
 import { CATEGORY_IDS, DIFFICULTIES, type CategoryId } from '../content/categories';
 import type { Question } from '../content/types';
 import { LIMITS } from '../config';
-import {
-  availableCategories,
-  drawQuestion,
-  getQuestion,
-  hasChoices,
-  isCorrectAnswer,
-  type QuestionBank,
-} from './deck';
-import { pick, shuffle, type RngState } from './rng';
+import { availableCategories, hasChoices, type QuestionBank } from './deck';
+import { pick, type RngState } from './rng';
+import { drawFor, evaluate, expectPhase as expectPhaseIn, questionOf } from './turn';
 import {
   GameError,
   type AnswerResult,
@@ -77,6 +71,7 @@ export function createGame(
   validateSetup(config, players, bank);
   return {
     version: 1,
+    mode: 'competitive',
     config: { ...config, themeIds: [...config.themeIds], difficulties: [...config.difficulties] },
     players: players.map((p, i): PlayerState => ({
       id: `p${i + 1}`,
@@ -109,8 +104,11 @@ export function activePlayer(state: GameState): PlayerState {
   return state.players[state.currentPlayer]!;
 }
 
-export function currentQuestion(state: GameState, bank: QuestionBank): Question | null {
-  return state.current ? getQuestion(bank, state.current.questionId) : null;
+export function currentQuestion(
+  state: { current: GameState['current'] },
+  bank: QuestionBank,
+): Question | null {
+  return questionOf(state, bank);
 }
 
 /** La question en cours se joue-t-elle en « révéler puis juger » ? */
@@ -130,9 +128,7 @@ export function missingCategories(state: GameState, bank: QuestionBank, player: 
 // ---------------------------------------------------------------------------
 
 function expectPhase(state: GameState, ...phases: GameState['phase'][]) {
-  if (!phases.includes(state.phase)) {
-    throw new GameError(`Action impossible pendant la phase « ${state.phase} ».`);
-  }
+  expectPhaseIn(state.phase, ...phases);
 }
 
 function finishExhausted(state: GameState): GameState {
@@ -148,35 +144,15 @@ function updatePlayer(
 
 /** Tire une question dans la catégorie et passe en phase « question ». */
 function startQuestion(state: GameState, category: CategoryId, bank: QuestionBank): GameState {
-  const [draw, rngAfterDraw] = drawQuestion(
-    bank,
-    category,
-    state.config.difficulties,
-    state.askedIds,
-    state.rng,
-    state.recentIds,
-  );
-  if (!draw) throw new GameError(`Plus aucune question dans la catégorie « ${category} ».`);
-
-  const q = draw.question;
-  let rng = rngAfterDraw;
-  let choices: string[] | null = null;
-  if ('choices' in q && q.choices) [choices, rng] = shuffle(rng, q.choices);
-
+  const drawn = drawFor(state, category, bank);
   const player = activePlayer(state);
   return {
     ...state,
-    rng,
+    rng: drawn.rng,
     phase: 'question',
-    current: {
-      category,
-      questionId: q.id,
-      choices,
-      isBonus: player.tokens.includes(category),
-      difficultyFallback: draw.difficultyFallback,
-    },
+    current: { ...drawn.current, isBonus: player.tokens.includes(category) },
     lastResult: null,
-    askedIds: [...state.askedIds, q.id],
+    askedIds: drawn.askedIds,
     questionsThisTurn: state.questionsThisTurn + 1,
     players: updatePlayer(state, (p) => ({
       ...p,
@@ -317,23 +293,12 @@ export function gameReducer(state: GameState, action: GameAction, bank: Question
       return startQuestion(state, action.category, bank);
     }
 
-    case 'ANSWER': {
-      expectPhase(state, 'question');
-      const q = currentQuestion(state, bank)!;
-      if (!hasChoices(q)) throw new GameError('Cette question se valide avec JUDGE.');
-      return resolveAnswer(state, isCorrectAnswer(q, action.given), action.given, false);
-    }
-
-    case 'JUDGE': {
-      expectPhase(state, 'question');
-      const q = currentQuestion(state, bank)!;
-      if (hasChoices(q)) throw new GameError('Cette question se valide avec ANSWER.');
-      return resolveAnswer(state, action.correct, null, false);
-    }
-
+    case 'ANSWER':
+    case 'JUDGE':
     case 'TIMEOUT': {
       expectPhase(state, 'question');
-      return resolveAnswer(state, false, null, true);
+      const { correct, given, timedOut } = evaluate(action, currentQuestion(state, bank)!);
+      return resolveAnswer(state, correct, given, timedOut);
     }
 
     case 'CONTINUE': {

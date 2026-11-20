@@ -77,8 +77,17 @@ export interface AnswerResult {
   tokenWon: CategoryId | null;
 }
 
+/** Modes de jeu disponibles. */
+export type GameModeId = 'competitive' | 'coop';
+
+/**
+ * État d'une partie compétitive (mode historique). Le nom `GameState` est conservé
+ * pour ne pas toucher au code existant ; `AnyGameState` couvre tous les modes.
+ */
 export interface GameState {
   version: 1;
+  /** Absent dans les anciennes sauvegardes : vaut alors « competitive ». */
+  mode?: 'competitive';
   config: GameConfig;
   players: PlayerState[];
   currentPlayer: number;
@@ -121,4 +130,61 @@ export class GameError extends Error {
     super(message);
     this.name = 'GameError';
   }
+}
+
+export type CompetitiveState = GameState;
+
+// ---------------------------------------------------------------------------
+// Mode coopératif : l'équipe contre un adversaire qui avance sur une piste
+// ---------------------------------------------------------------------------
+
+/** Niveau de l'adversaire : il fixe la longueur de la piste (voir balance.ts). */
+export type CoopLevel = 'facile' | 'normal' | 'difficile' | 'perso';
+
+export interface CoopConfig {
+  themeIds: string[];
+  difficulties: Difficulty[];
+  /** Bonnes réponses nécessaires dans une catégorie pour la valider : 1 à 3. */
+  answersPerToken: number;
+  /** Chrono par question (discussion + réponse), ou null. Temps écoulé = erreur. */
+  timerSeconds: number | null;
+  level: CoopLevel;
+  /** Nombre d'étapes de la piste : l'adversaire gagne en atteignant la dernière. */
+  trackLength: number;
+  /** L'équipe choisit la catégorie (« Laisser le dé décider » reste possible), ou tirage imposé. */
+  categoryPick: 'choice' | 'random';
+}
+
+export interface CoopState {
+  version: 1;
+  mode: 'coop';
+  config: CoopConfig;
+  /** Joueurs de l'équipe ; `currentPlayer` désigne le porte-parole du tour. */
+  players: PlayerState[];
+  currentPlayer: number;
+  phase: Phase;
+  current: CurrentQuestion | null;
+  lastResult: AnswerResult | null;
+  askedIds: string[];
+  recentIds?: string[];
+  /** Numéro de tour : une question = un tour (le porte-parole change à chaque tour). */
+  turn: number;
+  rng: RngState;
+  /** Catégories validées par l'équipe, et progression vers les autres. */
+  team: { tokens: CategoryId[]; progress: Partial<Record<CategoryId, number>> };
+  /** Position de l'adversaire : de 0 (départ) à trackLength (il atteint son but). */
+  threat: number;
+  /** Bonnes réponses d'affilée, et meilleure série de la partie. */
+  streak: number;
+  bestStreak: number;
+  /** Questions posées et réussies par catégorie (statistiques de fin). */
+  categoryStats: Partial<Record<CategoryId, { asked: number; correct: number }>>;
+  outcome: 'victory' | 'defeat' | 'exhausted' | null;
+}
+
+/** Une partie, quel que soit son mode. */
+export type AnyGameState = GameState | CoopState;
+
+export function isCoop(state: AnyGameState): state is CoopState {
+  return state.mode === 'coop';
 }
