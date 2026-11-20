@@ -1241,3 +1241,17 @@
     transform: translate(var(--dx), var(--dy)) scale(0.4);
   }
 }
+
+/* Dernière erreur : le message pulse doucement pendant les 3 s qui précèdent la poussière. */
+.enemy-advances--final {
+  animation: final-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes final-pulse {
+  from {
+    box-shadow: 0 0 0 transparent;
+  }
+  to {
+    box-shadow: 0 0 18px color-mix(in srgb, var(--danger) 60%, transparent);
+  }
+}

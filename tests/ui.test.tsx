@@ -420,6 +420,40 @@ describe('mode coopératif', () => {
     click(root.querySelector('.result .btn--primary'));
     playCoop(false);
     expect(heading()).toContain(t.coop.defeatTitle('Thanos'));
+    vi.useRealTimers();
+  });
+
+  it('défaite : sans clic, la poussière puis l’écran de fin s’enchaînent seuls', () => {
+    vi.useFakeTimers();
+    goToSetup();
+    chooseCoop();
+    const level = root.querySelector<HTMLSelectElement>('.options-grid select')!;
+    act(() => {
+      level.value = 'perso';
+      level.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    const track = root.querySelectorAll<HTMLSelectElement>('.options-grid select')[1]!;
+    act(() => {
+      track.value = '4';
+      track.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    clickText(t.setup.start);
+    // Trois erreurs « cliquées », la quatrième est fatale.
+    for (let i = 0; i < 4; i++) {
+      if (root.querySelector('.category-choice')) click(root.querySelector('.category-choice'));
+      answer(false);
+      if (i < 3) click(root.querySelector('.result .btn--primary'));
+    }
+    expect(root.textContent).toContain(t.coop.defeatComing('Thanos'));
+    act(() => {
+      vi.advanceTimersByTime(3000);
+    });
+    expect(root.querySelector('.snap')).not.toBeNull();
+    act(() => {
+      vi.advanceTimersByTime(15000);
+    });
+    expect(heading()).toContain(t.coop.defeatTitle('Thanos'));
+    expect(root.querySelector('.coop-stats')).not.toBeNull();
     expect(root.textContent).toContain('claque des doigts');
     vi.useRealTimers();
   });

@@ -18,7 +18,7 @@ interface Props {
 /** Éléments qui s'effritent, un par un, dans un ordre aléatoire. */
 const TARGETS = '.team-token, .team-tokens__title, .turn-banner, .track, .snap__title';
 /** Pause avant le premier effritement, durée d'un effritement, écart max entre deux départs. */
-const WAIT_MS = 1200;
+const WAIT_MS = 300;
 const DUST_MS = 2200;
 const SPREAD_MS = 2600;
 /** Temps laissé sur l'écran vide avant l'écran de fin. */

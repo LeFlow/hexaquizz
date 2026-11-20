@@ -1,4 +1,5 @@
 /** Panneaux de tour du mode coopératif : choix de la catégorie et résultat. */
+import { useEffect } from 'preact/hooks';
 import type { CategoryId } from '../../content/categories';
 import type { Question } from '../../content/types';
 import { workImage } from '../../content/personalImages';
@@ -53,6 +54,9 @@ interface ResultProps {
   dispatch: (action: GameAction) => void;
 }
 
+/** Après la réponse fatale, délai avant que l'interface ne tombe en poussière. */
+export const DEFEAT_DELAY_MS = 3000;
+
 const label = (v: string | boolean) => (typeof v === 'boolean' ? boolLabel(v) : v);
 
 export function CoopResultPanel({ game, bank, question, skin, dispatch }: ResultProps) {
@@ -63,6 +67,13 @@ export function CoopResultPanel({ game, bank, question, skin, dispatch }: Result
   const work = workImage(skin.images, question.tags);
   const progress = game.team.progress[result.category];
   const nextSpeaker = game.players[(game.currentPlayer + 1) % game.players.length]!;
+
+  // Défaite : pas besoin de cliquer, la suite s'enchaîne d'elle-même.
+  useEffect(() => {
+    if (step !== 'defeat') return;
+    const timer = setTimeout(() => dispatch({ type: 'CONTINUE' }), DEFEAT_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [step, dispatch]);
 
   const title = result.timedOut
     ? t.result.timeout
@@ -81,7 +92,13 @@ export function CoopResultPanel({ game, bank, question, skin, dispatch }: Result
         {title}
       </h2>
 
-      {!result.correct && (
+      {step === 'defeat' && (
+        <p class="enemy-advances enemy-advances--final" role="status">
+          <span aria-hidden="true">{skin.coop.antagonist.icon} </span>
+          {t.coop.defeatComing(skin.coop.antagonist.name)}
+        </p>
+      )}
+      {!result.correct && step !== 'defeat' && (
         <p class="enemy-advances" role="status">
           <span aria-hidden="true">{skin.coop.antagonist.icon} </span>
           {t.coop.enemyAdvances(skin.coop.antagonist.name)}

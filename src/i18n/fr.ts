@@ -259,6 +259,7 @@ export const t = {
     tokenOwned: (feminine: boolean) => (feminine ? 'Obtenue' : 'Obtenu'),
     tokenMissing: 'À gagner',
     skipSnap: 'Passer',
+    defeatComing: (enemy: string) => `${enemy} atteint son but… La partie est perdue.`,
     snapTitle: (enemy: string) => `${enemy} a atteint son but…`,
     teamTokens: (toks: string) => `${toks.charAt(0).toUpperCase()}${toks.slice(1)} de l'équipe`,
     teamSummary: (n: number, toks: string, cats: string) =>
