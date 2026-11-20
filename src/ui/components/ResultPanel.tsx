@@ -54,18 +54,13 @@ export function ResultPanel({ game, bank, question, skin, dispatch }: Props) {
           <Shape shape={skin.tokenShape} color={category.color} size={36} />
           <span>
             <span aria-hidden="true">{category.icon} </span>
-            {t.result.tokenWon(player.name, skin.vocabulary.token, category.name)}
+            {t.result.tokenWon(player.name, skin.vocabulary, category.name)}
           </span>
         </p>
       )}
       {result.correct && !result.isBonus && !result.tokenWon && progress && (
         <p class="muted">
-          {t.result.progress(
-            progress,
-            game.config.answersPerToken,
-            category.name,
-            skin.vocabulary.token,
-          )}
+          {t.result.progress(progress, game.config.answersPerToken, category.name, skin.vocabulary)}
         </p>
       )}
       {result.correct && result.isBonus && step === 'choose' && (

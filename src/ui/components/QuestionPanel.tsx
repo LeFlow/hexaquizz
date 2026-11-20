@@ -86,7 +86,7 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
         {current.isBonus && <span class="tag tag--accent">{t.question.bonus}</span>}
       </div>
 
-      {current.isBonus && <p class="muted small">{t.question.bonusHint(skin.vocabulary.token)}</p>}
+      {current.isBonus && <p class="muted small">{t.question.bonusHint(skin.vocabulary)}</p>}
       {current.difficultyFallback && <p class="muted small">{t.question.fallback}</p>}
       <p class="muted small">
         {t.game.questionNumber(game.questionsThisTurn, game.config.maxQuestionsPerTurn)}

@@ -60,6 +60,7 @@
   "vocabulary": {
     "token": "gemme",
     "tokens": "gemmes",
-    "winTitle": "Tu as réuni toutes les gemmes !"
+    "winTitle": "Tu as réuni toutes les gemmes !",
+    "feminine": true
   }
 }

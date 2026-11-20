@@ -349,8 +349,11 @@
   transform: rotateX(-90deg) translateZ(56px);
 }
 
-.die--landed .die__cube {
-  filter: drop-shadow(0 0 22px var(--accent));
+/* Lueur sur les faces : un `filter` sur le cube casserait la 3D (le dé disparaîtrait). */
+.die--landed .die__face {
+  box-shadow:
+    inset 0 0 20px color-mix(in srgb, var(--c) 55%, transparent),
+    0 0 26px color-mix(in srgb, var(--accent) 70%, transparent);
 }
 
 .die-shadow {

@@ -50,6 +50,8 @@ export const themeSchema = z.strictObject({
     token: text,
     tokens: text,
     winTitle: text,
+    /** Le mot du jeton est féminin (« la gemme ») : accorde les articles. */
+    feminine: z.boolean().optional(),
   }),
 });
 

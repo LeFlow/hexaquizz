@@ -12,6 +12,7 @@ export interface Vocabulary {
   token: string;
   tokens: string;
   winTitle: string;
+  feminine?: boolean;
 }
 
 export const DEFAULT_VOCABULARY: Vocabulary = {

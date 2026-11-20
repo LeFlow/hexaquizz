@@ -135,8 +135,8 @@ export const t = {
     rollTitle: 'À toi de lancer le dé !',
     rollHint: 'Le dé choisit la catégorie de ta question.',
     chooseTitle: 'Choisis la catégorie',
-    chooseHint: (tok: string) =>
-      `Question bonus réussie ! Choisis la catégorie de ta prochaine question. Les catégories marquées « à gagner » te rapportent un ${tok}.`,
+    chooseHint: (v: TokenWord) =>
+      `Question bonus réussie ! Choisis la catégorie de ta prochaine question. Les catégories marquées « à gagner » te rapportent ${un(v)}.`,
     toWin: 'à gagner',
     owned: 'déjà gagnée',
     questionNumber: (n: number, max: number) => `Question ${n} sur ${max} max ce tour`,
@@ -145,8 +145,8 @@ export const t = {
   question: {
     bonus: 'Question bonus',
     themeTag: (name: string) => `Thème : ${name}`,
-    bonusHint: (tok: string) =>
-      `Tu as déjà ce ${tok} : une bonne réponse te laisse choisir la suite.`,
+    bonusHint: (v: TokenWord) =>
+      `Tu as déjà ${ce(v)} : une bonne réponse te laisse choisir la suite.`,
     difficulty: (label: string) => `Difficulté : ${label}`,
     fallback: 'Plus de question à la difficulté choisie : difficulté voisine.',
     choicesLabel: 'Choix de réponse',
@@ -171,9 +171,9 @@ export const t = {
     timeout: 'Temps écoulé !',
     yourAnswer: (a: string) => `Ta réponse : ${a}`,
     answerWas: (a: string) => `La bonne réponse : ${a}`,
-    tokenWon: (name: string, tok: string, cat: string) => `${name} gagne le ${tok} « ${cat} » !`,
-    progress: (n: number, total: number, cat: string, tok: string) =>
-      `Encore ${total - n} bonne(s) réponse(s) en « ${cat} » pour gagner ce ${tok}.`,
+    tokenWon: (name: string, v: TokenWord, cat: string) => `${name} gagne ${le(v)} « ${cat} » !`,
+    progress: (n: number, total: number, cat: string, v: TokenWord) =>
+      `Encore ${total - n} bonne(s) réponse(s) en « ${cat} » pour gagner ${ce(v)}.`,
     bonusWon: 'Question bonus réussie : tu choisis la prochaine catégorie.',
     continue: {
       victory: 'Voir la victoire',
@@ -207,3 +207,18 @@ const startsWithVowel = (name: string) => /^[aeiouyhàâäéèêëîïôöùûü
 
 /** « d'Alice » / « de Bruno » (élision devant une voyelle ou un h). */
 export const de = (name: string) => (startsWithVowel(name) ? `d’${name}` : `de ${name}`);
+
+/** Mot du jeton fourni par le thème (« gemme », féminin ; « jeton », masculin). */
+export interface TokenWord {
+  token: string;
+  feminine?: boolean;
+}
+
+/** « la gemme » / « le jeton » (élision devant une voyelle : « l'étoile »). */
+export const le = (v: TokenWord) =>
+  startsWithVowel(v.token) ? `l’${v.token}` : `${v.feminine ? 'la' : 'le'} ${v.token}`;
+/** « une gemme » / « un jeton ». */
+export const un = (v: TokenWord) => `${v.feminine ? 'une' : 'un'} ${v.token}`;
+/** « cette gemme » / « ce jeton » / « cet étoile ». */
+export const ce = (v: TokenWord) =>
+  `${v.feminine ? 'cette' : startsWithVowel(v.token) ? 'cet' : 'ce'} ${v.token}`;

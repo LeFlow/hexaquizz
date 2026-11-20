@@ -11,7 +11,9 @@ import type { Skin } from '../skin';
 export const PLAYER_COLORS = Object.keys(t.playerColors);
 
 export function defaultPlayers(count = 2): PlayerSetup[] {
-  return Array.from({ length: count }, (_, i) => newPlayer(i, []));
+  const players: PlayerSetup[] = [];
+  for (let i = 0; i < count; i++) players.push(newPlayer(i, players));
+  return players;
 }
 
 /** Nouveau joueur avec une couleur et un pion pas encore utilisés. */

@@ -47,7 +47,7 @@ export function ChoosePanel({ game, bank, skin, dispatch }: PanelProps) {
       <h2 ref={titleRef} tabIndex={-1}>
         {t.game.chooseTitle}
       </h2>
-      <p class="muted">{t.game.chooseHint(skin.vocabulary.token)}</p>
+      <p class="muted">{t.game.chooseHint(skin.vocabulary)}</p>
       <div class="category-grid">
         {sorted.map((c) => {
           const owned = player.tokens.includes(c);
