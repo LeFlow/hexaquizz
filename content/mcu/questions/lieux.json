@@ -1350,5 +1350,123 @@
     "answer": "177A Bleecker Street",
     "explanation": "Le sanctuaire est situé dans le quartier de Greenwich Village.",
     "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0970",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans L'Incroyable Hulk, dans quelle favela de Rio de Janeiro Bruce Banner se cache-t-il ?",
+    "choices": ["Rocinha", "Copacabana", "Ipanema", "Lapa"],
+    "answer": "Rocinha",
+    "explanation": "Il y travaille dans une usine d'embouteillage.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0971",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans L'Incroyable Hulk, dans quelle université Betty Ross travaille-t-elle ?",
+    "choices": ["Culver", "Empire State", "MIT", "Columbia"],
+    "answer": "Culver",
+    "explanation": "Bruce y revient pour récupérer ses données de recherche.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0972",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, devant quel célèbre cinéma d’Hollywood Happy Hogan est-il grièvement blessé ?",
+    "choices": [
+      "Le Chinese Theatre",
+      "Le Hollywood Bowl",
+      "L'Egyptian Theatre",
+      "Le Dolby Theatre"
+    ],
+    "answer": "Le Chinese Theatre",
+    "explanation": "L'explosion, signée par un homme d'Extremis, est attribuée au Mandarin.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0973",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, près de quel monument anglais Erik Selvig court-il tout nu ?",
+    "choices": ["Stonehenge", "Big Ben", "Le palais de Buckingham", "Le Tower Bridge"],
+    "answer": "Stonehenge",
+    "explanation": "Encore marqué par le contrôle de Loki, il a des comportements étranges.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0974",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Thor: Love and Thunder, où Jane Foster est-elle accueillie par Heimdall ?",
+    "choices": ["Au Valhalla", "À Asgard", "Sur Vanaheim", "Dans le plan ancestral"],
+    "answer": "Au Valhalla",
+    "explanation": "Morte en héroïne, Jane rejoint le paradis des guerriers.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0975",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans The Marvels, comment s’appelle la station spatiale dirigée par Nick Fury ?",
+    "choices": ["S.A.B.E.R.", "Le Triskelion", "Le Damoclès", "Le Benatar"],
+    "answer": "S.A.B.E.R.",
+    "explanation": "Les flerkens y avalent l’équipage pour l’évacuer.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0976",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans The Marvels, de quelle planète Dar-Benn est-elle la dirigeante ?",
+    "choices": ["Hala", "Tarnax", "Aladna", "Xandar"],
+    "answer": "Hala",
+    "explanation": "La guerre civile kree a ravagé Hala, dont le soleil s’éteint.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0977",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, comment s’appelle la société du Maître de l’Évolution, dont le siège est fait de matière organique ?",
+    "choices": ["Orgocorp", "Cyberdyne", "Roxxon", "Nova Corps"],
+    "answer": "Orgocorp",
+    "explanation": "Les Gardiens y cherchent le dossier de Rocket.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0978",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin des Gardiens de la Galaxie Vol. 3, où part Peter Quill ?",
+    "choices": [
+      "Sur Terre, retrouver son grand-père",
+      "Sur Contre-Terre",
+      "Sur Xandar",
+      "À Kamar-Taj"
+    ],
+    "answer": "Sur Terre, retrouver son grand-père",
+    "explanation": "Il quitte les Gardiens pour renouer avec sa famille.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
   }
 ]

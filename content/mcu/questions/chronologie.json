@@ -1479,5 +1479,115 @@
     "answer": "Avengers: Endgame",
     "explanation": "Il dure un peu plus de trois heures.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1004",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Iron Man 3 se déroule pendant les fêtes de Noël.",
+    "answer": true,
+    "explanation": "L'histoire a lieu à Noël 2012, quelques mois après la bataille de New York.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-1005",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule Iron Man 3 ?",
+    "choices": ["2012", "2011", "2013", "2014"],
+    "answer": "2012",
+    "explanation": "Tony souffre encore de la bataille de New York, survenue la même année.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-1006",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de L'Incroyable Hulk, combien de jours sans incident affiche le compteur de Bruce Banner ?",
+    "choices": ["158", "31", "365", "1 000"],
+    "answer": "158",
+    "explanation": "Bruce compte les jours depuis sa dernière transformation.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-1007",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, depuis combien de temps Thor et Jane sont-ils séparés quand ils se retrouvent ?",
+    "choices": [
+      "Huit ans, sept mois et six jours",
+      "Cinq ans tout juste",
+      "Deux ans et trois mois",
+      "Dix ans, un mois et un jour"
+    ],
+    "answer": "Huit ans, sept mois et six jours",
+    "explanation": "Thor tient le compte exact, ce qui en dit long.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-1008",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en dernier ?",
+    "choices": [
+      "The Marvels",
+      "Black Panther: Wakanda Forever",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Les Gardiens de la Galaxie Vol. 3"
+    ],
+    "answer": "The Marvels",
+    "explanation": "Novembre 2023, après Quantumania (février) et Les Gardiens Vol. 3 (mai).",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-1009",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule Thor : Le Monde des ténèbres ?",
+    "choices": ["2013", "2011", "2012", "2015"],
+    "answer": "2013",
+    "explanation": "L'action se situe un an après la bataille de New York.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-1010",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, à quel siècle naît Namor ?",
+    "choices": ["Au XVIe siècle", "Au XIIe siècle", "Au XVIIIe siècle", "Au XXe siècle"],
+    "answer": "Au XVIe siècle",
+    "explanation": "Sa mère a consommé la plante au vibranium à l'époque de la colonisation espagnole.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-1011",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": [
+      "Iron Man 3",
+      "Thor : Le Monde des ténèbres",
+      "Captain America : Le Soldat de l'hiver",
+      "Les Gardiens de la Galaxie"
+    ],
+    "answer": "Iron Man 3",
+    "explanation": "Iron Man 3 ouvre la Phase 2 en 2013.",
+    "tags": ["film:iron-man-3"]
   }
 ]

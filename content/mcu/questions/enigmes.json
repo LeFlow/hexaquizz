@@ -1941,5 +1941,157 @@
     "answer": "Iron Man 2",
     "explanation": "Nick Fury vient parler à Tony, installé dans l'enseigne géante d'un vendeur de beignets.",
     "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1012",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🎄🔥🎭",
+    "hint": "Un film",
+    "answer": "Iron Man 3",
+    "explanation": "🎄 l’histoire se déroule à Noël ; 🔥 les soldats brûlants d’Extremis ; 🎭 le Mandarin n’est qu’un acteur.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-1013",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🌊🪶🐆",
+    "hint": "Un film",
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "🌊 le royaume sous-marin de Talokan ; 🪶 Namor, vénéré comme le serpent à plumes ; 🐆 une nouvelle Panthère noire.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-1014",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🐈🔄💫",
+    "hint": "Un film",
+    "answer": "The Marvels",
+    "explanation": "🐈 les flerkens, ces faux chats ; 🔄 les héroïnes échangent de place ; 💫 leurs pouvoirs liés à la lumière.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-1015",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où une ado de Jersey City se retrouve d'un coup dans l'espace à la place de son idole… pendant que celle-ci atterrit dans le salon de sa famille. »",
+    "choices": ["The Marvels", "Captain Marvel", "Les Éternels", "Spider-Man: Far From Home"],
+    "answer": "The Marvels",
+    "explanation": "Kamala Khan et Carol Danvers échangent de place dès qu’elles utilisent leurs pouvoirs.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-1016",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé la jeune génie du MIT qui bricole son armure… et se retrouve traquée parce que son détecteur de vibranium dérange un roi sous-marin. »",
+    "choices": [
+      "Black Panther: Wakanda Forever",
+      "Black Panther",
+      "Iron Man 3",
+      "Spider-Man: Homecoming"
+    ],
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "Riri Williams attire l’attention de Namor, qui veut protéger le secret de Talokan.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-1017",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai halluciné : le héros affronte son double maléfique… à coups de notes de musique qui sortent littéralement des partitions. »",
+    "choices": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Doctor Strange",
+      "Spider-Man: No Way Home",
+      "Les Gardiens de la Galaxie Vol. 2"
+    ],
+    "answer": "Doctor Strange in the Multiverse of Madness",
+    "explanation": "Strange et sa variante corrompue se battent en projetant des notes de musique.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-1018",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, pris dans une tempête bizarre, voit apparaître des centaines de copies de lui-même… qui finissent en pyramide humaine. »",
+    "choices": [
+      "Ant-Man et la Guêpe : Quantumania",
+      "Ant-Man",
+      "Ant-Man et la Guêpe",
+      "Avengers: Endgame"
+    ],
+    "answer": "Ant-Man et la Guêpe : Quantumania",
+    "explanation": "Dans la tempête de probabilités, les Scott s’entraident pour récupérer le noyau.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-1019",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai pleuré devant les souvenirs d'un petit raton laveur et de ses amis de labo — une loutre, un morse et une lapine — qui rêvaient de voir le ciel. »",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Avengers: Endgame"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 3",
+    "explanation": "Les flashbacks racontent l'enfance de Rocket chez le Maître de l'Évolution.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-1020",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où un dieu vaniteux en jupette préside un concile… et laisse le héros tout nu devant l'assemblée d'un simple geste. »",
+    "choices": ["Thor: Love and Thunder", "Thor: Ragnarok", "Thor", "Les Éternels"],
+    "answer": "Thor: Love and Thunder",
+    "explanation": "Zeus dévêtit Thor d’un geste à la Cité de l’Omnipotence.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-1021",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros saute d'un hélicoptère en plein vol, au-dessus de New York, exprès pour se transformer. »",
+    "choices": ["L'Incroyable Hulk", "Avengers", "Thor: Ragnarok", "Avengers: Infinity War"],
+    "answer": "L'Incroyable Hulk",
+    "explanation": "Bruce Banner se jette dans le vide pour affronter l’Abomination à Harlem.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-1022",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le héros sans armure qui fabrique des armes de fortune avec des articles de quincaillerie… pour s'infiltrer chez le terroriste. »",
+    "choices": ["Iron Man 3", "Iron Man", "Iron Man 2", "Spider-Man: Homecoming"],
+    "answer": "Iron Man 3",
+    "explanation": "Tony bricole son arsenal avant de s’introduire dans le repaire du Mandarin à Miami.",
+    "tags": ["film:iron-man-3"]
   }
 ]

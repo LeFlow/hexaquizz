@@ -1228,5 +1228,114 @@
     "answer": "Le Quinjet",
     "explanation": "On le voit dès Avengers (2012).",
     "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0979",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans L'Incroyable Hulk, que porte Bruce Banner au poignet pour éviter de se transformer ?",
+    "choices": [
+      "Un cardiofréquencemètre",
+      "Un bracelet en vibranium",
+      "Une montre en adamantium",
+      "Un bracelet électronique"
+    ],
+    "answer": "Un cardiofréquencemètre",
+    "explanation": "Il doit garder son pouls sous 200 battements par minute.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0980",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin d’Iron Man 3, quel cadeau Tony Stark fait-il à Harley Keener ?",
+    "choices": [
+      "Un garage rempli de matériel high-tech",
+      "Une armure miniature",
+      "Une voiture de sport",
+      "Un stage chez Stark Industries"
+    ],
+    "answer": "Un garage rempli de matériel high-tech",
+    "explanation": "Il le remercie de l’avoir aidé dans le Tennessee.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0981",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, quelle arme de Thor semble jalouse quand il retrouve Mjolnir ?",
+    "choices": ["Stormbreaker", "Gungnir", "L'Épée d'Odin", "La lance de Valkyrie"],
+    "answer": "Stormbreaker",
+    "explanation": "Le film joue sur la « rivalité » entre la hache et l’ancien marteau.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0982",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, quelle arme Thor dérobe-t-il à Zeus ?",
+    "choices": ["Son éclair", "Son trident", "Son bouclier", "Sa lance"],
+    "answer": "Son éclair",
+    "explanation": "Thor transperce Zeus avec, puis l’emporte.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0983",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans The Marvels, quelle arme Dar-Benn manie-t-elle ?",
+    "choices": [
+      "Le marteau de Ronan l'Accusateur",
+      "L’épée de Gorr",
+      "Le Gant de Nano",
+      "Le sceptre de Loki"
+    ],
+    "answer": "Le marteau de Ronan l'Accusateur",
+    "explanation": "Elle manie l'arme universelle de Ronan, mort dans Les Gardiens de la Galaxie.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0984",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, grâce à quoi le peuple de Talokan respire-t-il sous l’eau ?",
+    "choices": [
+      "Une plante imprégnée de vibranium",
+      "Des branchies greffées",
+      "Un casque de vibranium",
+      "Une bénédiction de Bast"
+    ],
+    "answer": "Une plante imprégnée de vibranium",
+    "explanation": "Les ancêtres de Namor l'ont consommée pour fuir les colons et les maladies.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0985",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans L'Incroyable Hulk, que reçoit Emil Blonsky pour rivaliser avec Hulk ?",
+    "choices": [
+      "Une version du sérum du super-soldat",
+      "Une armure Stark",
+      "Du sang de Bruce Banner seulement",
+      "Le traitement Extremis"
+    ],
+    "answer": "Une version du sérum du super-soldat",
+    "explanation": "Il y ajoutera plus tard du sang de Banner, ce qui le transforme en Abomination.",
+    "tags": ["film:l-incroyable-hulk"]
   }
 ]

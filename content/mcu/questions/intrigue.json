@@ -2327,5 +2327,260 @@
     "answer": "Ronan a tué sa femme et sa fille",
     "explanation": "Drax cherche à venger sa famille, ce qui le rend parfois imprudent.",
     "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0986",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, combien de passagers tombés d’Air Force One Iron Man rattrape-t-il en plein ciel ?",
+    "choices": ["13", "4", "8", "21"],
+    "answer": "13",
+    "explanation": "Ils forment une chaîne humaine, comme un « jeu des tonneaux de singes ».",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0987",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin d’Iron Man 3, que fait Tony Stark de son réacteur Arc après son opération ?",
+    "choices": [
+      "Il le jette à la mer",
+      "Il le donne à Pepper",
+      "Il le garde dans une vitrine",
+      "Il l'installe sur l'armure Mark 42"
+    ],
+    "answer": "Il le jette à la mer",
+    "explanation": "Libéré des éclats d'obus, il n'en a plus besoin pour vivre.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0988",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin d’Iron Man 3, que fait Tony de toutes ses armures pour prouver à Pepper qu’il change ?",
+    "choices": [
+      "Il les fait exploser",
+      "Il les offre à l’armée",
+      "Il les enferme dans un coffre",
+      "Il les envoie dans l’espace"
+    ],
+    "answer": "Il les fait exploser",
+    "explanation": "Elles explosent dans le ciel comme un feu d’artifice.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0989",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, qui Aldrich Killian enlève-t-il pour le tuer en direct ?",
+    "choices": ["Le président des États-Unis", "Le vice-président", "Nick Fury", "Le général Ross"],
+    "answer": "Le président des États-Unis",
+    "explanation": "Le président Ellis est attaché dans l’armure Iron Patriot.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0990",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, comment s’appelle le groupe de recherche fondé par Aldrich Killian ?",
+    "choices": ["AIM", "HYDRA", "Roxxon", "Les Dix Anneaux"],
+    "answer": "AIM",
+    "explanation": "Advanced Idea Mechanics : il y développe Extremis.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0991",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, comment s’appelle l’alignement des Neuf Royaumes que Malekith veut exploiter ?",
+    "choices": ["La Convergence", "Le Ragnarok", "Le Snap", "L'Incursion"],
+    "answer": "La Convergence",
+    "explanation": "Les frontières entre les mondes deviennent alors poreuses.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0992",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, à qui Sif et Volstagg confient-ils l’Éther ?",
+    "choices": ["Au Collectionneur", "À Odin", "Au Grand Maître", "À Heimdall"],
+    "answer": "Au Collectionneur",
+    "explanation": "Asgard gardant déjà le Tesseract, ils jugent risqué d’y réunir deux Pierres.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0993",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Thor : Le Monde des ténèbres, la mort de Loki sur Svartalfheim est en réalité une ruse.",
+    "answer": true,
+    "explanation": "Il réapparaît à la fin sous les traits d’Odin.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0994",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, quelle entité Gorr veut-il atteindre pour exaucer son vœu ?",
+    "choices": ["L'Éternité", "Le Tribunal vivant", "L'Infini", "Celestial Arishem"],
+    "answer": "L'Éternité",
+    "explanation": "Elle exauce le vœu du premier qui l'atteint, au cœur de l'univers.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0995",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, pourquoi Mjolnir se reconstitue-t-il pour Jane Foster ?",
+    "choices": [
+      "Thor lui avait demandé de toujours la protéger",
+      "Odin l’avait ensorcelé",
+      "Jane l’a réparé en laboratoire",
+      "L’Éternité l’a réveillé"
+    ],
+    "answer": "Thor lui avait demandé de toujours la protéger",
+    "explanation": "Thor l’avait fait sans s’en rendre compte, des années plus tôt.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0996",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans The Marvels, pourquoi les Kree surnomment-ils Carol Danvers « l’Annihilatrice » ?",
+    "choices": [
+      "Elle a détruit l'Intelligence Suprême",
+      "Elle a fait exploser leur soleil",
+      "Elle a tué Ronan",
+      "Elle a rasé la capitale des Skrulls"
+    ],
+    "answer": "Elle a détruit l'Intelligence Suprême",
+    "explanation": "Sa destruction a plongé Hala dans la guerre civile.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0997",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe : Quantumania, dans quel phénomène Scott voit-il apparaître des centaines de versions de lui-même ?",
+    "choices": ["Une tempête de probabilités", "Une incursion", "Un trou de ver", "La Convergence"],
+    "answer": "Une tempête de probabilités",
+    "explanation": "Chaque version est un « Scott possible » selon ses choix.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0998",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Que montre la scène en milieu de générique d’Ant-Man et la Guêpe : Quantumania ?",
+    "choices": [
+      "Un conseil de variantes de Kang",
+      "Le retour de MODOK",
+      "Loki face à Celui qui demeure",
+      "Cassie dans les Jeunes Vengeurs"
+    ],
+    "answer": "Un conseil de variantes de Kang",
+    "explanation": "Des milliers de Kang se réunissent, inquiets de la mort de l’un d’eux.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0999",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, pourquoi les Gardiens ne peuvent-ils pas soigner Rocket blessé ?",
+    "choices": [
+      "Un dispositif implanté le tuerait",
+      "Il refuse les soins",
+      "Ils n’ont plus de vaisseau",
+      "Mantis l'interdit"
+    ],
+    "answer": "Un dispositif implanté le tuerait",
+    "explanation": "Il leur faut le code caché dans les dossiers d’Orgocorp.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-1000",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début des Gardiens de la Galaxie Vol. 3, quelle chanson Rocket écoute-t-il en version acoustique ?",
+    "choices": ["Creep", "Hooked on a Feeling", "Mr. Blue Sky", "Come and Get Your Love"],
+    "answer": "Creep",
+    "explanation": "C’est une version de la chanson de Radiohead.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-1001",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange in the Multiverse of Madness, quel monstre géant à un œil attaque America Chavez à New York ?",
+    "choices": ["Gargantos", "Dormammu", "Shuma-Gorath", "Le Léviathan"],
+    "answer": "Gargantos",
+    "explanation": "Ce monstre tentaculaire est inspiré de Shuma-Gorath, dont il ne porte pas le nom.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-1002",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange in the Multiverse of Madness, comment Strange rejoint-il Wanda pour la combattre à la fin ?",
+    "choices": [
+      "Il possède le corps d'un de ses variants mort",
+      "Il traverse un portail",
+      "Il emprunte le pouvoir d’America",
+      "Il utilise la Pierre du Temps"
+    ],
+    "answer": "Il possède le corps d'un de ses variants mort",
+    "explanation": "Il utilise le Darkhold pour marcher dans les rêves, poursuivi par des âmes damnées.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-1003",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, pourquoi Okoye perd-elle son titre de générale des Dora Milaje ?",
+    "choices": [
+      "Riri Williams et Shuri ont été enlevées sous sa protection",
+      "Elle a trahi la reine",
+      "Elle a refusé de combattre",
+      "Elle a laissé Namor entrer au Wakanda"
+    ],
+    "answer": "Riri Williams et Shuri ont été enlevées sous sa protection",
+    "explanation": "La reine Ramonda la démet de ses fonctions.",
+    "tags": ["film:black-panther-wakanda-forever"]
   }
 ]
