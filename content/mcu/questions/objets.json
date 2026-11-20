@@ -1592,5 +1592,97 @@
     "answer": "Les hologrammes",
     "explanation": "Tony l’avait présentée dans Captain America: Civil War ; Beck se sent spolié.",
     "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-1191",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, où Tony trouve-t-il la clé d'un nouvel élément pour remplacer le palladium ?",
+    "choices": [
+      "Dans la maquette de la Stark Expo laissée par son père",
+      "Dans un carnet d’Anton Vanko",
+      "Dans les archives du SHIELD",
+      "Dans le Tesseract"
+    ],
+    "answer": "Dans la maquette de la Stark Expo laissée par son père",
+    "explanation": "Howard avait caché la structure de l’élément dans le plan de l’exposition.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1194",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, que fabrique Ivan Vanko pour Justin Hammer à la Stark Expo ?",
+    "choices": [
+      "Une armée de drones armés",
+      "Une armure géante",
+      "Un missile nucléaire",
+      "Un réacteur Arc portatif"
+    ],
+    "answer": "Une armée de drones armés",
+    "explanation": "Il les pirate pour qu’ils s’en prennent à Iron Man.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1197",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, quelle substance Natasha injecte-t-elle à Tony pour atténuer son empoisonnement ?",
+    "choices": [
+      "Du dioxyde de lithium",
+      "Du vibranium liquide",
+      "De l’adrénaline",
+      "Du sérum du super-soldat"
+    ],
+    "answer": "Du dioxyde de lithium",
+    "explanation": "Un remède provisoire fourni par Nick Fury, le temps que Tony trouve mieux.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1210",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), quel est le mot de passe du wi-fi de Kamar-Taj ?",
+    "choices": ["Shamballa", "Dormammu", "Agamotto", "Vishanti"],
+    "answer": "Shamballa",
+    "explanation": "Une touche d’humour : à Kamar-Taj, la magie n’empêche pas le wi-fi.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1211",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, que présente Howard Stark à l'exposition des Mondes futurs en 1943 ?",
+    "choices": [
+      "Une voiture volante",
+      "Un réacteur Arc",
+      "Un robot domestique",
+      "Un bouclier en vibranium"
+    ],
+    "answer": "Une voiture volante",
+    "explanation": "La voiture décolle… puis retombe aussitôt.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1214",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, quels rayons achèvent la transformation de Steve après l'injection du sérum ?",
+    "choices": ["Les Vita-Rays", "Les rayons gamma", "Les rayons cosmiques", "Les rayons X"],
+    "answer": "Les Vita-Rays",
+    "explanation": "Howard Stark pilote la machine pendant l’expérience.",
+    "tags": ["film:captain-america-first-avenger"]
   }
 ]

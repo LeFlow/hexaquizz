@@ -1666,5 +1666,99 @@
     "answer": "Dans la Forge des mondes",
     "explanation": "Ils se croyaient originaires d’Olympie : Arishem leur a menti.",
     "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1196",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, dans quel parc du Queens se tient la Stark Expo ?",
+    "choices": ["Flushing Meadows", "Central Park", "Prospect Park", "Battery Park"],
+    "answer": "Flushing Meadows",
+    "explanation": "Le site a accueilli de vraies expositions universelles, en 1939 et 1964.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1202",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début d'Ant-Man (2015), de quelle prison californienne Scott Lang sort-il ?",
+    "choices": ["San Quentin", "Alcatraz", "Folsom", "Le Raft"],
+    "answer": "San Quentin",
+    "explanation": "Il y a purgé sa peine pour un cambriolage justicier.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1206",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), dans quelle dimension les sorciers peuvent-ils combattre sans abîmer le monde réel ?",
+    "choices": [
+      "La Dimension miroir",
+      "La Dimension noire",
+      "Le Royaume quantique",
+      "Le plan astral"
+    ],
+    "answer": "La Dimension miroir",
+    "explanation": "Les bâtiments s’y plient comme dans un kaléidoscope.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1207",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), dans quel sanctuaire Strange remonte-t-il le temps pour annuler la destruction ?",
+    "choices": ["Hong Kong", "Londres", "New York", "Katmandou"],
+    "answer": "Hong Kong",
+    "explanation": "Il utilise l’Œil d’Agamotto pour faire revenir la ville en arrière.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1215",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, d'où Bucky Barnes fait-il une chute présumée mortelle ?",
+    "choices": [
+      "D'un train, dans les Alpes",
+      "D’un avion, au-dessus de l’Arctique",
+      "D’un pont, à Londres",
+      "D’une falaise, en Norvège"
+    ],
+    "answer": "D'un train, dans les Alpes",
+    "explanation": "Il survivra et deviendra le Soldat de l’hiver.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1216",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, près de quelle ville italienne Steve libère-t-il les prisonniers d'HYDRA ?",
+    "choices": ["Azzano", "Rome", "Milan", "Venise"],
+    "answer": "Azzano",
+    "explanation": "Il y retrouve Bucky parmi les prisonniers.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1217",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: First Avenger, dans quel lieu de New York Steve, réveillé au XXIe siècle, s'enfuit-il ?",
+    "choices": ["Times Square", "Central Park", "Brooklyn Bridge", "Wall Street"],
+    "answer": "Times Square",
+    "explanation": "Nick Fury le rattrape et lui apprend qu’il a dormi près de 70 ans.",
+    "tags": ["film:captain-america-first-avenger"]
   }
 ]

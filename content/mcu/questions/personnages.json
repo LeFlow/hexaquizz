@@ -4413,5 +4413,118 @@
     "answer": "Pip le troll",
     "explanation": "Il se présente avec beaucoup d’emphase avant Eros.",
     "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1192",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, quel lien unit Ivan Vanko à la famille Stark ?",
+    "choices": [
+      "Son père a travaillé avec Howard Stark",
+      "Il est le demi-frère de Tony",
+      "Il a été l’élève de Tony au MIT",
+      "Il a vendu des armes à Obadiah Stane"
+    ],
+    "answer": "Son père a travaillé avec Howard Stark",
+    "explanation": "Anton Vanko, expulsé, a été rayé de l’histoire du réacteur Arc.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1195",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Ivan Vanko dans Iron Man 2 ?",
+    "choices": ["Mickey Rourke", "Sam Rockwell", "Guy Pearce", "Tim Roth"],
+    "answer": "Mickey Rourke",
+    "explanation": "Sam Rockwell y joue Justin Hammer.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1198",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man (2015), comment Scott Lang baptise-t-il la fourmi volante qu'il chevauche ?",
+    "choices": ["Antony", "Antoine", "Antman Junior", "Bzzz"],
+    "answer": "Antony",
+    "explanation": "Antony est abattue par Yellowjacket, au grand chagrin de Scott.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1200",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man (2015), comment s'appelle l'ex-femme de Scott Lang ?",
+    "choices": ["Maggie", "Hope", "Peggy", "Laura"],
+    "answer": "Maggie",
+    "explanation": "Elle vit avec Cassie et le policier Jim Paxton.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1203",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Hank Pym dans Ant-Man (2015) ?",
+    "choices": ["Michael Douglas", "Michael Keaton", "Kurt Russell", "Robert Redford"],
+    "answer": "Michael Douglas",
+    "explanation": "Une version rajeunie numériquement ouvre le film, en 1989.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1204",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quelle actrice joue l'Ancien dans Doctor Strange (2016) ?",
+    "choices": ["Tilda Swinton", "Cate Blanchett", "Rachel McAdams", "Michelle Yeoh"],
+    "answer": "Tilda Swinton",
+    "explanation": "Rachel McAdams joue Christine Palmer.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1205",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Kaecilius dans Doctor Strange (2016) ?",
+    "choices": ["Mads Mikkelsen", "Chiwetel Ejiofor", "Christopher Eccleston", "Benedict Wong"],
+    "answer": "Mads Mikkelsen",
+    "explanation": "Chiwetel Ejiofor joue Mordo.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1209",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène en milieu de générique de Doctor Strange (2016), quel Avenger rend visite à Stephen Strange ?",
+    "choices": ["Thor", "Iron Man", "Hulk", "Captain America"],
+    "answer": "Thor",
+    "explanation": "Il cherche son père avec Loki : une annonce de Thor: Ragnarok.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1212",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Crâne Rouge dans Captain America: First Avenger ?",
+    "choices": ["Hugo Weaving", "Toby Jones", "Stanley Tucci", "Tommy Lee Jones"],
+    "answer": "Hugo Weaving",
+    "explanation": "Toby Jones joue Arnim Zola ; Stanley Tucci, le docteur Erskine.",
+    "tags": ["film:captain-america-first-avenger"]
   }
 ]

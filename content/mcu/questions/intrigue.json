@@ -2955,5 +2955,85 @@
     "answer": "Il vole vers le soleil",
     "explanation": "Rongé par la culpabilité, il ne peut affronter ses compagnons.",
     "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1193",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique d'Iron Man 2, que découvre l'agent Coulson au Nouveau-Mexique ?",
+    "choices": [
+      "Un marteau planté dans un cratère",
+      "Un vaisseau kree",
+      "Le Tesseract",
+      "Un bouclier de vibranium"
+    ],
+    "answer": "Un marteau planté dans un cratère",
+    "explanation": "C’est Mjolnir : une annonce du film Thor.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-1199",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man (2015), comment Janet van Dyne a-t-elle disparu en 1987 ?",
+    "choices": [
+      "En rétrécissant pour désamorcer un missile",
+      "En affrontant Darren Cross",
+      "Dans un accident de laboratoire",
+      "Enlevée par HYDRA"
+    ],
+    "answer": "En rétrécissant pour désamorcer un missile",
+    "explanation": "Elle s’est perdue dans le Royaume quantique.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1201",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Ant-Man (2015), de quel emploi Scott Lang est-il renvoyé à cause de son casier judiciaire ?",
+    "choices": [
+      "Vendeur chez un glacier",
+      "Livreur de pizzas",
+      "Serveur dans un diner",
+      "Vigile de supermarché"
+    ],
+    "answer": "Vendeur chez un glacier",
+    "explanation": "Son passé de cambrioleur le rattrape dès sa sortie de prison.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-1208",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Doctor Strange (2016), que fait Mordo à Jonathan Pangborn ?",
+    "choices": [
+      "Il lui retire sa magie",
+      "Il le soigne",
+      "Il le recrute",
+      "Il l’emprisonne dans la Dimension miroir"
+    ],
+    "answer": "Il lui retire sa magie",
+    "explanation": "Il juge qu’il y a « trop de sorciers ».",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-1213",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: First Avenger, que promet Steve Rogers à Peggy Carter avant de s'écraser ?",
+    "choices": ["Une danse", "Un dîner", "Un mariage", "Une lettre"],
+    "answer": "Une danse",
+    "explanation": "Il tiendra sa promesse… dans Avengers: Endgame.",
+    "tags": ["film:captain-america-first-avenger"]
   }
 ]

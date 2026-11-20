@@ -371,11 +371,17 @@ describe('mode coopératif', () => {
     chooseCoop();
     const level = root.querySelector<HTMLSelectElement>('.options-grid select')!;
     act(() => {
-      level.value = 'facile';
+      level.value = 'perso';
       level.dispatchEvent(new Event('change', { bubbles: true }));
     });
+    // Piste la plus longue : il faut 15 questions par catégorie, la Géographie n'en a que 14.
+    const track = root.querySelectorAll<HTMLSelectElement>('.options-grid select')[1]!;
+    act(() => {
+      track.value = '15';
+      track.dispatchEvent(new Event('change', { bubbles: true }));
+    });
     expect(root.textContent).toContain('Pas assez de questions');
-    expect(root.textContent).toContain('Célébrités');
+    expect(root.textContent).toContain('Géographie');
     expect(findButton(t.setup.start)!.disabled).toBe(true);
   });
 
