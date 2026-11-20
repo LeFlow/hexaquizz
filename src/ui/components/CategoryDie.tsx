@@ -84,7 +84,11 @@ export function CategoryDie({ category, skin, onDone }: Props) {
       >
         {image && <img class="die-result__image" src={image} alt="" />}
         <span class="die-result__label">
-          <span aria-hidden="true">{skinOf.icon} </span>
+          {skin.images.tokens[category] ? (
+            <TokenIcon skin={skin} category={category} size={48} class="die-result__token" />
+          ) : (
+            <span aria-hidden="true">{skinOf.icon} </span>
+          )}
           {skinOf.name}
         </span>
         {skinOf.description && <span class="muted small">{skinOf.description}</span>}

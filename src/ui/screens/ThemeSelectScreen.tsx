@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { personalImages } from '../../content/personalImages';
 import type { ThemePack } from '../../content/types';
 import { t } from '../../i18n/fr';
 import { CategoryBadge } from '../components/CategoryBadge';
@@ -62,7 +63,11 @@ export function ThemeSelectScreen({ packs, initial, onPreview, onContinue, onBac
                   <span class="muted small">{t.themes.questions(questions.length)}</span>
                   <span class="theme-card__cats" aria-hidden="true">
                     {theme.categories.map((c) => (
-                      <CategoryBadge key={c.id} skin={c} />
+                      <CategoryBadge
+                        key={c.id}
+                        skin={c}
+                        token={personalImages(theme.id).tokens[c.id]}
+                      />
                     ))}
                   </span>
                 </span>

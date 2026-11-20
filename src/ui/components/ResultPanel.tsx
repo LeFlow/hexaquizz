@@ -59,7 +59,10 @@ export function ResultPanel({ game, bank, question, skin, dispatch }: Props) {
         <p class="token-won">
           <TokenIcon skin={skin} category={result.category} size={44} />
           <span>
-            <span aria-hidden="true">{category.icon} </span>
+            {/* La pierre est déjà affichée à gauche : l'emoji ferait doublon. */}
+            {!skin.images.tokens[result.category] && (
+              <span aria-hidden="true">{category.icon} </span>
+            )}
             {t.result.tokenWon(player.name, skin.vocabulary, category.name)}
           </span>
         </p>

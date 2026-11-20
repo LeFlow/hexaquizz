@@ -711,3 +711,9 @@
 .end__arc-token:nth-of-type(6) .end__token {
   animation-delay: 750ms;
 }
+
+.die-result__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
