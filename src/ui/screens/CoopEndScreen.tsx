@@ -2,10 +2,12 @@ import type { CoopState } from '../../engine';
 import { coopStats } from '../../engine';
 import { t } from '../../i18n/fr';
 import { AntagonistTrack } from '../components/AntagonistTrack';
+import { useState } from 'preact/hooks';
 import { Confetti } from '../components/Confetti';
+import { DefeatSnap } from '../components/DefeatSnap';
 import { TeamTokens } from '../components/TeamTokens';
 import { ThemeBar } from '../components/ThemeBar';
-import { useAutoFocus } from '../hooks';
+import { prefersReducedMotion, useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
 
 interface Props {
@@ -16,7 +18,18 @@ interface Props {
 }
 
 /** Fin de partie coopérative : victoire, défaite ou épuisement, avec un bilan bienveillant. */
-export function CoopEndScreen({ game, skin, onPlayAgain, onHome }: Props) {
+export function CoopEndScreen(props: Props) {
+  // En cas de défaite, l'interface de l'équipe tombe d'abord en poussière.
+  const [snapping, setSnapping] = useState(
+    () => props.game.outcome === 'defeat' && !prefersReducedMotion(),
+  );
+  if (snapping) {
+    return <DefeatSnap game={props.game} skin={props.skin} onDone={() => setSnapping(false)} />;
+  }
+  return <CoopEnd {...props} />;
+}
+
+function CoopEnd({ game, skin, onPlayAgain, onHome }: Props) {
   const titleRef = useAutoFocus<HTMLHeadingElement>();
   const stats = coopStats(game);
   const { antagonist, victoryMessage, defeatMessage } = skin.coop;

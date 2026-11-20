@@ -256,6 +256,10 @@ export const t = {
         : `${n} erreur${n > 1 ? 's' : ''} encore permise${n > 1 ? 's' : ''}`,
     spokesperson: 'Porte-parole',
     spokespersonHint: (name: string) => `L'équipe discute, ${name} donne la réponse finale.`,
+    tokenOwned: (feminine: boolean) => (feminine ? 'Obtenue' : 'Obtenu'),
+    tokenMissing: 'À gagner',
+    skipSnap: 'Passer',
+    snapTitle: (enemy: string) => `${enemy} a atteint son but…`,
     teamTokens: (toks: string) => `${toks.charAt(0).toUpperCase()}${toks.slice(1)} de l'équipe`,
     teamSummary: (n: number, toks: string, cats: string) =>
       `L'équipe a validé ${n} ${toks} sur 6${cats ? ` : ${cats}` : ''}.`,

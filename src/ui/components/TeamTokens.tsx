@@ -7,7 +7,7 @@ import { TokenIcon } from './TokenIcon';
 
 /** Les 6 catégories de l'équipe : validées (lumineuses) ou encore à gagner (estompées). */
 export function TeamTokens({ game, skin }: { game: CoopState; skin: Skin }) {
-  const { tokens: toks } = skin.vocabulary;
+  const { tokens: toks, feminine = false } = skin.vocabulary;
   const lastWon =
     game.phase === 'result' && game.lastResult?.tokenWon ? game.lastResult.tokenWon : null;
   const owned = game.team.tokens.map((c) => skin.categories[c].name).join(', ');
@@ -31,12 +31,15 @@ export function TeamTokens({ game, skin }: { game: CoopState; skin: Skin }) {
               title={categoryTooltip(cat.name, cat.description)}
             >
               <TokenIcon skin={skin} category={c} owned={has} size={40} />
-              <span class="team-token__name">{cat.name}</span>
-              {!has && progress ? (
-                <span class="token__progress">
-                  {t.game.progress(progress, game.config.answersPerToken)}
+              <span class="team-token__text">
+                <span class="team-token__name">{cat.name}</span>
+                <span class="team-token__status">
+                  {has ? `✓ ${t.coop.tokenOwned(feminine)}` : t.coop.tokenMissing}
+                  {!has && progress
+                    ? ` · ${t.game.progress(progress, game.config.answersPerToken)}`
+                    : ''}
                 </span>
-              ) : null}
+              </span>
             </li>
           );
         })}

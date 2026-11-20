@@ -91,7 +91,9 @@ Autres fichiers clés :
 
 - Mode coopératif : `CoopGameScreen` (piste `AntagonistTrack` en `role="progressbar"`, `TeamTokens`,
   porte-parole, `CoopPanels` pour le choix et le résultat « l'adversaire avance ») et `CoopEndScreen`
-  (bilan `coopStats`). `QuestionPanel` est commun aux deux modes. `skin.coop` = adversaire du thème.
+  (bilan `coopStats`). Défaite : `DefeatSnap` fait d'abord tomber l'interface en poussière (filtre SVG
+  par élément + grains, ~7 s, bouton « Passer », désactivé en mouvement réduit). Gemmes d'équipe :
+  obtenues = contour plein + halo + « ✓ Obtenue », manquantes = pointillés + gris + « À gagner ». `QuestionPanel` est commun aux deux modes. `skin.coop` = adversaire du thème.
 - `App.tsx` : navigation entre écrans (`home`, `rules`, `themes`, `setup`, `game`) et branchement
   du moteur (`dispatch` = `gameReducer` ; une action invalide est ignorée et loguée, jamais d'écran cassé).
 - `screens/` : un composant par écran. `components/` : panneaux de tour (`TurnPanels`,

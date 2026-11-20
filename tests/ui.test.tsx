@@ -326,6 +326,11 @@ function answer(correct: boolean) {
 function playCoop(correct: boolean) {
   for (let step = 0; step < 200; step++) {
     if (root.querySelector('.coop-stats')) return;
+    // Défaite : l'interface tombe en poussière ; on passe l'animation.
+    if (root.querySelector('.snap')) {
+      clickText(t.coop.skipSnap);
+      continue;
+    }
     if (root.querySelector('.category-choice')) click(root.querySelector('.category-choice'));
     else if (findButton(t.die.showQuestion)) {
       act(() => {
