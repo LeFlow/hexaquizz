@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
-  <!-- Victoire : illustration originale (six gemmes réunies dans un éclat de lumière). -->
+  <!-- Victoire : illustration originale (éclat de lumière ; les gemmes sont ajoutées par le jeu). -->
   <defs>
     <radialGradient id="bg" cx="50%" cy="60%" r="80%">
       <stop offset="0" stop-color="#3b2a07"/>
@@ -14,9 +14,6 @@
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="4"/>
     </filter>
-    <g id="gem">
-      <path d="M-10 -14 H10 L18 -4 L0 18 L-18 -4 Z"/>
-    </g>
   </defs>
   <rect width="640" height="240" fill="url(#bg)"/>
   <g stroke="#f5c518" stroke-opacity="0.35" stroke-width="2">
@@ -26,17 +23,7 @@
     <line x1="320" y1="140" x2="640" y2="200"/>
   </g>
   <circle cx="320" cy="140" r="110" fill="url(#burst)"/>
-  <!-- Les six gemmes en arc -->
-  <g filter="url(#glow)" opacity="0.9">
-    <use href="#gem" x="200" y="150" fill="#2f7bff"/><use href="#gem" x="240" y="112" fill="#e53935"/>
-    <use href="#gem" x="292" y="92" fill="#9b4dff"/><use href="#gem" x="348" y="92" fill="#f28c28"/>
-    <use href="#gem" x="400" y="112" fill="#2eb872"/><use href="#gem" x="440" y="150" fill="#f5c518"/>
-  </g>
-  <g>
-    <use href="#gem" x="200" y="150" fill="#2f7bff"/><use href="#gem" x="240" y="112" fill="#e53935"/>
-    <use href="#gem" x="292" y="92" fill="#9b4dff"/><use href="#gem" x="348" y="92" fill="#f28c28"/>
-    <use href="#gem" x="400" y="112" fill="#2eb872"/><use href="#gem" x="440" y="150" fill="#f5c518"/>
-  </g>
+  <!-- Les gemmes (pierres du thème) sont superposées par le jeu, en HTML. -->
   <g fill="#fff" opacity="0.8">
     <circle cx="80" cy="40" r="1.2"/><circle cx="560" cy="30" r="1.4"/><circle cx="600" cy="150" r="1"/><circle cx="40" cy="170" r="1"/>
   </g>
