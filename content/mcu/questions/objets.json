@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mcu-0201",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, de quel métal rare est fait le bouclier rond que Howard Stark confie à Steve Rogers ?",
+    "choices": ["Vibranium", "Adamantium", "Uru", "Carbonadium"],
+    "answer": "Vibranium",
+    "explanation": "Selon Howard Stark, ce métal est plus solide que l'acier pour un tiers de son poids et absorbe les vibrations.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0202",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), quel objet cosmique Loki utilise-t-il pour ouvrir un portail au-dessus de New York ?",
+    "choices": ["Le Tesseract", "L'Éther", "L'Orbe", "L'Œil d'Agamotto"],
+    "answer": "Le Tesseract",
+    "explanation": "Le Tesseract, qui renferme la Pierre de l'Espace, permet l'arrivée de l'armée Chitauri.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0203",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, sous quelle forme se présente la Pierre de la Réalité ?",
+    "choices": ["L'Éther", "Le Tesseract", "L'Orbe", "Le sceptre"],
+    "answer": "L'Éther",
+    "explanation": "L'Éther est une substance rouge et fluide que Malekith veut utiliser pour plonger l'univers dans les ténèbres.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0204",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Doctor Strange (2016), la Pierre du Temps est cachée dans l'Œil d'Agamotto.",
+    "answer": true,
+    "explanation": "Strange s'en sert pour remonter le temps et pour piéger Dormammu dans une boucle temporelle.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0205",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, quelle nouvelle arme Thor fait-il forger à Nidavellir ?",
+    "choices": ["Stormbreaker", "Mjolnir", "Gungnir", "Jarnbjorn"],
+    "answer": "Stormbreaker",
+    "explanation": "Le nain Eitri la forge, et Groot lui fabrique un manche avec son propre bras.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0206",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, qui détruit le marteau Mjolnir ?",
+    "choices": ["Hela", "Loki", "Surtur", "Le Grand Maître"],
+    "answer": "Hela",
+    "explanation": "Hela l'attrape d'une seule main et le brise en morceaux.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0207",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "ouverte",
+    "prompt": "Dans Iron Man (2008), quel dispositif lumineux, installé dans la poitrine de Tony Stark, empêche les éclats d'obus d'atteindre son cœur ?",
+    "answer": "Un réacteur Arc",
+    "acceptedAnswers": ["Réacteur Arc", "Réacteur ARK", "Arc reactor", "Un réacteur miniature"],
+    "explanation": "Un électroaimant alimenté par un réacteur Arc miniature retient les éclats loin de son cœur.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0208",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, quel élément du cœur de son réacteur empoisonne lentement le sang de Tony Stark ?",
+    "choices": ["Le palladium", "L'uranium", "Le vibranium", "Le plutonium"],
+    "answer": "Le palladium",
+    "explanation": "Il finit par synthétiser un nouvel élément, à partir de travaux de son père, pour le remplacer.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0209",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "Dans Ant-Man (2015), les particules Pym permettent de changer de taille.",
+    "answer": true,
+    "explanation": "Découvertes par Hank Pym, elles permettent de rétrécir ou d'agrandir personnes et objets.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0210",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), quelle Pierre d'Infinité est cachée dans l'Orbe ?",
+    "choices": [
+      "La Pierre du Pouvoir",
+      "La Pierre de l'Âme",
+      "La Pierre de l'Esprit",
+      "La Pierre de l'Espace"
+    ],
+    "answer": "La Pierre du Pouvoir",
+    "explanation": "Les Gardiens la tiennent ensemble pour vaincre Ronan, puis la confient au Nova Corps.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0211",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, quelle Pierre d'Infinité, cachée dans le sceptre de Loki, contribue à donner vie à Vision ?",
+    "choices": [
+      "La Pierre de l'Esprit",
+      "La Pierre du Temps",
+      "La Pierre de la Réalité",
+      "La Pierre du Pouvoir"
+    ],
+    "answer": "La Pierre de l'Esprit",
+    "explanation": "La Pierre de l'Esprit est placée sur le front de Vision.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0212",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, quelle plante donne ses pouvoirs à la Panthère noire ?",
+    "choices": [
+      "Une herbe en forme de cœur",
+      "Une fleur de lotus bleu",
+      "Un champignon lumineux",
+      "Une racine de baobab"
+    ],
+    "answer": "Une herbe en forme de cœur",
+    "explanation": "Cette herbe a poussé dans un sol transformé par le vibranium. Killmonger fait brûler presque toutes les plantes.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0213",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Brave New World, quel nouveau métal découvert sur l'île Céleste est au cœur des tensions internationales ?",
+    "choices": ["L'adamantium", "Le vibranium", "L'uru", "Le carbonadium"],
+    "answer": "L'adamantium",
+    "explanation": "L'île Céleste est formée par le corps pétrifié du Céleste Tiamut, apparu à la fin des Éternels.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-0214",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Endgame, Captain America parvient à soulever Mjolnir pendant la bataille finale.",
+    "answer": true,
+    "explanation": "Steve Rogers prouve qu'il en est digne et l'utilise contre Thanos.",
+    "tags": ["film:avengers-endgame"]
+  }
+]

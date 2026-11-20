@@ -1,0 +1,187 @@
+[
+  {
+    "id": "mcu-0301",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Endgame, Tony Stark utilise les Pierres d'Infinité pour éliminer Thanos et son armée.",
+    "answer": true,
+    "explanation": "Il récupère les Pierres dans son propre gant en nanotechnologie et claque des doigts, au prix de sa vie.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0302",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "À la fin d'Avengers: Infinity War, quelle part des êtres vivants de l'univers Thanos fait-il disparaître en claquant des doigts ?",
+    "choices": ["La moitié", "Un tiers", "Un quart", "La totalité"],
+    "answer": "La moitié",
+    "explanation": "Thanos veut rétablir « l'équilibre » en effaçant la moitié de toute vie.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0303",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, quels accords internationaux, qui placent les Avengers sous le contrôle des Nations unies, divisent l'équipe ?",
+    "choices": [
+      "Les accords de Sokovie",
+      "Les accords du Wakanda",
+      "Les accords de New York",
+      "Les accords de Genève"
+    ],
+    "answer": "Les accords de Sokovie",
+    "explanation": "Ils sont nommés d'après la catastrophe de Sokovie, dans Avengers : L'Ère d'Ultron.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0304",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Iron Man 3, le Mandarin des vidéos terroristes est en réalité un acteur nommé Trevor Slattery.",
+    "answer": true,
+    "explanation": "Trevor Slattery, joué par Ben Kingsley, sert de façade à Aldrich Killian.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0305",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "ouverte",
+    "prompt": "Dans Avengers: Infinity War, qui Thanos sacrifie-t-il sur Vormir pour obtenir la Pierre de l'Âme ?",
+    "answer": "Gamora",
+    "explanation": "La Pierre exige de perdre un être aimé : Thanos jette sa fille adoptive Gamora dans le vide.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0306",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, qui se sacrifie sur Vormir pour que les Avengers obtiennent la Pierre de l'Âme ?",
+    "choices": ["Natasha Romanoff", "Clint Barton", "Nébula", "Gamora"],
+    "answer": "Natasha Romanoff",
+    "explanation": "Natasha et Clint se disputent le sacrifice ; c'est Natasha qui se laisse tomber.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0307",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Spider-Man: No Way Home, Peter Parker demande à Doctor Strange un sort pour que le monde oublie que Spider-Man est Peter Parker.",
+    "answer": true,
+    "explanation": "Le sort tourne mal et attire des visiteurs venus d'autres univers.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0308",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène de mi-générique de Spider-Man: Far From Home, que révèle la vidéo de Mysterio diffusée par J. Jonah Jameson ?",
+    "choices": [
+      "L'identité secrète de Spider-Man",
+      "La mort de Nick Fury",
+      "Le retour de Tony Stark",
+      "L'existence du multivers"
+    ],
+    "answer": "L'identité secrète de Spider-Man",
+    "explanation": "La vidéo accuse Spider-Man et dévoile au monde qu'il s'agit de Peter Parker.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0309",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quelle organisation s'est secrètement infiltrée au sein du SHIELD ?",
+    "choices": ["HYDRA", "AIM", "La Main", "Les Dix Anneaux"],
+    "answer": "HYDRA",
+    "explanation": "HYDRA prospère dans l'ombre du SHIELD depuis la fin de la Seconde Guerre mondiale.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0310",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "À la fin de la série Falcon et le Soldat de l'hiver, Sam Wilson devient le nouveau Captain America.",
+    "answer": true,
+    "explanation": "Après avoir hésité, Sam accepte le bouclier que Steve Rogers lui avait confié.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0311",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, quelle organisation vient chercher Deadpool au début du film ?",
+    "choices": ["La TVA", "Le SHIELD", "HYDRA", "Le Nova Corps"],
+    "answer": "La TVA",
+    "explanation": "L'agent Paradox, de la TVA, lui apprend que son univers est menacé de disparition.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0312",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Les 4 Fantastiques : Premiers pas, quel être cosmique dévoreur de planètes menace la Terre ?",
+    "choices": ["Galactus", "Thanos", "Ego", "Arishem"],
+    "answer": "Galactus",
+    "explanation": "Galactus est annoncé par sa messagère, le Surfeur d'argent.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0313",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans The Marvels, Carol Danvers, Monica Rambeau et Kamala Khan échangent de place quand elles utilisent leurs pouvoirs en même temps.",
+    "answer": true,
+    "explanation": "Leurs pouvoirs liés à la lumière se retrouvent « intriqués », ce qui provoque ces échanges.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0314",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, quel Céleste est sur le point d'émerger de la Terre ?",
+    "choices": ["Tiamut", "Arishem", "Ego", "Galactus"],
+    "answer": "Tiamut",
+    "explanation": "Sa « naissance » détruirait la Terre ; les Éternels se déchirent pour savoir s'il faut l'empêcher.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0315",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, qui est responsable des expériences qui ont transformé Rocket ?",
+    "choices": ["Le Maître de l'Évolution", "Ego", "Le Collectionneur", "Ronan l'Accusateur"],
+    "answer": "Le Maître de l'Évolution",
+    "acceptedAnswers": ["High Evolutionary"],
+    "explanation": "Ce savant veut créer une société parfaite ; le film révèle le passé douloureux de Rocket.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  }
+]

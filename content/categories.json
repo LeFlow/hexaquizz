@@ -1,0 +1,44 @@
+[
+  {
+    "id": "personnages",
+    "name": "Personnages",
+    "color": "#E8833A",
+    "icon": "🧑",
+    "description": "Personnages et relations"
+  },
+  {
+    "id": "lieux",
+    "name": "Lieux",
+    "color": "#3B82F6",
+    "icon": "🗺️",
+    "description": "Lieux, pays, mondes"
+  },
+  {
+    "id": "objets",
+    "name": "Objets",
+    "color": "#8B5CF6",
+    "icon": "🧰",
+    "description": "Objets, outils, pouvoirs"
+  },
+  {
+    "id": "intrigue",
+    "name": "Histoire",
+    "color": "#EF4444",
+    "icon": "📜",
+    "description": "Intrigues, récits, événements"
+  },
+  {
+    "id": "chronologie",
+    "name": "Chronologie",
+    "color": "#22C55E",
+    "icon": "⏳",
+    "description": "Dates, ordre, époques"
+  },
+  {
+    "id": "enigmes",
+    "name": "Énigmes",
+    "color": "#EAB308",
+    "icon": "🧩",
+    "description": "Emojis, devinettes, résumés"
+  }
+]

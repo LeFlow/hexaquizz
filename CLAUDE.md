@@ -12,7 +12,7 @@ Tout en **français**. Aucun backend : site statique, sauvegarde en `localStorag
 | `npm test`                 | Tests Vitest (moteur, contenu, config)                    |
 | `npm run check`            | typecheck + lint + format + tests (à lancer avant commit) |
 | `npm run build`            | Build statique dans `dist/`                               |
-| `npm run validate-content` | Valider tous les packs de questions _(jalon 2)_           |
+| `npm run validate-content` | Valider tous les packs de questions (stats + erreurs)     |
 
 ## Stack
 
@@ -81,9 +81,17 @@ Autres fichiers clés :
    (« gemme ») vient de `vocabulary` du thème.
 10. **Aucun nom de marque** dans le nom, le titre ou le logo du jeu : seulement dans le contenu des questions.
 11. `id` de question unique et **stable** (`<theme>-NNNN`), ne jamais réutiliser un id supprimé.
+    MCU : une centaine par fichier (personnages 00xx, lieux 01xx, objets 02xx, intrigue 03xx,
+    chronologie 04xx, enigmes 05xx) ; continuer la numérotation du fichier concerné.
 12. Toujours lancer `npm run validate-content` après un ajout.
 
 ## Jalons
 
-1. ✅ Fondations — 2. Contenu & validation — 3. Moteur — 4. UI jouable — 5. Finition visuelle —
-2. Mélange de thèmes & sauvegarde — 7. Qualité & build — 8. Contenu étendu (lots).
+- [x] 1. Fondations
+- [x] 2. Contenu & validation (MCU : 91 questions ; Culture générale : 13, pack d'exemple)
+- [ ] 3. Moteur
+- [ ] 4. UI jouable
+- [ ] 5. Finition visuelle
+- [ ] 6. Mélange de thèmes & sauvegarde
+- [ ] 7. Qualité & build
+- [ ] 8. Contenu étendu (lots)

@@ -1,0 +1,62 @@
+{
+  "id": "culture-generale",
+  "name": "Culture générale",
+  "description": "Pack d'exemple : histoire, géographie, sciences et contes.",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "personnages",
+      "name": "Célébrités",
+      "color": "#E8833A",
+      "icon": "🧑‍🎨",
+      "description": "Artistes, savants, personnalités"
+    },
+    {
+      "id": "lieux",
+      "name": "Géographie",
+      "color": "#3B82F6",
+      "icon": "🌍",
+      "description": "Pays, villes, fleuves"
+    },
+    {
+      "id": "objets",
+      "name": "Sciences",
+      "color": "#8B5CF6",
+      "icon": "🔬",
+      "description": "Inventions, matière, instruments"
+    },
+    {
+      "id": "intrigue",
+      "name": "Récits",
+      "color": "#EF4444",
+      "icon": "📚",
+      "description": "Mythes, livres, légendes"
+    },
+    {
+      "id": "chronologie",
+      "name": "Histoire",
+      "color": "#22C55E",
+      "icon": "🏛️",
+      "description": "Dates et grands événements"
+    },
+    {
+      "id": "enigmes",
+      "name": "Devinettes",
+      "color": "#EAB308",
+      "icon": "🧩",
+      "description": "Emojis et devinettes"
+    }
+  ],
+  "style": {
+    "background": "#0E1116",
+    "surface": "#1A1F29",
+    "text": "#F3F5F8",
+    "accent": "#4FD1C5",
+    "token": "cercle"
+  },
+  "vocabulary": {
+    "token": "jeton",
+    "tokens": "jetons",
+    "winTitle": "Tu as réuni tous les jetons !"
+  }
+}

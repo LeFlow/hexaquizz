@@ -1,0 +1,62 @@
+{
+  "id": "mcu",
+  "name": "Univers cinématographique Marvel",
+  "description": "Films et séries du MCU, d'Iron Man (2008) à aujourd'hui.",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "personnages",
+      "name": "Âme",
+      "color": "#F28C28",
+      "icon": "🫀",
+      "description": "Personnages et relations"
+    },
+    {
+      "id": "lieux",
+      "name": "Espace",
+      "color": "#2F7BFF",
+      "icon": "🌌",
+      "description": "Lieux, planètes, univers"
+    },
+    {
+      "id": "objets",
+      "name": "Pouvoir",
+      "color": "#9B4DFF",
+      "icon": "⚡",
+      "description": "Objets, armes, pouvoirs"
+    },
+    {
+      "id": "intrigue",
+      "name": "Réalité",
+      "color": "#E53935",
+      "icon": "🎭",
+      "description": "Intrigue et scènes"
+    },
+    {
+      "id": "chronologie",
+      "name": "Temps",
+      "color": "#2EB872",
+      "icon": "⏳",
+      "description": "Chronologie, dates, ordre des films"
+    },
+    {
+      "id": "enigmes",
+      "name": "Esprit",
+      "color": "#F5C518",
+      "icon": "🧠",
+      "description": "Énigmes en emojis et avis à chaud"
+    }
+  ],
+  "style": {
+    "background": "#0B0D17",
+    "surface": "#161A2B",
+    "text": "#F2F4FA",
+    "accent": "#F5C518",
+    "token": "gemme"
+  },
+  "vocabulary": {
+    "token": "gemme",
+    "tokens": "gemmes",
+    "winTitle": "Tu as réuni toutes les gemmes !"
+  }
+}

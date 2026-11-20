@@ -1,0 +1,181 @@
+[
+  {
+    "id": "mcu-0401",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Quel film a lancé l'univers cinématographique Marvel en 2008 ?",
+    "choices": ["Iron Man", "L'Incroyable Hulk", "Thor", "Captain America: First Avenger"],
+    "answer": "Iron Man",
+    "explanation": "Iron Man est sorti au printemps 2008, quelques semaines avant L'Incroyable Hulk.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0402",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, combien d'années s'écoulent entre le claquement de doigts de Thanos et le retour de Scott Lang du Royaume quantique ?",
+    "choices": ["5 ans", "1 an", "2 ans", "10 ans"],
+    "answer": "5 ans",
+    "explanation": "Pour Scott, coincé dans le Royaume quantique, seules quelques heures se sont écoulées.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0403",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "vrai-faux",
+    "prompt": "L'histoire de Black Widow se déroule après celle d'Avengers: Endgame.",
+    "answer": false,
+    "explanation": "Black Widow se déroule entre Captain America: Civil War et Avengers: Infinity War, alors que Natasha est en fuite.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0404",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Avengers, le premier film qui réunit l'équipe au complet ?",
+    "choices": ["2012", "2010", "2014", "2015"],
+    "answer": "2012",
+    "explanation": "Il réunit Iron Man, Captain America, Thor, Hulk, Black Widow et Hawkeye face à Loki.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0405",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Pendant quel conflit se déroule l'essentiel de Captain America: First Avenger ?",
+    "choices": [
+      "La Seconde Guerre mondiale",
+      "La Première Guerre mondiale",
+      "La guerre de Corée",
+      "La guerre du Viêt Nam"
+    ],
+    "answer": "La Seconde Guerre mondiale",
+    "explanation": "Steve Rogers y combat HYDRA et Crâne Rouge avant d'être pris dans la glace.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0406",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quelle décennie se déroule l'essentiel de Captain Marvel ?",
+    "choices": ["Les années 1990", "Les années 1980", "Les années 1970", "Les années 2000"],
+    "answer": "Les années 1990",
+    "explanation": "Le film se passe en 1995 : Carol s'écrase dans un magasin de location de vidéos.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0407",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": [
+      "Thor : Le Monde des ténèbres",
+      "Les Gardiens de la Galaxie",
+      "Ant-Man",
+      "Doctor Strange"
+    ],
+    "answer": "Thor : Le Monde des ténèbres",
+    "explanation": "Ordre de sortie : Thor : Le Monde des ténèbres (2013), Les Gardiens de la Galaxie (2014), Ant-Man (2015), Doctor Strange (2016).",
+    "tags": [
+      "film:thor-le-monde-des-tenebres",
+      "film:les-gardiens-de-la-galaxie",
+      "film:ant-man",
+      "film:doctor-strange"
+    ]
+  },
+  {
+    "id": "mcu-0408",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film, sorti en 2019 après Avengers: Endgame, clôt la « Phase 3 » du MCU ?",
+    "choices": [
+      "Spider-Man: Far From Home",
+      "Captain Marvel",
+      "Black Widow",
+      "Spider-Man: No Way Home"
+    ],
+    "answer": "Spider-Man: Far From Home",
+    "explanation": "Marvel Studios l'a présenté comme l'épilogue de la saga de l'Infini.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0409",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Quelle série a été la première du MCU à sortir sur Disney+, en janvier 2021 ?",
+    "choices": ["WandaVision", "Loki", "Falcon et le Soldat de l'hiver", "Hawkeye"],
+    "answer": "WandaVision",
+    "explanation": "Suivent Falcon et le Soldat de l'hiver (mars 2021) puis Loki (juin 2021).",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0410",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Black Panther est sorti au cinéma avant Avengers: Infinity War.",
+    "answer": true,
+    "explanation": "Les deux sont sortis en 2018 : Black Panther en février, Infinity War en avril.",
+    "tags": ["film:black-panther", "film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0411",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, en quelle année Tony Stark et Steve Rogers remontent-ils le temps pour récupérer le Tesseract et des particules Pym ?",
+    "choices": ["1970", "1945", "1989", "2012"],
+    "answer": "1970",
+    "explanation": "Ils se rendent dans une base militaire du New Jersey, où Tony croise son propre père, Howard.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0412",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans quel film Spider-Man (Tom Holland) fait-il sa première apparition dans le MCU, juste avant Spider-Man: Homecoming ?",
+    "choices": [
+      "Captain America: Civil War",
+      "Avengers : L'Ère d'Ultron",
+      "Ant-Man",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "Tony Stark le recrute pour la bataille de l'aéroport ; Homecoming reprend juste après.",
+    "tags": ["film:captain-america-civil-war", "film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0413",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année Avengers: Endgame est-il sorti au cinéma ?",
+    "choices": ["2019", "2018", "2020", "2017"],
+    "answer": "2019",
+    "explanation": "Il est sorti en avril 2019, un an après Avengers: Infinity War.",
+    "tags": ["film:avengers-endgame"]
+  }
+]

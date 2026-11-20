@@ -1,0 +1,218 @@
+[
+  {
+    "id": "mcu-0501",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🧠🩺 🚗💥 🌀",
+    "hint": "Un film de 2016",
+    "answer": "Doctor Strange",
+    "acceptedAnswers": ["Docteur Strange"],
+    "explanation": "🧠🩺 un neurochirurgien ; 🚗💥 l'accident de voiture qui abîme ses mains ; 🌀 les portails des arts mystiques.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0502",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le combat final contre le méchant… sur un petit train jouet, dans une chambre d'enfant ! »",
+    "choices": ["Ant-Man", "Spider-Man: Homecoming", "Doctor Strange", "Ant-Man et la Guêpe"],
+    "answer": "Ant-Man",
+    "explanation": "Dans Ant-Man (2015), Scott Lang affronte Yellowjacket en miniature dans la chambre de sa fille Cassie.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0503",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "emoji",
+    "prompt": "🛡️⭐ 🪖 🧊",
+    "choices": [
+      "Captain America: First Avenger",
+      "Captain America: Civil War",
+      "Captain Marvel",
+      "Avengers"
+    ],
+    "answer": "Captain America: First Avenger",
+    "explanation": "🛡️⭐ le bouclier étoilé ; 🪖 la Seconde Guerre mondiale ; 🧊 Steve finit pris dans la glace.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0504",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "emoji",
+    "prompt": "🐆👑🌿",
+    "answer": "Black Panther",
+    "explanation": "🐆 la panthère ; 👑 T'Challa devient roi ; 🌿 l'herbe en forme de cœur qui donne ses pouvoirs.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0505",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🔨💥 🏟️ 🟢💪",
+    "choices": [
+      "Thor: Ragnarok",
+      "Thor : Le Monde des ténèbres",
+      "Thor: Love and Thunder",
+      "L'Incroyable Hulk"
+    ],
+    "answer": "Thor: Ragnarok",
+    "explanation": "🔨💥 Mjolnir brisé par Hela ; 🏟️ l'arène de gladiateurs de Sakaar ; 🟢💪 le combat contre Hulk.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0506",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🕷️🎒 💃🕺 🦅",
+    "hint": "Un film de 2017",
+    "answer": "Spider-Man: Homecoming",
+    "acceptedAnswers": ["Homecoming"],
+    "explanation": "🕷️🎒 Spider-Man lycéen ; 💃🕺 le bal de « homecoming » ; 🦅 le Vautour.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0507",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🤖😈 🏙️⬆️",
+    "choices": [
+      "Avengers : L'Ère d'Ultron",
+      "Iron Man 3",
+      "Avengers",
+      "Captain America: Civil War"
+    ],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "🤖😈 Ultron, une intelligence artificielle malveillante ; 🏙️⬆️ la ville de Sokovie soulevée dans les airs.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0508",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🏹🎄🐕🍕",
+    "hint": "Une série",
+    "answer": "Hawkeye",
+    "explanation": "🏹 les archers Clint Barton et Kate Bishop ; 🎄 la série se déroule pendant les fêtes de Noël ; 🐕🍕 Lucky, le chien qui adore la pizza.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0509",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "⏱️🗂️ 🐊",
+    "hint": "Une série",
+    "answer": "Loki",
+    "explanation": "⏱️ la TVA veille sur le flux temporel ; 🗂️ ses bureaux et ses dossiers rétro ; 🐊 le Loki alligator.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0510",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé quand le milliardaire se fait capturer et se bricole une armure dans une grotte avec des pièces de missiles. »",
+    "choices": ["Iron Man", "Iron Man 2", "Iron Man 3", "Avengers"],
+    "answer": "Iron Man",
+    "explanation": "Dans Iron Man (2008), Tony Stark construit sa première armure, la Mark I, pour s'évader.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0511",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Trop bien ce film où le nouveau roi se fait défier par son cousin qui a grandi à Oakland… et finit jeté du haut d'une cascade ! »",
+    "answer": "Black Panther",
+    "explanation": "Killmonger, cousin de T'Challa, le bat lors d'un duel rituel et le jette des chutes.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0512",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré cette série où une ado du New Jersey, fan absolue d'une super-héroïne, obtient des pouvoirs grâce à un bracelet de famille. »",
+    "choices": ["Miss Marvel", "Hawkeye", "WandaVision", "Agatha All Along"],
+    "answer": "Miss Marvel",
+    "explanation": "Kamala Khan, de Jersey City, active ses pouvoirs avec un bracelet envoyé par sa grand-mère.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0513",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé la série où chaque épisode imite une sitcom d'une époque différente, en commençant par le noir et blanc. »",
+    "answer": "WandaVision",
+    "explanation": "Wanda et Vision traversent les décennies de la télévision américaine, des années 1950 aux années 2010.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0514",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où un voiturier de San Francisco se bat comme un pro dans un bus lancé à toute allure. »",
+    "choices": [
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Ant-Man",
+      "Les Éternels",
+      "Black Widow"
+    ],
+    "answer": "Shang-Chi et la Légende des Dix Anneaux",
+    "explanation": "Shang-Chi travaille comme voiturier avec son amie Katy avant d'être attaqué dans un bus.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0515",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai adoré quand le héros piège une entité cosmique dans une boucle temporelle et se fait tuer encore et encore jusqu'à ce qu'elle abandonne. »",
+    "answer": "Doctor Strange",
+    "acceptedAnswers": ["Docteur Strange"],
+    "explanation": "Dans Doctor Strange (2016), Strange utilise la Pierre du Temps pour piéger Dormammu.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0516",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Trop drôle ce film où un mercenaire qui ne la ferme jamais part chercher une version de son pote griffu dans d'autres univers… et atterrit dans le Vide. »",
+    "choices": [
+      "Deadpool & Wolverine",
+      "Loki",
+      "Doctor Strange in the Multiverse of Madness",
+      "The Marvels"
+    ],
+    "answer": "Deadpool & Wolverine",
+    "explanation": "Deadpool recrute une variante de Wolverine pour sauver son univers ; la TVA les envoie dans le Vide.",
+    "tags": ["film:deadpool-et-wolverine"]
+  }
+]

@@ -1,0 +1,148 @@
+import { describe, expect, it } from 'vitest';
+import { CATEGORY_IDS } from './categories';
+import { validateContent } from './validate';
+import type { RawContent } from './types';
+
+// --- Fabriques de données valides, que chaque test « casse » à sa façon ---
+
+const skins = () => CATEGORY_IDS.map((id) => ({ id, name: id, color: '#123456', icon: '❓' }));
+
+const theme = (id = 'test') => ({
+  id,
+  name: 'Thème de test',
+  description: 'Pour les tests',
+  version: '1.0.0',
+  categories: skins(),
+  style: {
+    background: '#000000',
+    surface: '#111111',
+    text: '#FFFFFF',
+    accent: '#FFCC00',
+    token: 'cercle',
+  },
+  vocabulary: { token: 'jeton', tokens: 'jetons', winTitle: 'Bravo !' },
+});
+
+let counter = 0;
+/** Question QCM valide ; une valeur `undefined` dans `overrides` supprime le champ. */
+const qcm = (overrides: Record<string, unknown> = {}) => {
+  const q: Record<string, unknown> = {
+    id: `test-${String(++counter).padStart(4, '0')}`,
+    theme: 'test',
+    category: 'personnages',
+    difficulty: 1,
+    type: 'qcm',
+    prompt: 'Question ?',
+    choices: ['A', 'B', 'C', 'D'],
+    answer: 'A',
+    explanation: 'Parce que.',
+    tags: [],
+    ...overrides,
+  };
+  return Object.fromEntries(Object.entries(q).filter(([, v]) => v !== undefined));
+};
+
+/** Un pack valide : une question par catégorie, plus des questions supplémentaires. */
+function content(extra: unknown[] = [], themeData: unknown = theme()): RawContent {
+  const base = CATEGORY_IDS.map((category) => qcm({ category }));
+  return {
+    categories: skins(),
+    packs: [
+      {
+        dir: 'test',
+        theme: themeData,
+        questionFiles: [{ file: 'q.json', data: [...base, ...extra] }],
+      },
+    ],
+  };
+}
+
+const messages = (raw: RawContent) =>
+  validateContent(raw)
+    .errors.map((e) => e.message)
+    .join('\n');
+
+describe('validateContent', () => {
+  it('accepte un pack valide', () => {
+    const result = validateContent(content());
+    expect(result.errors).toEqual([]);
+    expect(result.packs[0]!.questions).toHaveLength(CATEGORY_IDS.length);
+  });
+
+  it('refuse une réponse absente des choix', () => {
+    expect(messages(content([qcm({ answer: 'Z' })]))).toMatch(/n'est pas dans les choix/);
+  });
+
+  it('refuse des choix en double', () => {
+    expect(messages(content([qcm({ choices: ['A', 'a', 'C', 'D'] })]))).toMatch(/choix en double/);
+  });
+
+  it("refuse un QCM qui n'a pas 4 choix", () => {
+    expect(messages(content([qcm({ choices: ['A', 'B', 'C'] })]))).toMatch(/4 choix/);
+  });
+
+  it('refuse un id en double', () => {
+    const q = qcm();
+    expect(messages(content([q, { ...q }]))).toMatch(/id déjà utilisé/);
+  });
+
+  it('refuse une catégorie inconnue', () => {
+    const result = validateContent(content([qcm({ category: 'sport' })]));
+    expect(result.errors.some((e) => e.message.startsWith('category'))).toBe(true);
+  });
+
+  it('refuse un champ inconnu (faute de frappe)', () => {
+    expect(messages(content([qcm({ explication: 'oups' })]))).toMatch(/explication/);
+  });
+
+  it('refuse une explication vide', () => {
+    expect(messages(content([qcm({ explanation: '  ' })]))).toMatch(/explanation/);
+  });
+
+  it('refuse une question dont le thème ne correspond pas au pack', () => {
+    expect(messages(content([qcm({ theme: 'autre' })]))).toMatch(/différent du pack/);
+  });
+
+  it('refuse un id sans le préfixe du thème', () => {
+    expect(messages(content([qcm({ id: 'autre-0001' })]))).toMatch(/doit commencer par/);
+  });
+
+  it('refuse un emoji en double dans une énigme', () => {
+    const emoji = qcm({ type: 'emoji', prompt: '🐺👧🐺', choices: undefined, answer: 'X' });
+    expect(messages(content([emoji]))).toMatch(/emoji en double/);
+  });
+
+  it('refuse une énigme emoji sans emoji', () => {
+    const emoji = qcm({ type: 'emoji', prompt: 'pas d’emoji', choices: undefined, answer: 'X' });
+    expect(messages(content([emoji]))).toMatch(/au moins 2 emojis/);
+  });
+
+  it('accepte un vrai-faux avec réponse booléenne et refuse une chaîne', () => {
+    const ok = qcm({ type: 'vrai-faux', choices: undefined, answer: true });
+    const ko = qcm({ type: 'vrai-faux', choices: undefined, answer: 'vrai' });
+    expect(validateContent(content([ok])).errors).toEqual([]);
+    expect(messages(content([ko]))).toMatch(/answer/);
+  });
+
+  it('refuse un thème dont une catégorie universelle manque', () => {
+    const broken = theme();
+    broken.categories = [...skins().slice(0, 5), { ...skins()[0]! }];
+    expect(messages(content([], broken))).toMatch(/« enigmes » manquante/);
+  });
+
+  it("refuse un thème dont l'id ne correspond pas au dossier", () => {
+    expect(messages(content([], theme('autre')))).toMatch(/≠ dossier/);
+  });
+
+  it('signale une catégorie vide comme une erreur', () => {
+    const raw = content();
+    raw.packs[0]!.questionFiles[0]!.data = [qcm()];
+    expect(messages(raw)).toMatch(/aucune question dans la catégorie « lieux »/);
+  });
+
+  it('avertit (sans erreur) quand une catégorie a peu de questions', () => {
+    const result = validateContent(content());
+    expect(result.errors).toEqual([]);
+    expect(result.warnings.length).toBe(CATEGORY_IDS.length);
+  });
+});

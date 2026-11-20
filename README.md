@@ -19,27 +19,133 @@ npm run dev        # puis ouvrir http://localhost:5173
 
 ## Commandes utiles
 
-| Commande          | Rôle                                               |
-| ----------------- | -------------------------------------------------- |
-| `npm run dev`     | Serveur de développement avec rechargement         |
-| `npm test`        | Lancer les tests                                   |
-| `npm run check`   | Vérification complète (types, lint, format, tests) |
-| `npm run build`   | Construire le site statique dans `dist/`           |
-| `npm run preview` | Prévisualiser le build                             |
+| Commande                   | Rôle                                               |
+| -------------------------- | -------------------------------------------------- |
+| `npm run dev`              | Serveur de développement avec rechargement         |
+| `npm test`                 | Lancer les tests                                   |
+| `npm run check`            | Vérification complète (types, lint, format, tests) |
+| `npm run build`            | Construire le site statique dans `dist/`           |
+| `npm run preview`          | Prévisualiser le build                             |
+| `npm run validate-content` | Vérifier tous les packs de questions               |
 
 ## Structure
 
 ```
-content/        Packs de thèmes (JSON) : questions et habillage
-src/engine/     Moteur de jeu (règles, tours, scores), sans interface
-src/ui/         Écrans, composants et styles
-src/i18n/fr.ts  Tous les textes de l'interface
-src/config.ts   Nom du jeu et réglages globaux
+content/            Packs de thèmes (JSON) : questions et habillage
+  categories.json   Les 6 catégories universelles (habillage neutre)
+  <id-du-theme>/    Un dossier par thème
+src/content/        Schéma, validation et chargement des packs
+src/engine/         Moteur de jeu (règles, tours, scores), sans interface
+src/ui/             Écrans, composants et styles
+src/i18n/fr.ts      Tous les textes de l'interface
+src/config.ts       Nom du jeu et réglages globaux
+scripts/            Outils (validation du contenu)
 ```
 
 ## Ajouter un thème
 
-_Section complétée au jalon 2 (format des packs et validation)._
+Ajouter un thème = ajouter un dossier dans `content/`. **Aucun code à modifier** : le jeu le
+découvre automatiquement.
+
+### 1. Créer le dossier
+
+```
+content/
+  mon-theme/              # l'id du thème : minuscules, chiffres, tirets
+    theme.json
+    questions/
+      personnages.json    # autant de fichiers .json que voulu (conseil : un par catégorie)
+      lieux.json
+      ...
+```
+
+### 2. Écrire `theme.json`
+
+Tous les thèmes partagent **6 catégories universelles** : `personnages`, `lieux`, `objets`,
+`intrigue`, `chronologie`, `enigmes`. Chaque thème leur donne son propre nom, sa couleur et son icône
+(c'est ce qui permet de mélanger les thèmes dans une partie).
+
+```jsonc
+{
+  "id": "mon-theme",
+  "name": "Mon thème",
+  "description": "Une phrase de présentation.",
+  "version": "1.0.0",
+  "categories": [
+    { "id": "personnages", "name": "Héros", "color": "#F28C28", "icon": "🦸", "description": "…" },
+    { "id": "lieux", "name": "Mondes", "color": "#2F7BFF", "icon": "🌍" },
+    // … les 6 catégories, chacune une seule fois
+  ],
+  "style": {
+    "background": "#0B0D17",
+    "surface": "#161A2B",
+    "text": "#F2F4FA",
+    "accent": "#F5C518",
+    "token": "gemme",
+  },
+  "vocabulary": { "token": "gemme", "tokens": "gemmes", "winTitle": "Tu as tout réuni !" },
+}
+```
+
+`style.token` est la forme du jeton à collecter : `gemme`, `cercle` ou `etoile`.
+
+### 3. Écrire les questions
+
+Chaque fichier de `questions/` contient un **tableau** de questions. Champs communs :
+
+| Champ             | Obligatoire | Description                                                       |
+| ----------------- | ----------- | ----------------------------------------------------------------- |
+| `id`              | oui         | `<id-du-theme>-NNNN`, unique et **stable** (ne jamais réutiliser) |
+| `theme`           | oui         | l'id du thème                                                     |
+| `category`        | oui         | une des 6 catégories universelles                                 |
+| `difficulty`      | oui         | `1` (facile), `2` (moyen) ou `3` (difficile)                      |
+| `type`            | oui         | `qcm`, `vrai-faux`, `emoji`, `resume` ou `ouverte`                |
+| `prompt`          | oui         | l'énoncé (ou la suite d'emojis)                                   |
+| `answer`          | oui         | la bonne réponse (`true`/`false` pour `vrai-faux`)                |
+| `explanation`     | oui         | courte explication, vraie, affichée après la réponse              |
+| `acceptedAnswers` | non         | variantes acceptées de la réponse                                 |
+| `tags`            | non         | pour filtrer (ex. `film:iron-man`)                                |
+
+Selon le type :
+
+- **`qcm`** : `choices` avec exactement 4 choix ; `answer` doit en faire partie.
+- **`vrai-faux`** : `answer` vaut `true` ou `false`.
+- **`emoji`** : `prompt` = les emojis (sans doublon) ; `hint` (indice) facultatif ;
+  `choices` facultatif (sinon : « Révéler la réponse » puis validation par les joueurs).
+- **`resume`** : résumé familier façon « avis à chaud » ; `choices` facultatif.
+- **`ouverte`** : réponse à voix haute, puis « Révéler la réponse » et validation par l'animateur.
+
+Exemple :
+
+```jsonc
+[
+  {
+    "id": "mon-theme-0001",
+    "theme": "mon-theme",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "choices": ["Rome", "Milan", "Naples", "Turin"],
+    "answer": "Rome",
+    "explanation": "Rome est la capitale de l'Italie depuis 1871.",
+    "tags": ["geographie"],
+  },
+]
+```
+
+### 4. Valider
+
+```powershell
+npm run validate-content
+```
+
+Le script affiche le nombre de questions par catégorie et par difficulté, puis la liste précise des
+erreurs (`fichier › id › champ : message`). Le build et les tests échouent si le contenu est invalide.
+Prévoir **au moins 5 questions par catégorie** (sinon un avertissement s'affiche).
+
+Les règles de qualité du contenu (exactitude, emojis, droits d'auteur…) sont détaillées dans
+[`CLAUDE.md`](CLAUDE.md#règles-de-contenu-obligatoires-pour-tout-ajout-de-questions).
 
 ## Déploiement
 
