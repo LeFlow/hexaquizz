@@ -2058,5 +2058,257 @@
     "answer": "Sam Wilson",
     "explanation": "Sam les accueille et décide de les aider avec ses ailes.",
     "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0843",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), que vole Obadiah Stane à Tony avant d'enfiler son armure ?",
+    "choices": [
+      "Le réacteur Arc de sa poitrine",
+      "Son armure Mark III",
+      "Ses plans de missile",
+      "Sa société"
+    ],
+    "answer": "Le réacteur Arc de sa poitrine",
+    "explanation": "Tony survit grâce à l'ancien réacteur encadré par Pepper.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0844",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), comment Natasha découvre-t-elle le plan de Loki ?",
+    "choices": [
+      "En le faisant parler pendant un faux interrogatoire",
+      "En lisant dans ses pensées",
+      "Grâce à Clint",
+      "En volant son sceptre"
+    ],
+    "answer": "En le faisant parler pendant un faux interrogatoire",
+    "explanation": "Elle feint la peur pour lui faire révéler qu'il veut libérer Hulk.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0845",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, que fait Steve lors de son dernier combat contre Bucky, sur l'héliporteur ?",
+    "choices": [
+      "Il refuse de se battre et lâche son bouclier",
+      "Il le met K.-O.",
+      "Il l'enferme dans un cryocaisson",
+      "Il appelle Natasha à l’aide"
+    ],
+    "answer": "Il refuse de se battre et lâche son bouclier",
+    "explanation": "Il dit qu'il restera avec lui jusqu'au bout, même s'il doit en mourir.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0846",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, quel héros surprend tout le monde en devenant géant à l'aéroport ?",
+    "choices": ["Ant-Man", "Hulk", "Vision", "Spider-Man"],
+    "answer": "Ant-Man",
+    "explanation": "Scott Lang inverse l'effet des particules Pym pour la première fois.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0847",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, quel drame du passé hante Valkyrie ?",
+    "choices": [
+      "Hela a tué les autres Valkyries",
+      "Odin l’a bannie",
+      "Thanos a détruit son monde",
+      "Le Grand Maître a tué sa famille"
+    ],
+    "answer": "Hela a tué les autres Valkyries",
+    "explanation": "Seule survivante, elle a fui et noyé ses souvenirs sur Sakaar.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0848",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Endgame, comment Tony, perdu dans l'espace, laisse-t-il un message à Pepper ?",
+    "choices": [
+      "Il s’enregistre avec le casque de son armure",
+      "Il lui envoie un bipeur",
+      "Il passe par FRIDAY sur Terre",
+      "Il écrit une lettre"
+    ],
+    "answer": "Il s’enregistre avec le casque de son armure",
+    "explanation": "Il croit alors qu'il ne reviendra pas.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0849",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Endgame, qui ramène sur Terre Tony et Nébula, perdus dans l'espace ?",
+    "choices": ["Captain Marvel", "Thor", "Rocket", "Les Gardiens"],
+    "answer": "Captain Marvel",
+    "explanation": "Elle pousse leur vaisseau jusqu'au QG des Avengers.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0850",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, quel geste fort accomplit le Peter Parker joué par Andrew Garfield ?",
+    "choices": [
+      "Il rattrape MJ dans sa chute",
+      "Il bat le Bouffon vert seul",
+      "Il reste dans cet univers",
+      "Il soigne Electro"
+    ],
+    "answer": "Il rattrape MJ dans sa chute",
+    "explanation": "Un geste qui le libère du souvenir de Gwen, qu'il n'avait pas pu sauver.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0851",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Shang-Chi et la Légende des Dix Anneaux, qui prend la tête de l'organisation des Dix Anneaux ?",
+    "choices": ["Xialing", "Shang-Chi", "Katy", "Razor Fist"],
+    "answer": "Xialing",
+    "explanation": "Elle commence même à entraîner des combattantes.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0852",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin des Éternels, que fait Arishem de Sersi, Kingo et Phastos ?",
+    "choices": [
+      "Il les emmène pour les juger",
+      "Il les détruit",
+      "Il les rend humains",
+      "Il les renvoie sur Olympia"
+    ],
+    "answer": "Il les emmène pour les juger",
+    "explanation": "Il veut décider si l'humanité mérite d'être épargnée.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0853",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de WandaVision, que fait Wanda, isolée dans un chalet ?",
+    "choices": [
+      "Elle étudie le Darkhold",
+      "Elle reconstruit Vision",
+      "Elle rencontre Doctor Strange",
+      "Elle rejoint le SWORD"
+    ],
+    "answer": "Elle étudie le Darkhold",
+    "explanation": "Elle entend l'appel de ses enfants, ce qui annonce Multiverse of Madness.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0854",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Doctor Strange in the Multiverse of Madness, quelle conséquence de l'usage du Darkhold Strange subit-il ?",
+    "choices": [
+      "Un troisième œil apparaît sur son front",
+      "Il perd ses mains",
+      "Il devient un zombie",
+      "Il oublie Christine"
+    ],
+    "answer": "Un troisième œil apparaît sur son front",
+    "explanation": "C'est la marque de la magie noire qu'il a employée.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0855",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe : Quantumania, qui vient en renfort de Scott et Hope contre Kang ?",
+    "choices": [
+      "Une armée de fourmis qui ont évolué dans le Royaume quantique",
+      "Les Avengers",
+      "La TVA",
+      "Le Nova Corps"
+    ],
+    "answer": "Une armée de fourmis qui ont évolué dans le Royaume quantique",
+    "explanation": "Des fourmis envoyées autrefois par Hank Pym y ont bâti, au fil des siècles, une civilisation très avancée.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0856",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, sous quel matricule Rocket était-il désigné dans les laboratoires ?",
+    "choices": ["89P13", "616", "TK-421", "838"],
+    "answer": "89P13",
+    "explanation": "Il finit par revendiquer fièrement son nom : Rocket.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0857",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Comment se termine The Marvels pour Monica Rambeau ?",
+    "choices": [
+      "Elle reste piégée dans un autre univers",
+      "Elle devient Captain Marvel",
+      "Elle rejoint les Gardiens",
+      "Elle perd ses pouvoirs"
+    ],
+    "answer": "Elle reste piégée dans un autre univers",
+    "explanation": "Elle y retrouve une version de sa mère Maria, devenue une héroïne.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0858",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Comment se termine Agatha All Along pour Agatha Harkness ?",
+    "choices": [
+      "Elle meurt et revient sous forme de fantôme",
+      "Elle redevient la voisine de Wanda",
+      "Elle est enfermée par la TVA",
+      "Elle devient la Sorcière suprême"
+    ],
+    "answer": "Elle meurt et revient sous forme de fantôme",
+    "explanation": "Elle accompagne alors Billy dans sa quête.",
+    "tags": ["serie:agatha-all-along"]
   }
 ]

@@ -1256,5 +1256,82 @@
     "answer": "Terre-828",
     "explanation": "Un monde rétrofuturiste différent de celui des Avengers.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0831",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), dans quel village Tony intervient-il pour la première fois en armure contre les Dix Anneaux ?",
+    "choices": ["Gulmira", "Kaboul", "Sokovie", "Kandahar"],
+    "answer": "Gulmira",
+    "explanation": "Le village natal de Yinsen.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0832",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), dans quelle ville allemande Loki se rend-il pour voler de l'iridium ?",
+    "choices": ["Stuttgart", "Berlin", "Munich", "Hambourg"],
+    "answer": "Stuttgart",
+    "explanation": "Captain America et Iron Man l'y affrontent.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0833",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America : Le Soldat de l'hiver, dans quel fleuve Steve tombe-t-il, inconscient ?",
+    "choices": ["Le Potomac", "L'Hudson", "Le Mississippi", "L'East River"],
+    "answer": "Le Potomac",
+    "explanation": "Les héliporteurs s'écrasent à Washington.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0834",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, sur quelle planète enneigée Yondu et ses Ravageurs font-ils escale avant leur mutinerie ?",
+    "choices": ["Contraxia", "Berhert", "Xandar", "Sakaar"],
+    "answer": "Contraxia",
+    "explanation": "Yondu y passe la soirée, déprimé.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0835",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, sur quel monument Peter sauve-t-il ses camarades coincés dans un ascenseur ?",
+    "choices": [
+      "Le Washington Monument",
+      "L'Empire State Building",
+      "La statue de la Liberté",
+      "Le Lincoln Memorial"
+    ],
+    "answer": "Le Washington Monument",
+    "explanation": "Le voyage du club de culture générale tourne mal à cause d'une arme chitauri.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0836",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, dans quelle région Druig vit-il, entouré d'une communauté qu'il protège ?",
+    "choices": ["En Amazonie", "En Islande", "Au Tibet", "Au Sahara"],
+    "answer": "En Amazonie",
+    "explanation": "Il a choisi de s'isoler loin des autres Éternels.",
+    "tags": ["film:les-eternels"]
   }
 ]

@@ -1088,5 +1088,97 @@
     "answer": "Deux katanas",
     "explanation": "Il les manie avec autant d'adresse que d'humour.",
     "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0837",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, quelle particularité a l'armure Mark 42 ?",
+    "choices": [
+      "Ses pièces volent une à une vers Tony pour s'assembler sur lui",
+      "Elle est faite de vibranium",
+      "Elle peut devenir invisible",
+      "Elle rétrécit comme Ant-Man"
+    ],
+    "answer": "Ses pièces volent une à une vers Tony pour s'assembler sur lui",
+    "explanation": "Tony la contrôle notamment grâce à des implants dans ses bras.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0838",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), quelle lance Odin manie-t-il, avant que Loki ne s'en empare ?",
+    "choices": ["Gungnir", "Stormbreaker", "Mjolnir", "Jarnbjorn"],
+    "answer": "Gungnir",
+    "explanation": "Loki la prend en devenant roi pendant le sommeil d'Odin.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0839",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), quel métal rare Loki vole-t-il à Stuttgart pour stabiliser le portail ?",
+    "choices": ["De l'iridium", "Du vibranium", "Du palladium", "De l'uru"],
+    "answer": "De l'iridium",
+    "explanation": "Clint Barton récupère le métal pendant que Loki fait diversion.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0840",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, que porte Peter Parker avant que Tony ne lui fabrique un vrai costume ?",
+    "choices": [
+      "Une tenue faite maison, avec des lunettes",
+      "L'armure Iron Spider",
+      "Un costume noir furtif",
+      "Un pyjama de Captain America"
+    ],
+    "answer": "Une tenue faite maison, avec des lunettes",
+    "explanation": "Tony se moque gentiment de son costume artisanal.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0841",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, quel pouvoir surprenant possède Stormbreaker, la nouvelle arme de Thor ?",
+    "choices": [
+      "Ouvrir le Bifrost",
+      "Arrêter le temps",
+      "Contrôler les esprits",
+      "Rendre invisible"
+    ],
+    "answer": "Ouvrir le Bifrost",
+    "explanation": "Thor s'en sert pour arriver au Wakanda avec Rocket et Groot.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0842",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, avec quoi sont fabriquées les tenues de combat offertes par Ta Lo ?",
+    "choices": [
+      "Des écailles de dragon",
+      "Du vibranium",
+      "Des plumes de phénix",
+      "De la soie magique"
+    ],
+    "answer": "Des écailles de dragon",
+    "explanation": "Ces écailles du Grand Protecteur résistent aux coups des anneaux.",
+    "tags": ["film:shang-chi"]
   }
 ]

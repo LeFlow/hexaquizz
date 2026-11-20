@@ -1801,5 +1801,109 @@
     "answer": "WandaVision",
     "explanation": "Les publicités rétro font écho aux traumatismes de Wanda.",
     "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0869",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai hurlé de rire quand un héros devient géant en pleine bataille… et se fait renverser avec des câbles, façon gros robot de Star Wars. »",
+    "choices": [
+      "Captain America: Civil War",
+      "Ant-Man",
+      "Ant-Man et la Guêpe",
+      "Avengers: Endgame"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "Spider-Man fait chuter Giant-Man en s'inspirant d'un vieux film qu'il a vu.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0870",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'héroïne se brise volontairement le nez contre un bureau pour échapper au contrôle de son ennemi. »",
+    "choices": ["Black Widow", "Captain Marvel", "Thunderbolts*", "Hawkeye"],
+    "answer": "Black Widow",
+    "explanation": "Natasha coupe ainsi l'effet des phéromones qui l'empêchaient d'attaquer Dreykov.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0871",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai fondu à la fin quand le dieu adopte une petite fille… qui manie elle aussi une arme magique. »",
+    "choices": [
+      "Thor: Love and Thunder",
+      "Thor: Ragnarok",
+      "Avengers: Endgame",
+      "Les Gardiens de la Galaxie Vol. 3"
+    ],
+    "answer": "Thor: Love and Thunder",
+    "explanation": "Thor élève Love, la fille de Gorr.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0872",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Restez jusqu'à la toute fin : un bébé arbre danse dans son pot quand personne ne le regarde. »",
+    "choices": [
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Avengers: Infinity War",
+      "Les Gardiens de la Galaxie Vol. 3"
+    ],
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "Groot a repoussé à partir d'une bouture après son sacrifice.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0873",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré quand le roi, en fait le frère déguisé, fait jouer une pièce de théâtre à la gloire de sa propre mort. »",
+    "choices": ["Thor: Ragnarok", "Thor : Le Monde des ténèbres", "Loki", "Thor"],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Loki, sous l'apparence d'Odin, assiste à une pièce où il est présenté en héros.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0874",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La scène d'ouverture : le héros, casque sur les oreilles, danse dans des ruines et utilise une petite bestiole comme micro. »",
+    "choices": [
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Thor: Ragnarok",
+      "Les Gardiens de la Galaxie Vol. 3"
+    ],
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "Peter Quill danse sur Morag avant de voler l'Orbe.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0875",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le grand méchant se venge parce que le héros l'avait snobé sur un toit à Berne, un soir de 1999. »",
+    "choices": ["Iron Man 3", "Iron Man 2", "Iron Man", "Spider-Man: Far From Home"],
+    "answer": "Iron Man 3",
+    "explanation": "Tony avait posé un lapin à Aldrich Killian, qui ne l'a jamais oublié.",
+    "tags": ["film:iron-man-3"]
   }
 ]

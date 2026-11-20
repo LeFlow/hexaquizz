@@ -1289,5 +1289,144 @@
     "answer": "Ant-Man",
     "explanation": "Le Soldat de l'hiver (printemps 2014), Les Gardiens (été 2014), L'Ère d'Ultron (printemps 2015), Ant-Man (été 2015).",
     "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0859",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Pendant quel autre film se déroulent les événements d'Ant-Man et la Guêpe ?",
+    "choices": [
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Captain America: Civil War",
+      "Captain Marvel"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "La scène post-générique montre les conséquences du claquement de doigts.",
+    "tags": ["film:ant-man-et-la-guepe", "film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0860",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Iron Man 2 ?",
+    "choices": ["2010", "2008", "2009", "2011"],
+    "answer": "2010",
+    "explanation": "Il est sorti deux ans après le premier Iron Man.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0861",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Thor: Ragnarok ?",
+    "choices": ["2017", "2015", "2016", "2018"],
+    "answer": "2017",
+    "explanation": "Il est sorti à l'automne 2017.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0862",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Environ combien de temps après les événements d'Avengers: Endgame se déroule WandaVision ?",
+    "choices": ["Trois semaines", "Cinq ans", "Deux jours", "Un an"],
+    "answer": "Trois semaines",
+    "explanation": "Wanda vient de perdre Vision et crée Westview peu après la bataille finale.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0863",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de temps après le retour des disparus se déroule Falcon et le Soldat de l'hiver ?",
+    "choices": ["Environ six mois", "Une semaine", "Cinq ans", "Dix ans"],
+    "answer": "Environ six mois",
+    "explanation": "Le monde peine encore à se remettre du Blip.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0864",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "L'histoire d'Agatha All Along se déroule après celle de WandaVision.",
+    "answer": true,
+    "explanation": "Agatha reste longtemps prisonnière du sort de Wanda avant de reprendre la route.",
+    "tags": ["serie:agatha-all-along", "serie:wandavision"]
+  },
+  {
+    "id": "mcu-0865",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films compte la Phase 4 du MCU ?",
+    "choices": ["7", "5", "6", "9"],
+    "answer": "7",
+    "explanation": "Black Widow, Shang-Chi, Les Éternels, No Way Home, Multiverse of Madness, Love and Thunder et Wakanda Forever.",
+    "tags": ["film:black-widow", "film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0866",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film clôt la Phase 4 du MCU ?",
+    "choices": [
+      "Black Panther: Wakanda Forever",
+      "Thor: Love and Thunder",
+      "Spider-Man: No Way Home",
+      "Ant-Man et la Guêpe : Quantumania"
+    ],
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "Il sort fin 2022, juste avant le début de la Phase 5.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0867",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film clôt la Phase 5 du MCU ?",
+    "choices": [
+      "Thunderbolts*",
+      "Deadpool & Wolverine",
+      "Captain America: Brave New World",
+      "The Marvels"
+    ],
+    "answer": "Thunderbolts*",
+    "explanation": "Après lui, Les 4 Fantastiques : Premiers pas ouvre la Phase 6.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0868",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film ouvre la Phase 6 du MCU ?",
+    "choices": [
+      "Les 4 Fantastiques : Premiers pas",
+      "Thunderbolts*",
+      "Captain America: Brave New World",
+      "Deadpool & Wolverine"
+    ],
+    "answer": "Les 4 Fantastiques : Premiers pas",
+    "explanation": "Il sort à l'été 2025.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
   }
 ]
