@@ -2582,5 +2582,103 @@
     "answer": "Riri Williams et Shuri ont été enlevées sous sa protection",
     "explanation": "La reine Ramonda la démet de ses fonctions.",
     "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-1036",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, quel drame d'enfance est à l'origine du trouble de Marc Spector ?",
+    "choices": [
+      "La noyade de son frère Randall",
+      "La mort de son père au combat",
+      "Un accident de voiture",
+      "Un enlèvement en Égypte"
+    ],
+    "answer": "La noyade de son frère Randall",
+    "explanation": "Sa mère l’en a toujours tenu pour responsable.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1037",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, que fait Khonshu pour révéler l'emplacement du tombeau d'Ammit ?",
+    "choices": [
+      "Il rétablit le ciel nocturne d’il y a deux mille ans",
+      "Il provoque une éclipse",
+      "Il fait parler le Sphinx",
+      "Il ouvre un portail vers le Duat"
+    ],
+    "answer": "Il rétablit le ciel nocturne d’il y a deux mille ans",
+    "explanation": "Ce geste lui vaut d’être emprisonné par les autres dieux.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1051",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans She-Hulk : Avocate, comment Jennifer Walters obtient-elle ses pouvoirs ?",
+    "choices": [
+      "Le sang de Bruce entre dans sa plaie après un accident",
+      "Elle est exposée aux rayons gamma",
+      "Elle boit un sérum de Ross",
+      "Elle est mordue par une créature de Sakaar"
+    ],
+    "answer": "Le sang de Bruce entre dans sa plaie après un accident",
+    "explanation": "L’accident de voiture est provoqué par un vaisseau de Sakaar.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1052",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans le final de She-Hulk : Avocate, comment s'appelle l'intelligence artificielle qui décide des histoires chez Marvel ?",
+    "choices": ["K.E.V.I.N.", "J.A.R.V.I.S.", "F.R.I.D.A.Y.", "Ultron"],
+    "answer": "K.E.V.I.N.",
+    "explanation": "Jennifer sort de sa série pour lui demander de changer la fin.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1053",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans She-Hulk : Avocate, transformée en She-Hulk, Jennifer garde sa propre personnalité.",
+    "answer": true,
+    "explanation": "Contrairement à Bruce, elle n’a pas d’alter ego incontrôlable.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1054",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans She-Hulk : Avocate, quel client de Jennifer simule sa mort pour quitter ses nombreuses épouses ?",
+    "choices": ["Mr. Immortal", "Mr. Fantastic", "Mr. Knight", "Mr. Negative"],
+    "answer": "Mr. Immortal",
+    "explanation": "Il ne peut pas mourir, ce qui facilite ses disparitions.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1067",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Secret Invasion, qui tue Talos ?",
+    "choices": ["Gravik", "Nick Fury", "G'iah", "Sonya Falsworth"],
+    "answer": "Gravik",
+    "explanation": "Talos meurt en protégeant Fury.",
+    "tags": ["serie:secret-invasion"]
   }
 ]

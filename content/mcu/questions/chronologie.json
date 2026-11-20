@@ -1589,5 +1589,65 @@
     "answer": "Iron Man 3",
     "explanation": "Iron Man 3 ouvre la Phase 2 en 2013.",
     "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-1038",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la série Moon Knight ?",
+    "choices": ["6", "8", "9", "10"],
+    "answer": "6",
+    "explanation": "Une seule saison, diffusée en 2022.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1039",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sortie la série Moon Knight ?",
+    "choices": ["2022", "2020", "2021", "2023"],
+    "answer": "2022",
+    "explanation": "Elle sort entre Hawkeye et Miss Marvel.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1057",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la série She-Hulk : Avocate ?",
+    "choices": ["9", "6", "8", "10"],
+    "answer": "9",
+    "explanation": "Diffusée en 2022, la saison compte 9 épisodes.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1070",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Secret Invasion, depuis combien de temps environ Fury a-t-il promis un nouveau foyer aux Skrulls ?",
+    "choices": ["Une trentaine d’années", "Cinq ans", "Dix ans", "Un siècle"],
+    "answer": "Une trentaine d’années",
+    "explanation": "La promesse date de 1995, à l’époque de Captain Marvel.",
+    "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1071",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sortie la série Secret Invasion ?",
+    "choices": ["2023", "2021", "2022", "2024"],
+    "answer": "2023",
+    "explanation": "Elle sort la même année que Loki saison 2.",
+    "tags": ["serie:secret-invasion"]
   }
 ]

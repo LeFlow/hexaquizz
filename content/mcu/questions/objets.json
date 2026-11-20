@@ -1337,5 +1337,63 @@
     "answer": "Une version du sérum du super-soldat",
     "explanation": "Il y ajoutera plus tard du sang de Banner, ce qui le transforme en Abomination.",
     "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-1034",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, quel objet indique le chemin du tombeau d'Ammit ?",
+    "choices": [
+      "Un scarabée en or",
+      "Une clé ankh",
+      "Un œil d’Horus en bronze",
+      "Une amulette de Khonshu"
+    ],
+    "answer": "Un scarabée en or",
+    "explanation": "Steven et Harrow se disputent ce scarabée-boussole.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1035",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, comment s'appelle l'identité de Steven Grant, en costume blanc trois-pièces ?",
+    "choices": ["Mr. Knight", "Moon Knight", "Le Chevalier blanc", "Scarlet Scarab"],
+    "answer": "Mr. Knight",
+    "explanation": "Marc porte l’armure de Moon Knight ; Steven, un costume blanc impeccable.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1055",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans She-Hulk : Avocate, quel cabinet d'avocats engage Jennifer pour diriger son département super-héros ?",
+    "choices": ["GLK&H", "Nelson & Murdock", "Stark Industries", "Roxxon"],
+    "answer": "GLK&H",
+    "explanation": "Elle y défend des clients dotés de pouvoirs.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1068",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Secret Invasion, que contient « la Récolte » convoitée par Gravik ?",
+    "choices": [
+      "L'ADN de héros prélevé après la bataille contre Thanos",
+      "Des Pierres d’Infinité",
+      "Un sérum de super-soldat",
+      "Les archives du SHIELD"
+    ],
+    "answer": "L'ADN de héros prélevé après la bataille contre Thanos",
+    "explanation": "Elle permet de combiner les pouvoirs de plusieurs héros.",
+    "tags": ["serie:secret-invasion"]
   }
 ]

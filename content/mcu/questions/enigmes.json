@@ -2093,5 +2093,82 @@
     "answer": "Iron Man 3",
     "explanation": "Tony bricole son arsenal avant de s’introduire dans le repaire du Mandarin à Miami.",
     "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-1040",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🌙🪲🐟",
+    "hint": "Une série",
+    "answer": "Moon Knight",
+    "explanation": "🌙 Khonshu, dieu de la Lune ; 🪲 le scarabée qui mène au tombeau d’Ammit ; 🐟 Gus, le poisson rouge de Steven.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1041",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le héros qui s'attache la cheville à son lit, met du sable par terre et du scotch sur la porte… pour savoir s'il a encore fait des bêtises en dormant. »",
+    "choices": ["Moon Knight", "Hawkeye", "Loki", "WandaVision"],
+    "answer": "Moon Knight",
+    "explanation": "Steven Grant croit être somnambule ; en réalité, Marc prend le contrôle.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1058",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "⚖️💚🧱",
+    "hint": "Une série",
+    "answer": "She-Hulk : Avocate",
+    "explanation": "⚖️ l’héroïne est avocate ; 💚 sa peau verte ; 🧱 elle brise sans cesse le « quatrième mur » en parlant aux spectateurs.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1059",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé l'héroïne qui parle tout le temps aux spectateurs… et qui finit par débarquer dans les bureaux de la production pour exiger une autre fin. »",
+    "choices": ["She-Hulk : Avocate", "WandaVision", "Miss Marvel", "Hawkeye"],
+    "answer": "She-Hulk : Avocate",
+    "explanation": "Jennifer quitte sa série pour se plaindre auprès de K.E.V.I.N.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1072",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🕵️🎭🧬",
+    "hint": "Une série",
+    "answer": "Secret Invasion",
+    "explanation": "🕵️ l’espion Nick Fury ; 🎭 les Skrulls changent d’apparence ; 🧬 la Récolte, l’ADN des héros.",
+    "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1073",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le thriller où l'espion borgne rentre sur Terre et découvre que des extraterrestres métamorphes ont infiltré partout… jusqu'à son propre foyer. »",
+    "choices": [
+      "Secret Invasion",
+      "Captain Marvel",
+      "The Marvels",
+      "Captain America : Le Soldat de l'hiver"
+    ],
+    "answer": "Secret Invasion",
+    "explanation": "Même Varra, l’épouse de Fury, est une Skrull.",
+    "tags": ["serie:secret-invasion"]
   }
 ]

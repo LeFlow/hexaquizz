@@ -1468,5 +1468,80 @@
     "answer": "Sur Terre, retrouver son grand-père",
     "explanation": "Il quitte les Gardiens pour renouer avec sa famille.",
     "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-1031",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, dans quelle ville vit et travaille Steven Grant ?",
+    "choices": ["Londres", "Le Caire", "New York", "Paris"],
+    "answer": "Londres",
+    "explanation": "Il vend des souvenirs dans la boutique d’un musée.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1032",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, où se réunissent en secret les avatars des dieux égyptiens ?",
+    "choices": [
+      "Dans la grande pyramide de Gizeh",
+      "Dans le temple de Karnak",
+      "Sous le Sphinx",
+      "Dans la Vallée des Rois"
+    ],
+    "answer": "Dans la grande pyramide de Gizeh",
+    "explanation": "Marc vient y dénoncer les projets de Harrow.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1033",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Moon Knight, comment s'appelle le paradis où les âmes dont le cœur est équilibré peuvent reposer ?",
+    "choices": [
+      "Le Champ des roseaux",
+      "Le Valhalla",
+      "Le plan ancestral",
+      "Le Royaume des ombres"
+    ],
+    "answer": "Le Champ des roseaux",
+    "explanation": "Taweret y conduit les âmes jugées dignes.",
+    "tags": ["serie:moon-knight"]
+  },
+  {
+    "id": "mcu-1056",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de She-Hulk : Avocate, où Bruce entraîne-t-il Jennifer à maîtriser sa transformation ?",
+    "choices": [
+      "Dans son laboratoire au Mexique",
+      "À la tour des Avengers",
+      "Sur Sakaar",
+      "À Kamar-Taj"
+    ],
+    "answer": "Dans son laboratoire au Mexique",
+    "explanation": "Elle découvre ses pouvoirs juste après l’accident et s’y entraîne avec lui.",
+    "tags": ["serie:she-hulk"]
+  },
+  {
+    "id": "mcu-1069",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Secret Invasion, dans quel pays se trouve la base des Skrulls rebelles, « Nouvelle Skrullos » ?",
+    "choices": ["En Russie", "En Écosse", "Aux États-Unis", "En Égypte"],
+    "answer": "En Russie",
+    "explanation": "Gravik s’installe dans une ancienne centrale nucléaire.",
+    "tags": ["serie:secret-invasion"]
   }
 ]
