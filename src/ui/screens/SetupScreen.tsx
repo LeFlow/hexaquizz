@@ -4,6 +4,7 @@ import { DIFFICULTIES, type Difficulty } from '../../content/categories';
 import { DEFAULT_CONFIG, type GameConfig, type PlayerSetup } from '../../engine';
 import { t } from '../../i18n/fr';
 import { PAWN_SHAPES, Shape } from '../components/Shape';
+import { CategoryLegend } from '../components/CategoryLegend';
 import { ThemeBar } from '../components/ThemeBar';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
@@ -63,6 +64,8 @@ export function SetupScreen(props: Props) {
       <h1 ref={titleRef} tabIndex={-1}>
         {t.setup.title}
       </h1>
+
+      <CategoryLegend skin={skin} />
 
       <form
         onSubmit={(e) => {

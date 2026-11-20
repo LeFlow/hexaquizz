@@ -717,3 +717,66 @@
   align-items: center;
   gap: 0.5rem;
 }
+
+/* ---------- Légende des jetons ---------- */
+.legend {
+  margin: 0 0 var(--gap);
+  padding: 0.9rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  backdrop-filter: blur(6px);
+  animation: slide-in 250ms ease-out;
+}
+
+.legend__title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.legend__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.5rem 1rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend__item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0.5rem;
+  border-left: 4px solid var(--c);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--c) 10%, transparent);
+}
+
+.legend__token {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+
+.legend__token > * {
+  grid-area: 1 / 1;
+}
+
+.legend__name {
+  display: block;
+}
+
+.legend__desc {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.theme-bar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

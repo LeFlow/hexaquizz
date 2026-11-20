@@ -125,6 +125,14 @@ export const t = {
     label: 'Thème en cours',
   },
 
+  legend: {
+    title: (toks: string) => `Les 6 ${toks}`,
+    intro: (toks: string) =>
+      `Chaque type de questions rapporte l'une des ${toks}. Le dé choisit la catégorie de la question.`,
+    show: (toks: string) => `Les ${toks}`,
+    hide: 'Masquer',
+  },
+
   game: {
     quit: 'Quitter',
     quitConfirm: 'Revenir à l’accueil ? La partie reste sauvegardée.',

@@ -3,6 +3,7 @@ import type { GameAction, GameState, QuestionBank } from '../../engine';
 import { activePlayer, currentQuestion } from '../../engine';
 import { t } from '../../i18n/fr';
 import { CategoryDie } from '../components/CategoryDie';
+import { CategoryLegend } from '../components/CategoryLegend';
 import { QuestionPanel } from '../components/QuestionPanel';
 import { ResultPanel } from '../components/ResultPanel';
 import { Scoreboard } from '../components/Scoreboard';
@@ -26,6 +27,8 @@ export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
   const [introDoneTurn, setIntroDoneTurn] = useState(0);
   /** Vrai entre le clic sur « Lancer le dé » et la fin de l'animation. */
   const [rolling, setRolling] = useState(false);
+  /** Légende des jetons affichée ou non. */
+  const [showLegend, setShowLegend] = useState(false);
 
   const player = activePlayer(game);
   const question = currentQuestion(game, bank);
@@ -55,7 +58,19 @@ export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
       <div class="player-frame" aria-hidden="true" />
 
       <header class="game__header">
-        <ThemeBar skin={skin}>{quitControls}</ThemeBar>
+        <ThemeBar skin={skin}>
+          <button
+            class="btn btn--small"
+            type="button"
+            aria-expanded={showLegend}
+            aria-controls="game-legend"
+            onClick={() => setShowLegend(!showLegend)}
+          >
+            {showLegend ? t.legend.hide : t.legend.show(skin.vocabulary.tokens)}
+          </button>
+          {quitControls}
+        </ThemeBar>
+        {showLegend && <CategoryLegend skin={skin} id="game-legend" />}
         <Scoreboard game={game} skin={skin} />
       </header>
 

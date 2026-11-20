@@ -3,6 +3,7 @@ import type { GameState, PlayerState } from '../../engine';
 import { t } from '../../i18n/fr';
 import type { Skin } from '../skin';
 import { Shape } from './Shape';
+import { categoryTooltip } from './CategoryLegend';
 import { TokenIcon } from './TokenIcon';
 
 interface Props {
@@ -75,7 +76,7 @@ function PlayerCard({
               key={c}
               class={`token${has ? ' token--owned' : ''}${isNew ? ' token--new' : ''}`}
               style={{ '--c': cat.color }}
-              title={cat.name}
+              title={categoryTooltip(cat.name, cat.description)}
             >
               <TokenIcon skin={skin} category={c} owned={has} size={30} />
               {/* Avec une image de jeton, l'emoji ferait doublon. */}

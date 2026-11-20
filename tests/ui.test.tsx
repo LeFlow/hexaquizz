@@ -242,3 +242,30 @@ describe('historique entre parties', () => {
     vi.useRealTimers();
   });
 });
+
+describe('légende des jetons', () => {
+  it('explique chaque catégorie sur les réglages et en partie', () => {
+    goToSetup();
+    const legend = root.querySelector('.legend')!;
+    expect(legend.textContent).toContain('Les 6 gemmes');
+    expect(legend.textContent).toContain('Âme');
+    expect(legend.textContent).toContain('Personnages et relations');
+    expect(legend.textContent).toContain('Chronologie, dates, ordre des films');
+
+    clickText(t.setup.start);
+    expect(root.querySelector('#game-legend')).toBeNull();
+    const toggle = findButton(t.legend.show('gemmes'))!;
+    expect(toggle.getAttribute('aria-expanded')).toBe('false');
+    click(toggle);
+    expect(root.querySelector('#game-legend')?.textContent).toContain('Esprit');
+    clickText(t.legend.hide);
+    expect(root.querySelector('#game-legend')).toBeNull();
+  });
+
+  it('donne une infobulle à chaque jeton du tableau des scores', () => {
+    goToSetup();
+    clickText(t.setup.start);
+    const titles = [...root.querySelectorAll('.token')].map((el) => el.getAttribute('title'));
+    expect(titles).toContain('Temps — Chronologie, dates, ordre des films');
+  });
+});
