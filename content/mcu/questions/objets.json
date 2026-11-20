@@ -1395,5 +1395,120 @@
     "answer": "L'ADN de héros prélevé après la bataille contre Thanos",
     "explanation": "Elle permet de combiner les pouvoirs de plusieurs héros.",
     "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1075",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Agatha All Along, que faut-il faire pour ouvrir la Route des sorcières ?",
+    "choices": [
+      "Chanter la ballade de la Route",
+      "Réciter le Darkhold",
+      "Tracer un cercle de sel",
+      "Briser un miroir"
+    ],
+    "answer": "Chanter la ballade de la Route",
+    "explanation": "La ballade revient tout au long de la série, en plusieurs versions.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-1092",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, quelle sorte de pouvoir Kamala tire-t-elle de son bracelet ?",
+    "choices": [
+      "Des constructions de lumière solide",
+      "L’élasticité du corps",
+      "La télékinésie",
+      "L’invisibilité"
+    ],
+    "answer": "Des constructions de lumière solide",
+    "explanation": "Elle crée des plateformes et des poings géants lumineux.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-1100",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, quelle flèche spéciale de Clint fait grandir sa pointe d'un coup ?",
+    "choices": [
+      "La flèche Pym",
+      "La flèche à ventouse",
+      "La flèche à fumée",
+      "La flèche magnétique"
+    ],
+    "answer": "La flèche Pym",
+    "explanation": "Elle utilise les particules Pym, comme les costumes d’Ant-Man.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-1101",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, comment s'appelle l'entreprise de la famille Bishop ?",
+    "choices": ["Bishop Security", "Stark Industries", "Roxxon", "Pym Technologies"],
+    "answer": "Bishop Security",
+    "explanation": "Eleanor Bishop la dirige… tout en couvrant des affaires louches.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-1102",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Falcon et le Soldat de l'hiver, comment s'appelle le drone qui accompagne Sam Wilson ?",
+    "choices": ["Redwing", "Karen", "Friday", "Vision"],
+    "answer": "Redwing",
+    "explanation": "Sam le déploie pour repérer et frapper à distance.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1103",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Falcon et le Soldat de l'hiver, qui fournit à Sam son nouveau costume de Captain America ?",
+    "choices": ["Le Wakanda", "Stark Industries", "L’armée américaine", "Isaiah Bradley"],
+    "answer": "Le Wakanda",
+    "explanation": "Bucky le lui apporte de la part des Wakandais.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1114",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, dans quel objet Doctor Strange enferme-t-il le sort qui a mal tourné ?",
+    "choices": [
+      "La Macchina di Kadavus",
+      "L’Œil d’Agamotto",
+      "Le livre de Vishanti",
+      "Le Darkhold"
+    ],
+    "answer": "La Macchina di Kadavus",
+    "explanation": "Peter s’en empare avant que Strange puisse renvoyer les méchants.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-1125",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Deadpool & Wolverine, Wolverine porte enfin son costume jaune et bleu des comics.",
+    "answer": true,
+    "explanation": "Une première pour Hugh Jackman, après vingt-quatre ans dans le rôle.",
+    "tags": ["film:deadpool-et-wolverine"]
   }
 ]

@@ -1543,5 +1543,75 @@
     "answer": "En Russie",
     "explanation": "Gravik s’installe dans une ancienne centrale nucléaire.",
     "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1074",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Agatha All Along, quel chemin magique Agatha et son clan de sorcières empruntent-ils ?",
+    "choices": ["La Route des sorcières", "Le Bifrost", "La Voie lactée", "Le Chemin des ancêtres"],
+    "answer": "La Route des sorcières",
+    "explanation": "Au bout de la route, chacune espère obtenir ce qu’elle désire.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-1089",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, dans quelle ville du Pakistan Kamala retrouve-t-elle sa grand-mère ?",
+    "choices": ["Karachi", "Lahore", "Islamabad", "Peshawar"],
+    "answer": "Karachi",
+    "explanation": "Elle y découvre l’histoire des femmes de sa famille.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-1090",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, de quelle dimension les Clandestins sont-ils originaires ?",
+    "choices": [
+      "La dimension Noor",
+      "La Dimension noire",
+      "Le Royaume quantique",
+      "Le Monde miroir"
+    ],
+    "answer": "La dimension Noor",
+    "explanation": "Ils veulent y retourner, quitte à menacer notre monde.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-1115",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, dans quel centre d'aide Tante May fait-elle du bénévolat ?",
+    "choices": ["F.E.A.S.T.", "S.H.I.E.L.D.", "Le Sanctum Sanctorum", "Le Daily Bugle"],
+    "answer": "F.E.A.S.T.",
+    "explanation": "C’est là que Norman Osborn vient trouver refuge.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-1123",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, dans quoi Cassandra Nova a-t-elle installé son repaire, au cœur du Vide ?",
+    "choices": [
+      "Le cadavre géant d’Ant-Man",
+      "La tête d’un Céleste",
+      "Une tour de la TVA",
+      "Le vaisseau de Thanos"
+    ],
+    "answer": "Le cadavre géant d’Ant-Man",
+    "explanation": "Le corps d’un Ant-Man géant gît dans le désert du Vide.",
+    "tags": ["film:deadpool-et-wolverine"]
   }
 ]

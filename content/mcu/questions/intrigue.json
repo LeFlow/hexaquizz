@@ -2680,5 +2680,128 @@
     "answer": "Gravik",
     "explanation": "Talos meurt en protégeant Fury.",
     "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1082",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin d'Agatha All Along, qui Billy décide-t-il de chercher ?",
+    "choices": ["Son frère jumeau Tommy", "Sa mère Wanda", "Vision", "Nicholas Scratch"],
+    "answer": "Son frère jumeau Tommy",
+    "explanation": "Il espère retrouver l’âme de Tommy, réincarnée elle aussi.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-1098",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, lors de quel événement Kate Bishop a-t-elle perdu son père et découvert Hawkeye ?",
+    "choices": [
+      "La bataille de New York de 2012",
+      "Le Blip",
+      "La chute du SHIELD",
+      "La guerre civile des Avengers"
+    ],
+    "answer": "La bataille de New York de 2012",
+    "explanation": "Enfant, elle voit Hawkeye combattre les Chitauris et décide de devenir archère.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-1099",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, que révèle la montre volée sur Laura Barton, la femme de Clint ?",
+    "choices": [
+      "Elle était une agente du SHIELD",
+      "Elle était une Veuve noire",
+      "Elle travaillait pour le Caïd",
+      "Elle était une Skrull"
+    ],
+    "answer": "Elle était une agente du SHIELD",
+    "explanation": "La montre porte le numéro de l’Agent 19.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-1108",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Falcon et le Soldat de l'hiver, quel hommage Sam obtient-il pour Isaiah Bradley ?",
+    "choices": [
+      "Sa place dans l’exposition consacrée à Captain America",
+      "Une médaille présidentielle",
+      "Une statue à Washington",
+      "Un poste au gouvernement"
+    ],
+    "answer": "Sa place dans l’exposition consacrée à Captain America",
+    "explanation": "L’histoire du super-soldat oublié entre enfin au musée.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1116",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, qui prononce la célèbre phrase « Un grand pouvoir implique de grandes responsabilités » ?",
+    "choices": ["Tante May", "Oncle Ben", "Doctor Strange", "Tony Stark"],
+    "answer": "Tante May",
+    "explanation": "Elle la confie à Peter juste avant de mourir.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-1124",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Deadpool & Wolverine, sur quelle chanson de boys band Deadpool massacre-t-il des agents de la TVA ?",
+    "choices": ["Bye Bye Bye", "I Want It That Way", "Hooked on a Feeling", "Wannabe"],
+    "answer": "Bye Bye Bye",
+    "explanation": "La séquence ouvre le générique dans un ballet sanglant.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-1131",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, quel adversaire Wong affronte-t-il amicalement dans le club de combats de Macao ?",
+    "choices": ["L'Abomination", "Razor Fist", "Shang-Chi", "Death Dealer"],
+    "answer": "L'Abomination",
+    "explanation": "Une apparition qui annonce le rôle d’Emil Blonsky dans She-Hulk.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-1135",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, quelle chanson Yelena enfant chante-t-elle dans la voiture familiale ?",
+    "choices": ["American Pie", "Smells Like Teen Spirit", "Hey Jude", "Bohemian Rhapsody"],
+    "answer": "American Pie",
+    "explanation": "La chanson reste un souvenir d’enfance que les deux sœurs évoquent plus tard.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-1136",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Black Widow, qui Valentina désigne-t-elle à Yelena comme responsable de la mort de Natasha ?",
+    "choices": ["Clint Barton", "Thanos", "Dreykov", "Nick Fury"],
+    "answer": "Clint Barton",
+    "explanation": "Cela lance la traque de Yelena dans la série Hawkeye.",
+    "tags": ["film:black-widow"]
   }
 ]

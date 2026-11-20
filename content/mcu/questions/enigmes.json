@@ -2170,5 +2170,51 @@
     "answer": "Secret Invasion",
     "explanation": "Même Varra, l’épouse de Fury, est une Skrull.",
     "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1084",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai kiffé ce clan de sorcières un peu bancal qui avance d'épreuve en épreuve sur un chemin magique… qu'il faut ouvrir en chantant. »",
+    "choices": [
+      "Agatha All Along",
+      "WandaVision",
+      "Doctor Strange in the Multiverse of Madness",
+      "Loki"
+    ],
+    "answer": "Agatha All Along",
+    "explanation": "Agatha et ses sorcières parcourent la Route en chantant sa ballade.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-1093",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où l'héroïne se retrouve en 1947 sur un quai de gare bondé… et comprend que c'est elle qui a guidé sa grand-mère vers le bon train. »",
+    "choices": ["Miss Marvel", "Loki", "The Marvels", "WandaVision"],
+    "answer": "Miss Marvel",
+    "explanation": "Pendant la Partition, Kamala aide Sana enfant à retrouver son père.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-1117",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai adoré le Spider-Man le plus âgé, tout gentil, qui se plaint de son mal de dos… pendant que les deux plus jeunes se comparent comme des frangins. »",
+    "choices": [
+      "Spider-Man: No Way Home",
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Avengers: Endgame"
+    ],
+    "answer": "Spider-Man: No Way Home",
+    "explanation": "Les trois Peter Parker se retrouvent et échangent leurs expériences.",
+    "tags": ["film:spider-man-no-way-home"]
   }
 ]

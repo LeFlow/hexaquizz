@@ -1649,5 +1649,63 @@
     "answer": "2023",
     "explanation": "Elle sort la même année que Loki saison 2.",
     "tags": ["serie:secret-invasion"]
+  },
+  {
+    "id": "mcu-1083",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la série Agatha All Along ?",
+    "choices": ["9", "6", "8", "10"],
+    "answer": "9",
+    "explanation": "Elle est sortie en 2024, trois ans après WandaVision.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-1091",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, à quel moment historique Kamala est-elle projetée dans le passé ?",
+    "choices": [
+      "La Partition des Indes, en 1947",
+      "L’indépendance du Pakistan en 1971",
+      "La Seconde Guerre mondiale",
+      "L’Empire moghol"
+    ],
+    "answer": "La Partition des Indes, en 1947",
+    "explanation": "Elle y comprend le rôle qu’elle a joué pour sa propre grand-mère.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-1109",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la série Falcon et le Soldat de l'hiver ?",
+    "choices": ["6", "8", "9", "10"],
+    "answer": "6",
+    "explanation": "Diffusée en 2021, entre WandaVision et Loki.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1132",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, depuis combien de temps environ Wenwu vit-il grâce aux Dix Anneaux ?",
+    "choices": [
+      "Environ mille ans",
+      "Environ cent ans",
+      "Environ cinq cents ans",
+      "Environ deux mille ans"
+    ],
+    "answer": "Environ mille ans",
+    "explanation": "Les anneaux lui ont donné une jeunesse prolongée.",
+    "tags": ["film:shang-chi"]
   }
 ]
