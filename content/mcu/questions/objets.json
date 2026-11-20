@@ -1783,5 +1783,111 @@
     "answer": "Les choses à découvrir pour rattraper son retard",
     "explanation": "Sam lui conseille d’y ajouter l’album Trouble Man de Marvin Gaye.",
     "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1245",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Captain America: Civil War, quelle technologie Tony présente-t-il à des étudiants du MIT ?",
+    "choices": [
+      "B.A.R.F., un système holographique",
+      "EDITH, une IA de sécurité",
+      "Le réacteur Arc miniature",
+      "Une armure nanotechnologique"
+    ],
+    "answer": "B.A.R.F., un système holographique",
+    "explanation": "Il s’en sert pour revivre un souvenir de ses parents.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1249",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: Civil War, que Steve envoie-t-il à Tony ?",
+    "choices": [
+      "Une lettre et un téléphone portable",
+      "Son bouclier",
+      "Une photo de Bucky",
+      "Les accords de Sokovie déchirés"
+    ],
+    "answer": "Une lettre et un téléphone portable",
+    "explanation": "Il promet d’être là si Tony a besoin de lui.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1250",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, combien de mots en russe réactivent le conditionnement du Soldat de l'hiver ?",
+    "choices": ["10", "3", "7", "12"],
+    "answer": "10",
+    "explanation": "Parmi eux : « désir », « rouillé », « dix-sept », « wagon de marchandises ».",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1258",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, comment Skurge surnomme-t-il ses deux fusils d'assaut ?",
+    "choices": ["Des et Moines", "Laurel et Hardy", "Thor et Loki", "Bang et Boom"],
+    "answer": "Des et Moines",
+    "explanation": "Un clin d’œil à la ville américaine de Des Moines.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1260",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, que fait le bâton du Grand Maître à ceux qui lui déplaisent ?",
+    "choices": ["Il les fait fondre", "Il les endort", "Il les rétrécit", "Il les téléporte"],
+    "answer": "Il les fait fondre",
+    "explanation": "Son cousin Carlo en fait les frais.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1262",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), quel est le titre de la cassette que Peter Quill écoute sans cesse ?",
+    "choices": ["Awesome Mix Vol. 1", "Greatest Hits 1988", "Star-Lord Mix", "Mixtape de Meredith"],
+    "answer": "Awesome Mix Vol. 1",
+    "explanation": "Elle réunit les chansons préférées de sa mère.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1263",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), comment s'appelle le vaisseau de guerre de Ronan ?",
+    "choices": ["Le Dark Aster", "Le Sanctuaire", "Le Milano", "L'Eclector"],
+    "answer": "Le Dark Aster",
+    "explanation": "Il s’écrase sur Xandar à la fin du film.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1264",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Les Gardiens de la Galaxie (2014), que Peter Quill remet-il à Yondu à la place de l'Orbe ?",
+    "choices": ["Une poupée troll", "Une cassette", "Une Pierre d’Infinité factice", "Son casque"],
+    "answer": "Une poupée troll",
+    "explanation": "Yondu ne découvre la supercherie qu’une fois parti.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
   }
 ]

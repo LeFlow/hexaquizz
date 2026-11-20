@@ -3139,5 +3139,63 @@
     "answer": "Elle les publie sur Internet",
     "explanation": "Elle révèle au passage tout son propre passé.",
     "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1247",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, pourquoi Helmut Zemo veut-il détruire les Avengers ?",
+    "choices": [
+      "Sa famille est morte en Sokovie",
+      "HYDRA le lui a ordonné",
+      "Il veut le sérum du super-soldat",
+      "Il travaille pour Thanos"
+    ],
+    "answer": "Sa famille est morte en Sokovie",
+    "explanation": "Il a perdu sa femme, son fils et son père lors de la bataille contre Ultron.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1253",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, qui abat accidentellement War Machine pendant la bataille de l'aéroport ?",
+    "choices": ["Vision", "Falcon", "Iron Man", "La Sorcière rouge"],
+    "answer": "Vision",
+    "explanation": "Distrait par Wanda, Vision rate sa cible.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1257",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, comment Thor présente-t-il Hulk au Grand Maître ?",
+    "choices": [
+      "Comme « un ami du travail »",
+      "Comme son frère",
+      "Comme son garde du corps",
+      "Comme un vieil ennemi"
+    ],
+    "answer": "Comme « un ami du travail »",
+    "explanation": "Une réplique devenue culte : Hulk est pourtant le champion de l’arène.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1259",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, sur quelle chanson de Led Zeppelin Thor affronte-t-il Surtur puis l'armée d'Hela ?",
+    "choices": ["Immigrant Song", "Stairway to Heaven", "Whole Lotta Love", "Kashmir"],
+    "answer": "Immigrant Song",
+    "explanation": "Son texte évoque justement les terres du Nord et les dieux.",
+    "tags": ["film:thor-ragnarok"]
   }
 ]

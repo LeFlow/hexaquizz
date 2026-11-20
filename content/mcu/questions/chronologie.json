@@ -1743,5 +1743,22 @@
     "answer": "9",
     "explanation": "Diffusée à partir de janvier 2021.",
     "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-1251",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, à quelle date Howard et Maria Stark sont-ils tués ?",
+    "choices": [
+      "Le 16 décembre 1991",
+      "Le 4 juillet 1976",
+      "Le 9 novembre 1989",
+      "Le 31 décembre 1999"
+    ],
+    "answer": "Le 16 décembre 1991",
+    "explanation": "La vidéo montre que le Soldat de l’hiver a maquillé le meurtre en accident.",
+    "tags": ["film:captain-america-civil-war"]
   }
 ]

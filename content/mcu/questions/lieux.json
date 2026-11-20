@@ -1806,5 +1806,68 @@
     "answer": "Dans un complexe au nord de l'État de New York",
     "explanation": "Le complexe sera attaqué par Thanos dans Avengers: Endgame.",
     "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1248",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, à quelles funérailles Steve Rogers assiste-t-il à Londres ?",
+    "choices": [
+      "Celles de Peggy Carter",
+      "Celles de T’Chaka",
+      "Celles d’Howard Stark",
+      "Celles de Nick Fury"
+    ],
+    "answer": "Celles de Peggy Carter",
+    "explanation": "C’est là qu’il découvre que Sharon est la nièce de Peggy.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1252",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène en milieu de générique de Captain America: Civil War, où Bucky choisit-il d'être replacé en sommeil cryogénique ?",
+    "choices": ["Au Wakanda", "En Sibérie", "À Bucarest", "Au Raft"],
+    "answer": "Au Wakanda",
+    "explanation": "Il veut rester endormi tant qu’on ne peut pas le libérer de son conditionnement.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1261",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, par quel endroit Thor et ses alliés quittent-ils Sakaar ?",
+    "choices": [
+      "Par un énorme trou de ver",
+      "Par le Bifrost",
+      "Par un portail de Doctor Strange",
+      "Par le Royaume quantique"
+    ],
+    "answer": "Par un énorme trou de ver",
+    "explanation": "Le plus grand des passages de Sakaar porte un nom… peu poétique.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1268",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), qu'est-ce que Knowhere, le repaire du Collectionneur ?",
+    "choices": [
+      "La tête coupée d'un Céleste",
+      "Une lune creusée par les Ravageurs",
+      "Un vaisseau abandonné du Nova Corps",
+      "Une ancienne prison kree"
+    ],
+    "answer": "La tête coupée d'un Céleste",
+    "explanation": "On y exploite les restes de cet être géant comme une mine.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
   }
 ]

@@ -4639,5 +4639,89 @@
     "answer": "Anthony et Joe Russo",
     "explanation": "C’est leur premier film Marvel, avant Civil War, Infinity War et Endgame.",
     "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1246",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, qui reproche à Tony Stark la mort de son fils lors de la bataille de Sokovie ?",
+    "choices": ["Miriam Sharpe", "Maria Stark", "Laura Barton", "May Parker"],
+    "answer": "Miriam Sharpe",
+    "explanation": "Cette rencontre pousse Tony à soutenir les accords de Sokovie.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1254",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue le Grand Maître dans Thor: Ragnarok ?",
+    "choices": ["Jeff Goldblum", "Jeff Bridges", "Benicio del Toro", "Karl Urban"],
+    "answer": "Jeff Goldblum",
+    "explanation": "Il est le frère du Collectionneur, joué par Benicio del Toro.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1255",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quelle actrice joue Hela dans Thor: Ragnarok ?",
+    "choices": ["Cate Blanchett", "Tessa Thompson", "Tilda Swinton", "Rachel Weisz"],
+    "answer": "Cate Blanchett",
+    "explanation": "Tessa Thompson y joue Valkyrie.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1256",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, sous quel matricule Valkyrie travaille-t-elle comme chasseuse de gladiateurs ?",
+    "choices": ["Scrapper 142", "89P13", "Agent 13", "B-15"],
+    "answer": "Scrapper 142",
+    "explanation": "Elle capture Thor pour le vendre au Grand Maître.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1265",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), quelle actrice joue Nova Prime, la cheffe du Nova Corps ?",
+    "choices": ["Glenn Close", "Annette Bening", "Tilda Swinton", "Michelle Pfeiffer"],
+    "answer": "Glenn Close",
+    "explanation": "Elle fait confiance aux Gardiens pour défendre Xandar.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1266",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), quelle assistante du Collectionneur est détruite en touchant la Pierre du Pouvoir ?",
+    "choices": ["Carina", "Lylla", "Mantis", "Nébula"],
+    "answer": "Carina",
+    "explanation": "Lassée d’être son esclave, elle tente de s’en emparer.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1267",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Les Gardiens de la Galaxie (2014), quel personnage se moque du Collectionneur dans sa vitrine détruite ?",
+    "choices": ["Howard le canard", "Cosmo", "Rocket", "Le Grand Maître"],
+    "answer": "Howard le canard",
+    "explanation": "Un canard anthropomorphe des comics Marvel.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
   }
 ]
