@@ -358,5 +358,180 @@
     "answer": "2024",
     "explanation": "Elle met en scène Agatha Harkness, apparue d'abord dans WandaVision.",
     "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0428",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Iron Man 3 ?",
+    "choices": ["2013", "2011", "2012", "2014"],
+    "answer": "2013",
+    "explanation": "Il sort au printemps 2013, un an après Avengers.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0429",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en 2014 ?",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Iron Man 3",
+      "Ant-Man",
+      "Doctor Strange"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "Iron Man 3 : 2013 ; Ant-Man : 2015 ; Doctor Strange : 2016.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0430",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en dernier ?",
+    "choices": ["Ant-Man et la Guêpe", "Avengers: Infinity War", "Black Panther", "Thor: Ragnarok"],
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "Thor: Ragnarok (2017), Black Panther (février 2018), Infinity War (avril 2018), Ant-Man et la Guêpe (juillet 2018).",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0431",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Captain America: Brave New World ?",
+    "choices": ["2025", "2022", "2023", "2024"],
+    "answer": "2025",
+    "explanation": "C'est le premier film où Sam Wilson porte le titre de Captain America.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-0432",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "vrai-faux",
+    "prompt": "Thunderbolts* est sorti au cinéma avant Les 4 Fantastiques : Premiers pas.",
+    "answer": true,
+    "explanation": "Thunderbolts* est sorti au printemps 2025, Les 4 Fantastiques : Premiers pas à l'été 2025.",
+    "tags": ["film:thunderbolts", "film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0433",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Les 4 Fantastiques : Premiers pas ?",
+    "choices": ["2025", "2023", "2024", "2026"],
+    "answer": "2025",
+    "explanation": "Il est sorti à l'été 2025.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0434",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, en quelle année Thor et Rocket se rendent-ils à Asgard ?",
+    "choices": ["2013", "2011", "2012", "2014"],
+    "answer": "2013",
+    "explanation": "Ils arrivent pendant les événements de Thor : Le Monde des ténèbres.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0435",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Captain America: Civil War ?",
+    "choices": ["2016", "2014", "2015", "2017"],
+    "answer": "2016",
+    "explanation": "Il est sorti au printemps 2016.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0436",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Doctor Strange (2016) est sorti au cinéma avant Captain America: Civil War.",
+    "answer": false,
+    "explanation": "Civil War est sorti au printemps 2016, Doctor Strange à l'automne 2016.",
+    "tags": ["film:doctor-strange", "film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0437",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films compte la « saga de l'Infini » (Phases 1 à 3), d'Iron Man à Spider-Man: Far From Home ?",
+    "choices": ["23", "18", "20", "27"],
+    "answer": "23",
+    "explanation": "Vingt-trois films, de 2008 à 2019.",
+    "tags": ["film:iron-man", "film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0438",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "L'histoire de Captain Marvel se déroule avant celle d'Iron Man (2008).",
+    "answer": true,
+    "explanation": "Captain Marvel se passe en 1995.",
+    "tags": ["film:captain-marvel", "film:iron-man"]
+  },
+  {
+    "id": "mcu-0439",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Thor: Love and Thunder ?",
+    "choices": ["2022", "2020", "2021", "2023"],
+    "answer": "2022",
+    "explanation": "Il est sorti à l'été 2022, cinq ans après Thor: Ragnarok.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0440",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Ant-Man et la Guêpe : Quantumania ?",
+    "choices": ["2023", "2021", "2022", "2024"],
+    "answer": "2023",
+    "explanation": "Il est sorti en février 2023.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0441",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film ouvre la Phase 5 du MCU ?",
+    "choices": [
+      "Ant-Man et la Guêpe : Quantumania",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "The Marvels",
+      "Black Panther: Wakanda Forever"
+    ],
+    "answer": "Ant-Man et la Guêpe : Quantumania",
+    "explanation": "Il introduit Kang le Conquérant comme grande menace.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
   }
 ]

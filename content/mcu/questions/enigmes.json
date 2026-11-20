@@ -412,5 +412,230 @@
     "answer": "Iron Man 3",
     "explanation": "Tony s'allie à Harley Keener ; le Mandarin est en réalité Trevor Slattery, un acteur.",
     "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0531",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🧝‍♂️🌑🔨",
+    "choices": ["Thor : Le Monde des ténèbres", "Thor", "Thor: Ragnarok", "Thor: Love and Thunder"],
+    "answer": "Thor : Le Monde des ténèbres",
+    "explanation": "🧝‍♂️ les Elfes noirs ; 🌑 les ténèbres que veut répandre Malekith ; 🔨 Mjolnir.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0532",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🐜🌀👑",
+    "choices": [
+      "Ant-Man et la Guêpe : Quantumania",
+      "Ant-Man",
+      "Ant-Man et la Guêpe",
+      "Avengers: Endgame"
+    ],
+    "answer": "Ant-Man et la Guêpe : Quantumania",
+    "explanation": "🐜 Ant-Man ; 🌀 le Royaume quantique ; 👑 Kang le Conquérant.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0533",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🦸‍♀️🏫🇵🇰",
+    "answer": "Miss Marvel",
+    "hint": "Une série",
+    "explanation": "🦸‍♀️ une jeune super-héroïne ; 🏫 le lycée ; 🇵🇰 le Pakistan, où Kamala découvre l'histoire de sa famille.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0534",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🌀🧙‍♀️📕🧟",
+    "choices": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Doctor Strange",
+      "WandaVision",
+      "Spider-Man: No Way Home"
+    ],
+    "answer": "Doctor Strange in the Multiverse of Madness",
+    "explanation": "🌀 le multivers ; 🧙‍♀️ Wanda ; 📕 le Darkhold ; 🧟 Strange qui prend possession d'un de ses doubles mort.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0535",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "emoji",
+    "prompt": "🥋🐉💍",
+    "choices": [
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Les Éternels",
+      "Doctor Strange",
+      "Black Widow"
+    ],
+    "answer": "Shang-Chi et la Légende des Dix Anneaux",
+    "explanation": "🥋 les arts martiaux ; 🐉 le dragon protecteur de Ta Lo ; 💍 les Dix Anneaux.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0536",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🦝🧪💔",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 3",
+    "explanation": "🦝 Rocket ; 🧪 les expériences du Maître de l'Évolution ; 💔 le passé douloureux révélé par le film.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0537",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🧙‍♀️🛣️🎶",
+    "answer": "Agatha All Along",
+    "hint": "Une série",
+    "explanation": "🧙‍♀️ Agatha et un groupe de sorcières ; 🛣️ la route des sorcières qu'elles parcourent ; 🎶 la ballade qui accompagne leur périple.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0538",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🦅🛡️❄️",
+    "answer": "Falcon et le Soldat de l'hiver",
+    "hint": "Une série",
+    "explanation": "🦅 le Faucon (Sam Wilson) ; 🛡️ le bouclier de Captain America ; ❄️ le Soldat de l'hiver (Bucky).",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0539",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où un scientifique en cavale se cache au Brésil… et finit par se battre contre un monstre encore plus gros que lui dans les rues de New York. »",
+    "choices": [
+      "L'Incroyable Hulk",
+      "Avengers",
+      "Thor: Ragnarok",
+      "Captain America: Brave New World"
+    ],
+    "answer": "L'Incroyable Hulk",
+    "explanation": "Bruce Banner affronte l'Abomination à Harlem.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0540",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« Trop bien ce film où un milliardaire empoisonné par son propre réacteur organise une expo géante, et où un Russe armé de fouets électriques débarque sur un circuit de course. »",
+    "choices": ["Iron Man 2", "Iron Man", "Iron Man 3", "Black Widow"],
+    "answer": "Iron Man 2",
+    "explanation": "Ivan Vanko attaque Tony au Grand Prix de Monaco ; la Stark Expo accueille le final.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0541",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le film où des immortels qui veillent sur l'humanité depuis 7 000 ans découvrent que leur vraie mission est terrible. »",
+    "choices": ["Les Éternels", "Thor", "Les Gardiens de la Galaxie Vol. 2", "The Marvels"],
+    "answer": "Les Éternels",
+    "explanation": "Arrivés sur Terre il y a 7 000 ans, ils apprennent qu'ils préparaient la naissance d'un Céleste.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0542",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai hurlé de rire quand l'équipage d'une station spatiale se fait évacuer… avalé par des dizaines de chatons ! »",
+    "choices": [
+      "The Marvels",
+      "Captain Marvel",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Thor: Love and Thunder"
+    ],
+    "answer": "The Marvels",
+    "explanation": "Des Flerkens, de la même espèce que Goose, avalent l'équipage pour le mettre à l'abri.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0543",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où une bande d'anti-héros cabossés, envoyés pour s'éliminer entre eux, finit par former une équipe. »",
+    "choices": [
+      "Thunderbolts*",
+      "Black Widow",
+      "Les Gardiens de la Galaxie",
+      "Deadpool & Wolverine"
+    ],
+    "answer": "Thunderbolts*",
+    "explanation": "Piégés ensemble, Yelena, Red Guardian, John Walker et les autres décident de faire front commun.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0544",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où le nouveau Captain America découvre un complot autour du président des États-Unis… qui finit par se transformer en Hulk rouge. »",
+    "choices": [
+      "Captain America: Brave New World",
+      "Falcon et le Soldat de l'hiver",
+      "L'Incroyable Hulk",
+      "Captain America: Civil War"
+    ],
+    "answer": "Captain America: Brave New World",
+    "explanation": "Devenu président, Thaddeus Ross se transforme en Hulk rouge.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-0545",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai adoré cette famille de super-héros dans un monde rétro-futuriste façon années 60, menacée par un géant cosmique dévoreur de planètes. »",
+    "choices": [
+      "Les 4 Fantastiques : Premiers pas",
+      "Les Éternels",
+      "The Marvels",
+      "Thunderbolts*"
+    ],
+    "answer": "Les 4 Fantastiques : Premiers pas",
+    "explanation": "Reed, Sue, Johnny et Ben affrontent Galactus.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
   }
 ]

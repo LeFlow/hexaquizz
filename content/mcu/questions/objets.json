@@ -375,5 +375,180 @@
     "answer": "Le costume de Ronin",
     "explanation": "Clint l'avait porté pendant ses années sombres, entre Infinity War et Endgame.",
     "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0229",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, comment s'appelle l'armure que porte James Rhodes ?",
+    "choices": ["War Machine", "Iron Monger", "Iron Patriot", "Mark I"],
+    "answer": "War Machine",
+    "explanation": "Rhodey s'empare d'une armure de Tony, que Justin Hammer surcharge ensuite d'armes.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0230",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quel équipement permet à Sam Wilson de voler ?",
+    "choices": [
+      "Des ailes mécaniques",
+      "Des bottes à réaction",
+      "Une cape magique",
+      "Une armure de Stark"
+    ],
+    "answer": "Des ailes mécaniques",
+    "explanation": "Sam utilisait déjà ces ailes dans l'armée ; il les récupère pour aider Steve.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0231",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, comment s'appellent les bracelets de perles technologiques des Wakandais ?",
+    "choices": [
+      "Les perles Kimoyo",
+      "Les perles de vibranium",
+      "Les anneaux de Ta Lo",
+      "Les perles de Bast"
+    ],
+    "answer": "Les perles Kimoyo",
+    "explanation": "Elles servent à communiquer, à soigner ou à piloter à distance.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0232",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, quel objet Thanos porte-t-il pour réunir les Pierres d'Infinité ?",
+    "choices": ["Le Gant de l'Infini", "Le sceptre de Loki", "L'Œil d'Agamotto", "Une couronne"],
+    "answer": "Le Gant de l'Infini",
+    "explanation": "Le gant permet de canaliser la puissance des six Pierres réunies.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0233",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, que Rocket vole-t-il aux Souverains, déclenchant leur colère ?",
+    "choices": [
+      "Des batteries très précieuses",
+      "Une Pierre d'Infinité",
+      "Leur vaisseau amiral",
+      "Une couronne en or"
+    ],
+    "answer": "Des batteries très précieuses",
+    "explanation": "Rocket les prend « parce qu'elles étaient faciles à voler » ; les Souverains les poursuivent.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0234",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, quelle créature légendaire vient en aide aux héros lors du combat final ?",
+    "choices": ["Un dragon", "Un phénix", "Un tigre blanc", "Une tortue géante"],
+    "answer": "Un dragon",
+    "explanation": "Le Grand Protecteur, un dragon, défend Ta Lo contre le Dévoreur d'âmes.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0235",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, quel adversaire est capable d'imiter les techniques de combat de ceux qu'il observe ?",
+    "choices": ["Taskmaster", "Red Guardian", "Crossbones", "Ghost"],
+    "answer": "Taskmaster",
+    "explanation": "Taskmaster reproduit les mouvements de Captain America, Black Panther ou Hawkeye.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0236",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, d'où viennent les pouvoirs de Carol Danvers ?",
+    "choices": [
+      "De l'explosion d'un moteur alimenté par le Tesseract",
+      "Du sérum du super-soldat",
+      "D'une morsure d'araignée",
+      "D'un rituel de Kamar-Taj"
+    ],
+    "answer": "De l'explosion d'un moteur alimenté par le Tesseract",
+    "explanation": "Carol absorbe l'énergie de la Pierre de l'Espace en détruisant le moteur de Mar-Vell.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0237",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe, quel pouvoir a Ghost, l'adversaire des héros ?",
+    "choices": ["Traverser la matière", "Lire dans les pensées", "Voler", "Contrôler les insectes"],
+    "answer": "Traverser la matière",
+    "explanation": "Victime d'un accident quantique, Ava Starr devient instable et traverse les objets.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0238",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange in the Multiverse of Madness, quel livre maléfique corrompt Wanda ?",
+    "choices": ["Le Darkhold", "Le livre de Cagliostro", "Le livre de Vishanti", "Le Necronomicon"],
+    "answer": "Le Darkhold",
+    "explanation": "Le Darkhold lui fait croire qu'elle peut retrouver ses enfants dans un autre univers.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0239",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Endgame, Thor manie à la fois Stormbreaker et Mjolnir lors de la bataille finale.",
+    "answer": true,
+    "explanation": "Il récupère le Mjolnir de 2013 pendant le voyage dans le temps.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0240",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, quel objet Crâne Rouge s'approprie-t-il en Norvège au début du film ?",
+    "choices": ["Le Tesseract", "L'Éther", "L'Orbe", "Le sceptre"],
+    "answer": "Le Tesseract",
+    "explanation": "HYDRA s'en sert pour fabriquer des armes d'une puissance nouvelle.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0241",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, qui réussit à soulever Mjolnir, à la surprise générale ?",
+    "choices": ["Vision", "Captain America", "Hulk", "Ultron"],
+    "answer": "Vision",
+    "explanation": "Il tend le marteau à Thor comme si de rien n'était, preuve qu'il en est digne.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
   }
 ]

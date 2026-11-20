@@ -402,5 +402,226 @@
     "answer": "Il emmène un missile nucléaire à travers le portail",
     "explanation": "Il manque de rester de l'autre côté : Hulk le rattrape dans sa chute.",
     "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0331",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans L'Incroyable Hulk, que cherche Bruce Banner au début du film ?",
+    "choices": ["Un remède à sa transformation", "Le Tesseract", "Le général Ross", "Les Avengers"],
+    "answer": "Un remède à sa transformation",
+    "explanation": "Il correspond en secret avec un scientifique qui pourrait le guérir.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0332",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, qui meurt en protégeant Jane Foster des Elfes noirs ?",
+    "choices": ["Frigga", "Odin", "Heimdall", "Sif"],
+    "answer": "Frigga",
+    "explanation": "La mère de Thor et de Loki affronte les assaillants pour sauver Jane.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0333",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Thor : Le Monde des ténèbres, sous l'apparence de qui Loki s'installe-t-il sur le trône d'Asgard ?",
+    "choices": ["D'Odin", "De Thor", "D'Heimdall", "De Frigga"],
+    "answer": "D'Odin",
+    "explanation": "On le croyait mort, mais il a pris l'apparence du roi.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0334",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, quelle est la véritable mission confiée aux Éternels par Arishem ?",
+    "choices": [
+      "Préparer la naissance d'un Céleste au cœur de la Terre",
+      "Protéger les Pierres d’Infinité",
+      "Combattre Thanos",
+      "Fonder les Avengers"
+    ],
+    "answer": "Préparer la naissance d'un Céleste au cœur de la Terre",
+    "explanation": "En protégeant l'humanité, ils permettaient en réalité à Tiamut de grandir.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0335",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe : Quantumania, quel ancien ennemi de Scott Lang réapparaît transformé en MODOK ?",
+    "choices": ["Darren Cross", "Hank Pym", "Ava Starr", "Sonny Burch"],
+    "answer": "Darren Cross",
+    "explanation": "L'ancien Yellowjacket a survécu dans le Royaume quantique, au service de Kang.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0336",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, pourquoi Wanda crée-t-elle la réalité de Westview ?",
+    "choices": [
+      "Par chagrin, après la mort de Vision",
+      "Pour cacher une Pierre d’Infinité",
+      "Pour piéger Thanos",
+      "Sur ordre du SHIELD"
+    ],
+    "answer": "Par chagrin, après la mort de Vision",
+    "explanation": "Incapable de faire son deuil, elle enferme la ville dans une sitcom où Vision est vivant.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0337",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Falcon et le Soldat de l'hiver, quel acte de John Walker choque le public ?",
+    "choices": [
+      "Il tue un homme à terre avec le bouclier",
+      "Il vole le bouclier au Smithsonian",
+      "Il trahit Bucky",
+      "Il détruit le bouclier"
+    ],
+    "answer": "Il tue un homme à terre avec le bouclier",
+    "explanation": "Filmé par des passants, ce geste lui coûte le titre de Captain America.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0338",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la saison 1 de Loki, que découvre-t-on sur les agents de la TVA ?",
+    "choices": [
+      "Ce sont des variantes dont la mémoire a été effacée",
+      "Ce sont des robots",
+      "Ce sont des Asgardiens",
+      "Ce sont des Skrulls"
+    ],
+    "answer": "Ce sont des variantes dont la mémoire a été effacée",
+    "explanation": "Ils croyaient avoir été créés par les Gardiens du temps.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0339",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, quel chef du crime se révèle lié à la mère de Kate Bishop ?",
+    "choices": ["Le Caïd", "Le Hibou", "Dreykov", "Hammerhead"],
+    "answer": "Le Caïd",
+    "acceptedAnswers": ["Kingpin", "Wilson Fisk"],
+    "explanation": "Wilson Fisk, dit le Caïd (Kingpin), travaillait avec Eleanor Bishop.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0340",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, comment Natasha libère-t-elle les autres veuves du contrôle de Dreykov ?",
+    "choices": [
+      "Avec un gaz antidote",
+      "Avec une Pierre d’Infinité",
+      "Grâce à un sort",
+      "En détruisant un satellite"
+    ],
+    "answer": "Avec un gaz antidote",
+    "explanation": "Le gaz neutralise le contrôle chimique qui les asservissait.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0341",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange in the Multiverse of Madness, quel groupe de héros d'un autre univers juge Stephen Strange ?",
+    "choices": ["Les Illuminati", "Les Avengers", "La TVA", "Les Éternels"],
+    "answer": "Les Illuminati",
+    "explanation": "Ce conseil d'un autre univers considère Strange comme une menace.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0342",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, pourquoi Wenwu veut-il se rendre à Ta Lo ?",
+    "choices": [
+      "Il croit que sa défunte épouse y est retenue",
+      "Pour voler le dragon",
+      "Pour trouver une Pierre d’Infinité",
+      "Pour se cacher des Avengers"
+    ],
+    "answer": "Il croit que sa défunte épouse y est retenue",
+    "explanation": "Une voix lui fait croire que Jiang Li est prisonnière ; c'est en fait une ruse du Dévoreur d'âmes.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0343",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, quelle ennemie, sœur jumelle de Charles Xavier, règne sur le Vide ?",
+    "choices": ["Cassandra Nova", "Jean Grey", "Hela", "Sylvie"],
+    "answer": "Cassandra Nova",
+    "explanation": "Cassandra Nova possède des pouvoirs psychiques redoutables.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0344",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, que vont chercher Thor et Rocket à Asgard ?",
+    "choices": [
+      "La Pierre de la Réalité, alors dans le corps de Jane Foster",
+      "Le Tesseract",
+      "Le marteau Mjolnir",
+      "La couronne de Surtur"
+    ],
+    "answer": "La Pierre de la Réalité, alors dans le corps de Jane Foster",
+    "explanation": "Rocket extrait l'Éther de Jane pendant que Thor parle avec sa mère.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0345",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, après quel incident Tony Stark reprend-il son costume à Peter ?",
+    "choices": [
+      "Un ferry coupé en deux",
+      "Un pont effondré",
+      "Un avion écrasé",
+      "Un train déraillé"
+    ],
+    "answer": "Un ferry coupé en deux",
+    "explanation": "Peter avait voulu arrêter seul les trafiquants d'armes du Vautour.",
+    "tags": ["film:spider-man-homecoming"]
   }
 ]
