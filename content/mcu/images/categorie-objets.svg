@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+  <!-- Pouvoir : illustration originale (orbe d'énergie et éclairs). -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0" stop-color="#3a1670"/>
+      <stop offset="0.6" stop-color="#150828"/>
+      <stop offset="1" stop-color="#07030f"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#f1e4ff"/>
+      <stop offset="0.35" stop-color="#b47bff"/>
+      <stop offset="1" stop-color="#4b1a9c"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <rect width="640" height="240" fill="url(#bg)"/>
+  <g fill="none" stroke="#c9a2ff" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M320 120 L250 80 L270 70 L180 30" stroke-width="3"/>
+    <path d="M320 120 L400 70 L385 60 L470 20" stroke-width="3"/>
+    <path d="M320 120 L230 160 L250 172 L150 215" stroke-width="2.5"/>
+    <path d="M320 120 L410 170 L395 182 L500 225" stroke-width="2.5"/>
+    <path d="M320 120 L180 118 L195 108 L60 100" stroke-width="2"/>
+    <path d="M320 120 L460 124 L448 134 L590 140" stroke-width="2"/>
+  </g>
+  <circle cx="320" cy="120" r="70" fill="#9b4dff" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="320" cy="120" r="46" fill="url(#orb)"/>
+  <ellipse cx="320" cy="120" rx="64" ry="18" fill="none" stroke="#e2ccff" stroke-width="2" opacity="0.7" transform="rotate(-20 320 120)"/>
+  <ellipse cx="320" cy="120" rx="64" ry="18" fill="none" stroke="#e2ccff" stroke-width="1.5" opacity="0.5" transform="rotate(40 320 120)"/>
+  <circle cx="304" cy="104" r="9" fill="#fff" opacity="0.85"/>
+</svg>

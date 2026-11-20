@@ -13,6 +13,7 @@ Tout en **français**. Aucun backend : site statique, sauvegarde en `localStorag
 | `npm run check`            | typecheck + lint + format + tests (à lancer avant commit) |
 | `npm run build`            | Build statique dans `dist/`                               |
 | `npm run validate-content` | Valider tous les packs de questions (stats + erreurs)     |
+| `npm run images`           | Lister les noms d'images reconnus (images/ et perso/)     |
 
 ## Stack
 
@@ -95,9 +96,13 @@ Autres fichiers clés :
   `aurore` / `uni` en CSS, ou image perso), aperçu d'ambiance sur l'écran de choix du thème.
 - Animations dans `styles/effects.css` ; durées JS via `motionMs()`. Tout est neutralisé par
   `prefers-reduced-motion`.
-- Images perso : `content/<theme>/perso/` (ignoré par git) — `fond.*`, `victoire.*`,
-  `categorie-<id>.*` ; lues par `src/content/personalImages.ts`. Ne jamais y mettre de fichier
-  soi-même ni en ajouter au dépôt : c'est l'utilisateur qui les fournit pour son usage privé.
+- Images : `content/<theme>/images/` = illustrations ORIGINALES du jeu (SVG dessinés à la main,
+  versionnés) ; `content/<theme>/perso/` = images de l'utilisateur (ignoré par git), prioritaires.
+  Noms : `fond.*`, `victoire.*`, `categorie-<id>.*`, `film-<slug>.*` / `serie-<slug>.*` (d'après les
+  tags). Logique pure dans `src/content/imageSlots.ts`, chargement Vite dans `personalImages.ts`.
+  L'image d'œuvre ne s'affiche qu'APRÈS la réponse (sinon elle donnerait la solution).
+  `npm run images` liste les noms attendus. Ne jamais télécharger ni ajouter d'images sous droit
+  d'auteur : seul l'utilisateur alimente `perso/`.
 
 ## Pistes futures
 

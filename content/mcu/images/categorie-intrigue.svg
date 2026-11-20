@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+  <!-- Réalité : illustration originale (rubans de matière qui se tordent, éclats de réel). -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0" stop-color="#4a0d12"/>
+      <stop offset="0.6" stop-color="#1c0609"/>
+      <stop offset="1" stop-color="#090304"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0" x2="1">
+      <stop offset="0" stop-color="#e53935" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff5a52"/>
+      <stop offset="1" stop-color="#e53935" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect width="640" height="240" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ribbon)" stroke-linecap="round">
+    <path d="M-20 170 C120 40 220 220 330 110 S520 30 660 120" stroke-width="16" opacity="0.55" filter="url(#glow)"/>
+    <path d="M-20 170 C120 40 220 220 330 110 S520 30 660 120" stroke-width="5"/>
+    <path d="M-20 90 C110 200 240 20 340 140 S540 210 660 70" stroke-width="3" opacity="0.8"/>
+    <path d="M-20 130 C90 120 200 60 320 125 S510 170 660 150" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- Éclats : la réalité qui se fissure -->
+  <g fill="#ff8a80" opacity="0.85">
+    <polygon points="318,96 336,108 324,128 306,116"/>
+    <polygon points="352,128 364,134 356,148 344,140"/>
+    <polygon points="290,134 300,140 294,150 284,144"/>
+    <polygon points="470,70 480,76 474,86 464,80"/>
+    <polygon points="160,150 168,156 162,164 154,158"/>
+  </g>
+  <circle cx="330" cy="120" r="34" fill="#e53935" opacity="0.35" filter="url(#glow)"/>
+  <circle cx="330" cy="120" r="9" fill="#ffd2cf"/>
+</svg>

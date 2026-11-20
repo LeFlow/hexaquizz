@@ -11,6 +11,7 @@
     "dev": "vite",
     "build": "npm run validate-content && tsc --noEmit && vite build",
     "validate-content": "tsx scripts/validate-content.ts",
+    "images": "tsx scripts/list-images.ts",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",

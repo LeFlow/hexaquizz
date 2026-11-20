@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+  <!-- Âme : illustration originale (flamme intérieure au-dessus d'un sommet, aube orangée). -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140a1f"/>
+      <stop offset="0.6" stop-color="#4a1d12"/>
+      <stop offset="1" stop-color="#a8451a"/>
+    </linearGradient>
+    <radialGradient id="soul" cx="50%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#fff2d6"/>
+      <stop offset="0.35" stop-color="#ffb35c"/>
+      <stop offset="1" stop-color="#f28c28" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="640" height="240" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.7">
+    <circle cx="60" cy="30" r="1"/><circle cx="150" cy="55" r="1.2"/><circle cx="480" cy="35" r="1"/>
+    <circle cx="560" cy="70" r="1.3"/><circle cx="250" cy="20" r="0.9"/><circle cx="400" cy="15" r="1"/>
+  </g>
+  <!-- Sommet escarpé -->
+  <path d="M0 240 L170 150 L250 175 L320 120 L390 172 L470 150 L640 240 Z" fill="#1a0c0a"/>
+  <path d="M320 120 L300 140 L340 140 Z" fill="#2c1510"/>
+  <!-- Flamme / âme -->
+  <circle cx="320" cy="80" r="60" fill="url(#soul)" filter="url(#glow)"/>
+  <path d="M320 40 C340 62 348 76 338 96 C334 104 326 110 320 110 C312 110 302 104 300 94 C296 80 306 70 312 60 C314 70 318 74 322 74 C326 64 324 52 320 40 Z" fill="#ffcf8a"/>
+  <path d="M320 70 C328 80 330 90 324 100 C318 104 312 100 312 92 C312 84 316 78 320 70 Z" fill="#fff6e6"/>
+</svg>

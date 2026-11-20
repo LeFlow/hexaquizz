@@ -440,6 +440,7 @@
 }
 
 .question__image {
+  max-height: 90px;
   margin-bottom: 0.75rem;
 }
 
@@ -611,5 +612,35 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Image de l'œuvre dans le résultat ---------- */
+.result__body--image {
+  display: grid;
+  grid-template-columns: minmax(0, 9rem) 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.result__work {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.45);
+  animation: zoom-in 400ms ease-out;
+}
+
+.result__body--image .explanation {
+  margin: 0;
+}
+
+@media (max-width: 30rem) {
+  .result__body--image {
+    grid-template-columns: 1fr;
+  }
+
+  .result__work {
+    max-height: 200px;
+    object-fit: cover;
   }
 }

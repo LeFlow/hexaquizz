@@ -1,6 +1,7 @@
 import type { Question } from '../../content/types';
 import type { GameAction, GameState, QuestionBank } from '../../engine';
 import { nextStep } from '../../engine';
+import { workImage } from '../../content/personalImages';
 import { boolLabel, t } from '../../i18n/fr';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
@@ -25,6 +26,8 @@ export function ResultPanel({ game, bank, question, skin, dispatch }: Props) {
   const step = nextStep(game, bank);
   const nextPlayer = game.players[(game.currentPlayer + 1) % game.players.length]!;
   const progress = player.progress[result.category];
+  // Image de l'œuvre (fournie par l'utilisateur) : seulement après la réponse.
+  const work = workImage(skin.images, question.tags);
 
   const title = result.timedOut
     ? t.result.timeout
@@ -47,7 +50,10 @@ export function ResultPanel({ game, bank, question, skin, dispatch }: Props) {
         <p class="muted">{t.result.yourAnswer(label(result.given))}</p>
       )}
       <p class="answer">{t.result.answerWas(label(question.answer))}</p>
-      <p class="explanation">{question.explanation}</p>
+      <div class={`result__body${work ? ' result__body--image' : ''}`}>
+        {work && <img class="result__work" src={work} alt="" />}
+        <p class="explanation">{question.explanation}</p>
+      </div>
 
       {result.tokenWon && (
         <p class="token-won">
