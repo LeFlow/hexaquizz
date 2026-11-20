@@ -2,7 +2,14 @@ import { describe, expect, it } from 'vitest';
 import { CATEGORY_IDS } from '../content/categories';
 import { themePacks } from '../content/loader';
 import { createQuestionBank, getQuestion } from './deck';
-import { activePlayer, gameReducer, missingCategories, needsJudgement } from './game';
+import {
+  activePlayer,
+  gameReducer,
+  missingCategories,
+  needsJudgement,
+  nextStep,
+  ranking,
+} from './game';
 import { nextRandom } from './rng';
 import {
   answerAction,
@@ -19,6 +26,7 @@ import {
   type GameConfig,
   type GameState,
   type PlayerSetup,
+  type PlayerState,
 } from './types';
 
 const fullBank = () => createQuestionBank([makePack('test', 6)], ['test']);
@@ -405,5 +413,52 @@ describe('simulation de parties complètes (vrai contenu)', () => {
     } else {
       expect(end.endReason).toBe('exhausted');
     }
+  });
+});
+
+describe('nextStep et ranking', () => {
+  it('annonce la suite : rejouer, joueur suivant, victoire', () => {
+    const bank = fullBank();
+    expect(nextStep(rollAndAnswer(newGame(bank), bank, true), bank)).toBe('replay');
+    expect(nextStep(rollAndAnswer(newGame(bank), bank, false), bank)).toBe('next-player');
+    const won = rollAndAnswer(newGame(bank, { tokensToWin: 1 }), bank, true);
+    expect(nextStep(won, bank)).toBe('victory');
+  });
+
+  it('annonce le libre choix après un bonus réussi', () => {
+    const bank = makeBank([makeQuestion('lieux'), makeQuestion('lieux'), makeQuestion('objets')]);
+    let state = choosing(newGame(bank));
+    state = play(state, bank, { type: 'CHOOSE_CATEGORY', category: 'lieux' });
+    state = play(state, bank, answerAction(state, bank, true), { type: 'CONTINUE' });
+    state = play(choosing(state), bank, { type: 'CHOOSE_CATEGORY', category: 'lieux' });
+    state = play(state, bank, answerAction(state, bank, true));
+    expect(nextStep(state, bank)).toBe('choose');
+  });
+
+  it('classe par jetons puis bonnes réponses, avec ex aequo', () => {
+    const base = newGame(fullBank(), {}, 1, [
+      ...PLAYERS,
+      { name: 'Chloé', color: '#0000ff', pawn: 'etoile' },
+    ]);
+    const [a, b, c] = base.players as [PlayerState, PlayerState, PlayerState];
+    const state: GameState = {
+      ...base,
+      players: [
+        { ...a, tokens: ['lieux'], stats: { asked: 3, correct: 1 } },
+        { ...b, tokens: ['lieux', 'objets'], stats: { asked: 4, correct: 2 } },
+        { ...c, tokens: ['objets'], stats: { asked: 3, correct: 1 } },
+      ],
+    };
+    expect(ranking(state).map((r) => [r.player.name, r.rank])).toEqual([
+      ['Bruno', 1],
+      ['Alice', 2],
+      ['Chloé', 2],
+    ]);
+  });
+
+  it('place toujours le vainqueur en premier', () => {
+    const bank = fullBank();
+    const won = rollAndAnswer(newGame(bank, { tokensToWin: 1 }), bank, true);
+    expect(ranking(won)[0]!.player.id).toBe('p1');
   });
 });

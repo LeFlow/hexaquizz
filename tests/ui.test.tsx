@@ -1,0 +1,138 @@
+// @vitest-environment happy-dom
+/**
+ * Test d'interface de bout en bout : on clique sur les vrais boutons, comme un joueur.
+ * Vérifie qu'une partie complète se joue de l'accueil jusqu'à l'écran de fin.
+ */
+import { render } from 'preact';
+import { act } from 'preact/test-utils';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { t } from '../src/i18n/fr';
+import { App } from '../src/ui/App';
+
+let root: HTMLElement;
+
+beforeEach(() => {
+  root = document.createElement('div');
+  document.body.appendChild(root);
+  act(() => render(<App />, root));
+});
+
+afterEach(() => {
+  act(() => render(null, root));
+  root.remove();
+});
+
+const buttons = () => [...root.querySelectorAll('button')];
+const findButton = (text: string) => buttons().find((b) => b.textContent?.includes(text));
+const heading = () => root.querySelector('h1, h2')?.textContent ?? '';
+
+function click(el: Element | undefined | null) {
+  if (!el) throw new Error(`Élément introuvable. Écran : « ${heading()} »`);
+  act(() => (el as HTMLElement).click());
+}
+
+function clickText(text: string) {
+  click(findButton(text));
+}
+
+/** Accueil → choix du thème MCU → réglages. */
+function goToSetup() {
+  clickText(t.home.newGame);
+  const mcu = [...root.querySelectorAll<HTMLInputElement>('input[type=radio]')].find(
+    (r) => r.value === 'mcu',
+  );
+  click(mcu);
+  clickText(t.themes.continue);
+  expect(heading()).toBe(t.setup.title);
+}
+
+function setInput(input: HTMLInputElement, value: string) {
+  act(() => {
+    input.value = value;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+}
+
+describe('interface', () => {
+  it('affiche l’accueil et les règles', () => {
+    expect(root.querySelector('h1')!.textContent).toBe(t.home.title);
+    clickText(t.home.rules);
+    expect(heading()).toBe(t.rules.title);
+    clickText(t.common.back);
+    expect(root.querySelector('h1')!.textContent).toBe(t.home.title);
+  });
+
+  it('applique l’ambiance du thème choisi', () => {
+    goToSetup();
+    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('#F5C518');
+  });
+
+  it('refuse deux joueurs du même nom, avec un message clair', () => {
+    goToSetup();
+    const [first, second] = root.querySelectorAll<HTMLInputElement>('input[type=text]');
+    setInput(first!, 'Sam');
+    setInput(second!, 'sam');
+    act(() => root.querySelector('form')!.requestSubmit());
+    expect(root.querySelector('[role=alert]')?.textContent).toContain('même nom');
+  });
+
+  it('permet d’ajouter et de retirer des joueurs', () => {
+    goToSetup();
+    clickText(t.setup.addPlayer);
+    expect(root.querySelectorAll('input[type=text]')).toHaveLength(3);
+    click(root.querySelector(`button[aria-label="${t.setup.removePlayer('Joueur 3')}"]`));
+    expect(root.querySelectorAll('input[type=text]')).toHaveLength(2);
+  });
+
+  it('permet de quitter une partie après confirmation', () => {
+    goToSetup();
+    clickText(t.setup.start);
+    clickText(t.game.quit);
+    clickText(t.game.quitYes);
+    expect(root.querySelector('h1')!.textContent).toBe(t.home.title);
+  });
+
+  it('joue une partie complète, de l’accueil à l’écran de fin', () => {
+    const errors = vi.spyOn(console, 'error');
+    goToSetup();
+    clickText(t.setup.start);
+
+    const seen = new Set<string>();
+    for (let step = 0; step < 1000; step++) {
+      const title = heading();
+      if (title.includes('a gagné') || title === t.end.exhaustedTitle) break;
+
+      if (findButton(t.game.roll)) {
+        seen.add('dé');
+        clickText(t.game.roll);
+      } else if (root.querySelector('.category-choice')) {
+        seen.add('choix');
+        click(root.querySelector('.category-choice'));
+      } else if (root.querySelector('.choice')) {
+        seen.add('question à choix');
+        click(root.querySelector('.choice'));
+      } else if (findButton(t.question.reveal)) {
+        seen.add('question à révéler');
+        clickText(t.question.reveal);
+        clickText(t.question.judgeYes);
+      } else if (root.querySelector('.result')) {
+        seen.add('résultat');
+        click(root.querySelector('.result .btn--primary'));
+      } else {
+        throw new Error(`Écran inattendu : « ${title} »`);
+      }
+    }
+
+    const final = heading();
+    expect(final.includes('a gagné') || final === t.end.exhaustedTitle).toBe(true);
+    expect(root.querySelector('.ranking')).not.toBeNull();
+    expect(seen).toContain('dé');
+    expect(seen).toContain('résultat');
+
+    expect(errors).not.toHaveBeenCalled();
+
+    // « Rejouer » relance une partie avec les mêmes joueurs.
+    clickText(t.end.playAgain);
+    expect(findButton(t.game.roll)).toBeDefined();
+  });
+});

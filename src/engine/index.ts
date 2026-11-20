@@ -18,5 +18,9 @@ export {
   gameReducer,
   missingCategories,
   needsJudgement,
+  nextStep,
+  ranking,
+  type NextStep,
+  type RankedPlayer,
   validateSetup,
 } from './game';

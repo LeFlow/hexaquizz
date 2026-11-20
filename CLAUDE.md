@@ -64,6 +64,23 @@ Autres fichiers clés :
 - Vocabulaire du code : « token » (jeton) ; le mot affiché (« gemme »…) vient du thème.
 - Tests : `src/engine/*.test.ts`, outils dans `testUtils.ts` ; simulation de parties complètes
   sur le vrai contenu avec vérification d'invariants.
+- Sélecteurs pour l'UI : `activePlayer`, `currentQuestion`, `needsJudgement`, `missingCategories`,
+  `nextStep` (ce qui suit un résultat), `ranking` (classement de fin, ex aequo gérés).
+
+## Interface (`src/ui/`)
+
+- `App.tsx` : navigation entre écrans (`home`, `rules`, `themes`, `setup`, `game`) et branchement
+  du moteur (`dispatch` = `gameReducer` ; une action invalide est ignorée et loguée, jamais d'écran cassé).
+- `screens/` : un composant par écran. `components/` : panneaux de tour (`TurnPanels`,
+  `QuestionPanel`, `ResultPanel`), `Scoreboard`, `Timer`, `Shape` (formes SVG originales), `CategoryBadge`.
+- `skin.ts` : habillage (noms/couleurs/icônes de catégories, vocabulaire, forme du jeton) et
+  application de la palette du thème via variables CSS. Mélange de thèmes → habillage neutre.
+- Accessibilité : chaque nouvel écran/panneau place le focus sur son titre (`useAutoFocus`),
+  composants remontés via `key` à chaque étape.
+- Styles : `styles/tokens.css` (variables), `base.css`, `game.css`. Pas de texte sur fond coloré de
+  catégorie : la couleur sert de liseré, le texte reste sur la surface (contraste garanti).
+- Test de bout en bout : `tests/ui.test.tsx` (happy-dom, dépendance de dev) joue une partie complète
+  en cliquant sur les vrais boutons. À maintenir quand on change les libellés ou les écrans.
 
 ## Pistes futures
 
@@ -111,7 +128,7 @@ Autres fichiers clés :
 - [x] 1. Fondations
 - [x] 2. Contenu & validation (MCU : 91 questions ; Culture générale : 13, pack d'exemple)
 - [x] 3. Moteur
-- [ ] 4. UI jouable
+- [x] 4. UI jouable
 - [ ] 5. Finition visuelle
 - [ ] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build

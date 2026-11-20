@@ -224,18 +224,57 @@ function resolveAnswer(
   };
 }
 
+/** Ce qui se passera après le résultat affiché (utile à l'interface pour le libellé du bouton). */
+export type NextStep = 'victory' | 'exhausted' | 'replay' | 'choose' | 'next-player';
+
+export function nextStep(state: GameState, bank: QuestionBank): NextStep {
+  if (state.winnerId) return 'victory';
+  if (availableCategories(bank, state.askedIds).length === 0) return 'exhausted';
+  const result = state.lastResult;
+  const canReplay =
+    result !== null && result.correct && state.questionsThisTurn < state.config.maxQuestionsPerTurn;
+  if (!canReplay) return 'next-player';
+  return result.isBonus ? 'choose' : 'replay';
+}
+
+export interface RankedPlayer {
+  player: PlayerState;
+  rank: number;
+}
+
+/**
+ * Classement : vainqueur d'abord, puis nombre de jetons, puis bonnes réponses,
+ * puis le moins de questions posées. Égalité parfaite = même rang.
+ */
+export function ranking(state: GameState): RankedPlayer[] {
+  const key = (p: PlayerState) => [
+    p.id === state.winnerId ? 1 : 0,
+    p.tokens.length,
+    p.stats.correct,
+    -p.stats.asked,
+  ];
+  const compare = (a: PlayerState, b: PlayerState) => {
+    const [ka, kb] = [key(a), key(b)];
+    const i = ka.findIndex((v, k) => v !== kb[k]);
+    return i === -1 ? 0 : kb[i]! - ka[i]!;
+  };
+  const sorted = [...state.players].sort(compare);
+  const result: RankedPlayer[] = [];
+  sorted.forEach((player, i) => {
+    const prev = sorted[i - 1];
+    const rank = prev && compare(prev, player) === 0 ? result[i - 1]!.rank : i + 1;
+    result.push({ player, rank });
+  });
+  return result;
+}
+
 /** Après le résultat : rejouer, choisir, passer la main ou terminer. */
 function continueGame(state: GameState, bank: QuestionBank): GameState {
-  if (state.winnerId) return { ...state, phase: 'finished', current: null };
-
-  const available = availableCategories(bank, state.askedIds);
-  if (available.length === 0) return finishExhausted(state);
-
-  const result = state.lastResult!;
-  const canReplay = result.correct && state.questionsThisTurn < state.config.maxQuestionsPerTurn;
-
-  if (canReplay) {
-    return { ...state, current: null, phase: result.isBonus ? 'choose' : 'roll' };
+  const step = nextStep(state, bank);
+  if (step === 'victory') return { ...state, phase: 'finished', current: null };
+  if (step === 'exhausted') return finishExhausted(state);
+  if (step === 'replay' || step === 'choose') {
+    return { ...state, current: null, phase: step === 'choose' ? 'choose' : 'roll' };
   }
 
   // Main au joueur suivant.

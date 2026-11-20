@@ -1,21 +1,30 @@
-import { GAME } from '../config';
+import { GAME, LIMITS } from '../config';
 
-/** Tous les textes de l'interface. Ne jamais écrire de texte en dur dans les composants. */
+/**
+ * Tous les textes de l'interface. Ne jamais écrire de texte en dur dans les composants.
+ * Les textes variables sont des fonctions. Le mot « jeton » est remplacé par le vocabulaire
+ * du thème (« gemme »…) : on le reçoit en paramètre (`tok` = singulier, `toks` = pluriel).
+ */
 export const t = {
   common: {
     back: 'Retour',
+    next: 'Suivant',
+    cancel: 'Annuler',
     comingSoon: 'Bientôt disponible',
   },
+
   home: {
     title: GAME.name,
     tagline: GAME.tagline,
+    menu: 'Menu principal',
     newGame: 'Nouvelle partie',
     rules: 'Règles du jeu',
     version: `Version ${GAME.version}`,
   },
+
   rules: {
     title: 'Règles du jeu',
-    intro: `Dans ${GAME.name}, de 2 à 6 joueurs partagent le même écran et tentent de réunir les 6 jetons, un par catégorie.`,
+    intro: `Dans ${GAME.name}, de ${LIMITS.minPlayers} à ${LIMITS.maxPlayers} joueurs partagent le même écran et tentent de réunir les 6 jetons, un par catégorie.`,
     steps: [
       'À ton tour, lance le dé : il désigne une catégorie.',
       'Réponds à une question de cette catégorie.',
@@ -25,6 +34,146 @@ export const t = {
       'Le premier à réunir tous ses jetons gagne la partie.',
     ],
     openQuestions:
-      'Questions ouvertes : répondez à voix haute, révélez la réponse, puis l’animateur valide ou non.',
+      'Questions sans choix (ouvertes, énigmes, avis à chaud) : répondez à voix haute, révélez la réponse, puis l’animateur valide ou non.',
   },
-} as const;
+
+  themes: {
+    title: 'Choisis un thème',
+    questions: (n: number) => `${n} questions`,
+    continue: 'Continuer',
+    none: 'Aucun thème disponible.',
+  },
+
+  setup: {
+    title: 'Réglages de la partie',
+    theme: (name: string) => `Thème : ${name}`,
+    playersTitle: 'Joueurs',
+    playerName: (n: number) => `Nom du joueur ${n}`,
+    defaultName: (n: number) => `Joueur ${n}`,
+    color: 'Couleur',
+    pawn: 'Pion',
+    removePlayer: (name: string) => `Retirer ${name}`,
+    addPlayer: 'Ajouter un joueur',
+    optionsTitle: 'Options',
+    difficulty: 'Difficulté',
+    tokensToWin: (toks: string) => `Nombre de ${toks} pour gagner`,
+    answersPerToken: (tok: string) => `Bonnes réponses par ${tok}`,
+    timer: 'Chrono par question',
+    timerOff: 'Désactivé',
+    seconds: (n: number) => `${n} secondes`,
+    maxPerTurn: 'Questions d’affilée au maximum',
+    start: 'Lancer la partie',
+  },
+
+  difficulty: {
+    1: 'Facile',
+    2: 'Moyen',
+    3: 'Difficile',
+  } as Record<number, string>,
+
+  playerColors: {
+    '#FF6B6B': 'Corail',
+    '#22D3EE': 'Cyan',
+    '#A3E635': 'Citron vert',
+    '#F472B6': 'Rose',
+    '#FBBF24': 'Ambre',
+    '#A78BFA': 'Lavande',
+  } as Record<string, string>,
+
+  pawns: {
+    cercle: 'Cercle',
+    carre: 'Carré',
+    triangle: 'Triangle',
+    losange: 'Losange',
+    etoile: 'Étoile',
+    hexagone: 'Hexagone',
+  } as Record<string, string>,
+
+  questionTypes: {
+    qcm: 'QCM',
+    'vrai-faux': 'Vrai ou faux',
+    emoji: 'Énigme emoji',
+    resume: 'Avis à chaud',
+    ouverte: 'Question ouverte',
+  } as Record<string, string>,
+
+  game: {
+    quit: 'Quitter',
+    quitConfirm: 'Quitter la partie en cours ?',
+    quitYes: 'Oui, quitter',
+    scoreboard: 'Scores',
+    turnOf: (name: string) => `À ${name} de jouer`,
+    yourTurn: 'à toi',
+    tokensCount: (n: number, total: number, toks: string) => `${n} / ${total} ${toks}`,
+    playerSummary: (name: string, n: number, total: number, toks: string, cats: string) =>
+      `${name} : ${n} ${toks} sur ${total}${cats ? ` (${cats})` : ''}`,
+    progress: (n: number, total: number) => `${n}/${total}`,
+    roll: 'Lancer le dé',
+    rollHint: 'Le dé choisit la catégorie de ta question.',
+    chooseTitle: 'Choisis la catégorie',
+    chooseHint: (tok: string) =>
+      `Question bonus réussie ! Choisis la catégorie de ta prochaine question. Les catégories marquées « à gagner » te rapportent un ${tok}.`,
+    toWin: 'à gagner',
+    owned: 'déjà gagnée',
+    questionNumber: (n: number, max: number) => `Question ${n} sur ${max} max ce tour`,
+  },
+
+  question: {
+    bonus: 'Question bonus',
+    bonusHint: (tok: string) =>
+      `Tu as déjà ce ${tok} : une bonne réponse te laisse choisir la suite.`,
+    difficulty: (label: string) => `Difficulté : ${label}`,
+    fallback: 'Plus de question à la difficulté choisie : difficulté voisine.',
+    choicesLabel: 'Choix de réponse',
+    true: 'Vrai',
+    false: 'Faux',
+    showHint: 'Afficher l’indice',
+    hint: (h: string) => `Indice : ${h}`,
+    reveal: 'Révéler la réponse',
+    revealHint: 'Réponds à voix haute, puis révèle la réponse.',
+    answerIs: 'Réponse',
+    alsoAccepted: (list: string) => `Aussi accepté : ${list}`,
+    judgeTitle: 'La réponse donnée était-elle bonne ?',
+    judgeYes: 'Bonne réponse',
+    judgeNo: 'Mauvaise réponse',
+    timeLeft: (s: number) => `${s} s`,
+    timerLabel: 'Temps restant',
+  },
+
+  result: {
+    correct: 'Bonne réponse !',
+    wrong: 'Mauvaise réponse…',
+    timeout: 'Temps écoulé !',
+    yourAnswer: (a: string) => `Ta réponse : ${a}`,
+    answerWas: (a: string) => `La bonne réponse : ${a}`,
+    tokenWon: (name: string, tok: string, cat: string) => `${name} gagne le ${tok} « ${cat} » !`,
+    progress: (n: number, total: number, cat: string, tok: string) =>
+      `Encore ${total - n} bonne(s) réponse(s) en « ${cat} » pour gagner ce ${tok}.`,
+    bonusWon: 'Question bonus réussie : tu choisis la prochaine catégorie.',
+    continue: {
+      victory: 'Voir la victoire',
+      exhausted: 'Voir le classement',
+      replay: 'Rejouer',
+      choose: 'Choisir la catégorie',
+      'next-player': (name: string) => `Au tour de ${name}`,
+    },
+  },
+
+  end: {
+    victoryTitle: (name: string) => `${name} a gagné !`,
+    exhaustedTitle: 'Plus de questions disponibles',
+    exhaustedText: 'La partie s’arrête faute de questions. Voici le classement.',
+    rankingTitle: 'Classement',
+    rankLine: (rank: number) => (rank === 1 ? '1er' : `${rank}e`),
+    stats: (correct: number, asked: number) => `${correct} bonne(s) réponse(s) sur ${asked}`,
+    playAgain: 'Rejouer avec les mêmes joueurs',
+    home: 'Accueil',
+  },
+
+  errors: {
+    unexpected: 'Une erreur inattendue est survenue.',
+  },
+};
+
+/** Libellé « Vrai » / « Faux » pour une réponse booléenne. */
+export const boolLabel = (b: boolean) => (b ? t.question.true : t.question.false);
