@@ -1922,5 +1922,34 @@
     "answer": "Le Jardin",
     "explanation": "Il y a détruit les Pierres pour qu’on ne puisse pas annuler son geste.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1311",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: Brave New World, dans quelle prison Thaddeus Ross est-il enfermé ?",
+    "choices": ["Le Raft", "La Kyln", "La prison de Seagate", "Une cellule du Wakanda"],
+    "answer": "Le Raft",
+    "explanation": "Sa fille Betty vient lui rendre visite.",
+    "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-1313",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Brave New World, où Sam Wilson affronte-t-il le Hulk rouge ?",
+    "choices": [
+      "À Washington, parmi les cerisiers en fleurs",
+      "À New York, sur la statue de la Liberté",
+      "Sur l’île Céleste",
+      "Dans le désert du Nouveau-Mexique"
+    ],
+    "answer": "À Washington, parmi les cerisiers en fleurs",
+    "explanation": "Le combat se déroule près de la Maison-Blanche.",
+    "tags": ["film:captain-america-brave-new-world"]
   }
 ]

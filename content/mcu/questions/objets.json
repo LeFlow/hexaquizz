@@ -1981,5 +1981,34 @@
     "answer": "Son premier réacteur Arc, sur une couronne de fleurs",
     "explanation": "Celui que Pepper avait fait encadrer : la preuve que Tony avait un cœur.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1294",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thunderbolts*, comment s'appelle la société dirigée par Valentina Allegra de Fontaine ?",
+    "choices": ["O.X.E.", "Roxxon", "Oscorp", "Orgocorp"],
+    "answer": "O.X.E.",
+    "explanation": "Ses expériences ont donné naissance à Bob.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-1309",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Brave New World, comment Samuel Sterns a-t-il pris le contrôle du président Ross ?",
+    "choices": [
+      "Grâce à des pilules qu’il lui fournissait",
+      "Grâce à un sceptre",
+      "Grâce à une puce dans le cerveau",
+      "Grâce à un sérum injecté de force"
+    ],
+    "answer": "Grâce à des pilules qu’il lui fournissait",
+    "explanation": "Ces pilules ont aussi provoqué la transformation de Ross.",
+    "tags": ["film:captain-america-brave-new-world"]
   }
 ]

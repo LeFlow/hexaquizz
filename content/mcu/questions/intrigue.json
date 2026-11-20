@@ -3265,5 +3265,73 @@
     "answer": "« Je t’aime 3000 »",
     "explanation": "Tony reprend la formule dans son message d’adieu.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1299",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thunderbolts*, d'où vient le nom « Thunderbolts » choisi par Yelena ?",
+    "choices": [
+      "De son équipe de football quand elle était enfant",
+      "D’un programme soviétique secret",
+      "D’un vaisseau du SHIELD",
+      "D’un surnom donné par Bucky"
+    ],
+    "answer": "De son équipe de football quand elle était enfant",
+    "explanation": "Un souvenir d’enfance qui donne son nom à l’équipe.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-1300",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Que montre la scène post-générique de Thunderbolts* ?",
+    "choices": [
+      "Un vaisseau venu d’un autre univers qui approche de la Terre",
+      "Le retour de Natasha",
+      "Valentina en prison",
+      "Thanos vivant"
+    ],
+    "answer": "Un vaisseau venu d’un autre univers qui approche de la Terre",
+    "explanation": "Il s’agit du vaisseau des 4 Fantastiques.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-1305",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les 4 Fantastiques : Premiers pas, que réclame Galactus en échange d'épargner la Terre ?",
+    "choices": [
+      "Le bébé de Reed et Sue",
+      "Le vaisseau de Reed",
+      "La Surfeuse d’argent",
+      "Le cœur de la Chose"
+    ],
+    "answer": "Le bébé de Reed et Sue",
+    "explanation": "Il pressent chez l’enfant un pouvoir hors du commun.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-1306",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les 4 Fantastiques : Premiers pas, quel plan Reed Richards imagine-t-il pour sauver la Terre de Galactus ?",
+    "choices": [
+      "Déplacer la planète entière par téléportation",
+      "Faire exploser la Lune",
+      "Évacuer l’humanité sur Mars",
+      "Emprisonner Galactus dans la Zone négative"
+    ],
+    "answer": "Déplacer la planète entière par téléportation",
+    "explanation": "Un projet titanesque, à l’échelle de la planète.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
   }
 ]

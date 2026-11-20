@@ -183,4 +183,4 @@ Autres fichiers clés :
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
 - [x] Mode coopératif contre l'adversaire (jalons C1 à C4)
-- [ ] 8. Contenu étendu (lots) — lots 1 à 16 faits : MCU 1199 questions, Culture générale 182
+- [ ] 8. Contenu étendu (lots) — lots 1 à 17 faits : MCU 1220 questions, Culture générale 210
