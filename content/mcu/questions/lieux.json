@@ -1613,5 +1613,58 @@
     "answer": "Le cadavre géant d’Ant-Man",
     "explanation": "Le corps d’un Ant-Man géant gît dans le désert du Vide.",
     "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-1169",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Far From Home, de quelle Terre Mysterio prétend-il venir ?",
+    "choices": ["Terre-833", "Terre-616", "Terre-838", "Terre-199999"],
+    "answer": "Terre-833",
+    "explanation": "Son histoire d’univers parallèle est un mensonge.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-1170",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Spider-Man: Far From Home, où se trouve le vrai Nick Fury ?",
+    "choices": [
+      "Sur un vaisseau skrull dans l’espace",
+      "Dans une base du SHIELD au Brésil",
+      "Sur Titan",
+      "Dans le Royaume quantique"
+    ],
+    "answer": "Sur un vaisseau skrull dans l’espace",
+    "explanation": "Il prend des vacances… tandis que Talos se fait passer pour lui.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-1175",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Loki, où Sylvie se cache-t-elle pour échapper à la TVA ?",
+    "choices": ["Dans des apocalypses", "Dans le Vide", "À Asgard", "Dans le Royaume quantique"],
+    "answer": "Dans des apocalypses",
+    "explanation": "Ce qui y arrive ne crée pas de branche dans le flux temporel.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-1190",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, où les Éternels ont-ils réellement été fabriqués ?",
+    "choices": ["Dans la Forge des mondes", "Sur Olympie", "Dans le Domo", "Sur Titan"],
+    "answer": "Dans la Forge des mondes",
+    "explanation": "Ils se croyaient originaires d’Olympie : Arishem leur a menti.",
+    "tags": ["film:les-eternels"]
   }
 ]

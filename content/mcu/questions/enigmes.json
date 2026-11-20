@@ -2216,5 +2216,39 @@
     "answer": "Spider-Man: No Way Home",
     "explanation": "Les trois Peter Parker se retrouvent et échangent leurs expériences.",
     "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-1144",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai hurlé de rire quand un acolyte, piqué au sérum de vérité, répond à une question simple… en racontant toute sa vie et celle de ses potes. »",
+    "choices": [
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "Luis, interrogé par les hommes de Sonny Burch, se lance dans un récit interminable.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-1161",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film qui commence par la vidéo-souvenir d'un ado surexcité, filmée au téléphone, pendant une bagarre géante entre héros dans un aéroport. »",
+    "choices": [
+      "Spider-Man: Homecoming",
+      "Captain America: Civil War",
+      "Spider-Man: Far From Home",
+      "Avengers: Endgame"
+    ],
+    "answer": "Spider-Man: Homecoming",
+    "explanation": "Peter raconte à sa manière sa participation à la bataille de Civil War.",
+    "tags": ["film:spider-man-homecoming"]
   }
 ]

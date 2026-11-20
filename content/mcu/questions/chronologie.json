@@ -1707,5 +1707,41 @@
     "answer": "Environ mille ans",
     "explanation": "Les anneaux lui ont donné une jeunesse prolongée.",
     "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-1177",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la première saison de la série Loki ?",
+    "choices": ["6", "8", "9", "10"],
+    "answer": "6",
+    "explanation": "La saison 2, sortie en 2023, en compte aussi 6.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-1182",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, en quelle année Agatha Harkness est-elle jugée par son clan à Salem ?",
+    "choices": ["1693", "1492", "1789", "1865"],
+    "answer": "1693",
+    "explanation": "Elle avait enfreint les règles de son clan en pratiquant une magie interdite.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-1183",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien d'épisodes compte la série WandaVision ?",
+    "choices": ["9", "6", "8", "10"],
+    "answer": "9",
+    "explanation": "Diffusée à partir de janvier 2021.",
+    "tags": ["serie:wandavision"]
   }
 ]

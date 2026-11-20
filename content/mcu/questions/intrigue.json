@@ -2803,5 +2803,157 @@
     "answer": "Clint Barton",
     "explanation": "Cela lance la traque de Yelena dans la série Hawkeye.",
     "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-1143",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin d'Ant-Man et la Guêpe, qui soulage Ghost de ses douleurs grâce à l'énergie quantique ?",
+    "choices": ["Janet van Dyne", "Hope van Dyne", "Bill Foster", "Hank Pym"],
+    "answer": "Janet van Dyne",
+    "explanation": "Revenue du Royaume quantique, Janet en a absorbé l’énergie.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-1149",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, quelle chanson Ego qualifie-t-il de l'une des plus belles compositions de la Terre ?",
+    "choices": [
+      "Brandy (You’re a Fine Girl)",
+      "Mr. Blue Sky",
+      "The Chain",
+      "Come a Little Bit Closer"
+    ],
+    "answer": "Brandy (You’re a Fine Girl)",
+    "explanation": "Il s’en sert pour expliquer pourquoi il a quitté Meredith.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-1155",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, quel indicatif d'appel de pilote de Carol inspire à Nick Fury le nom d'une future équipe ?",
+    "choices": ["Avenger", "Captain", "Marvel", "Starforce"],
+    "answer": "Avenger",
+    "explanation": "Fury rebaptise ensuite son projet « Initiative Avengers ».",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-1157",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, sur quelle chanson de No Doubt Carol affronte-t-elle les Kree ?",
+    "choices": ["Just a Girl", "Don't Speak", "Hey Baby", "It's My Life"],
+    "answer": "Just a Girl",
+    "explanation": "Le titre de 1995 accompagne sa libération.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-1163",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, pour quelle compétition Peter part-il à Washington avec son lycée ?",
+    "choices": [
+      "Un décathlon scolaire",
+      "Un tournoi de basket",
+      "Un concours de robotique",
+      "Un championnat d’échecs"
+    ],
+    "answer": "Un décathlon scolaire",
+    "explanation": "Ned et MJ font aussi partie de l’équipe.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-1164",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, quel service, lié à Tony Stark, prive Adrian Toomes de son contrat de nettoyage ?",
+    "choices": ["Le Département du contrôle des dommages", "Le SHIELD", "Le SWORD", "La TVA"],
+    "answer": "Le Département du contrôle des dommages",
+    "explanation": "Furieux, Toomes garde les débris chitauris pour fabriquer ses armes.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-1168",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Far From Home, quelle chanson Happy lance-t-il pendant que Peter fabrique son costume… et que Peter attribue à Led Zeppelin ?",
+    "choices": ["Back in Black", "Highway to Hell", "Stairway to Heaven", "Thunderstruck"],
+    "answer": "Back in Black",
+    "explanation": "C’est en réalité un titre d’AC/DC.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-1174",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Loki, quel célèbre pirate de l'air Loki affirme-t-il avoir été ?",
+    "choices": ["D. B. Cooper", "Jesse James", "Al Capone", "Butch Cassidy"],
+    "answer": "D. B. Cooper",
+    "explanation": "Il aurait parié et perdu, d’où ce coup de 1971.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-1181",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, quelle série télévisée Wanda regardait-elle enfant en Sokovie ?",
+    "choices": ["The Dick Van Dyke Show", "Friends", "Les Simpson", "Seinfeld"],
+    "answer": "The Dick Van Dyke Show",
+    "explanation": "La sitcom a façonné son idée d’une famille heureuse.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-1185",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, quel événement fait perdre à Phastos sa foi en l'humanité ?",
+    "choices": [
+      "Le bombardement d’Hiroshima",
+      "La chute de Babylone",
+      "La Première Guerre mondiale",
+      "La bataille de New York"
+    ],
+    "answer": "Le bombardement d’Hiroshima",
+    "explanation": "Il se sent responsable des technologies qu’il a aidé à développer.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-1189",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin des Les Éternels, comment Ikaris met-il fin à ses jours ?",
+    "choices": [
+      "Il vole vers le soleil",
+      "Il se jette dans un volcan",
+      "Il se livre à Arishem",
+      "Il se laisse tomber dans l’océan"
+    ],
+    "answer": "Il vole vers le soleil",
+    "explanation": "Rongé par la culpabilité, il ne peut affronter ses compagnons.",
+    "tags": ["film:les-eternels"]
   }
 ]
