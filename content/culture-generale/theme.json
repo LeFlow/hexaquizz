@@ -52,7 +52,9 @@
     "surface": "#1A1F29",
     "text": "#F3F5F8",
     "accent": "#4FD1C5",
-    "token": "cercle"
+    "token": "cercle",
+    "backdrop": "aurore",
+    "emblem": "🌍"
   },
   "vocabulary": {
     "token": "jeton",

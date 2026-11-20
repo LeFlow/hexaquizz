@@ -39,6 +39,10 @@ export const themeSchema = z.strictObject({
     text: hexColor,
     accent: hexColor,
     token: z.enum(['gemme', 'cercle', 'etoile']),
+    /** Fond d'ambiance dessiné en CSS (visuel original). Par défaut : uni. */
+    backdrop: z.enum(['cosmos', 'aurore', 'uni']).optional(),
+    /** Emblème du thème (emoji), affiché dans le bandeau. */
+    emblem: text.optional(),
   }),
   vocabulary: z.strictObject({
     token: text,

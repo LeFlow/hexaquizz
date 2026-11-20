@@ -1,10 +1,14 @@
 import { useState } from 'preact/hooks';
 import type { GameAction, GameState, QuestionBank } from '../../engine';
-import { currentQuestion } from '../../engine';
+import { activePlayer, currentQuestion } from '../../engine';
 import { t } from '../../i18n/fr';
+import { CategoryDie } from '../components/CategoryDie';
 import { QuestionPanel } from '../components/QuestionPanel';
 import { ResultPanel } from '../components/ResultPanel';
 import { Scoreboard } from '../components/Scoreboard';
+import { Shape } from '../components/Shape';
+import { ThemeBar } from '../components/ThemeBar';
+import { TurnIntro } from '../components/TurnIntro';
 import { ChoosePanel, RollPanel } from '../components/TurnPanels';
 import type { Skin } from '../skin';
 
@@ -18,51 +22,93 @@ interface Props {
 
 export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
   const [confirmQuit, setConfirmQuit] = useState(false);
+  /** Dernier tour dont l'écran de transition a été validé. */
+  const [introDoneTurn, setIntroDoneTurn] = useState(0);
+  /** Vrai entre le clic sur « Lancer le dé » et la fin de l'animation. */
+  const [rolling, setRolling] = useState(false);
+
+  const player = activePlayer(game);
   const question = currentQuestion(game, bank);
   const panelProps = { game, bank, skin, dispatch };
+  const showIntro =
+    game.phase === 'roll' && game.questionsThisTurn === 0 && introDoneTurn !== game.turn;
+
+  const quitControls = confirmQuit ? (
+    <span class="confirm" role="group" aria-label={t.game.quitConfirm}>
+      <span>{t.game.quitConfirm}</span>
+      <button class="btn btn--small btn--danger" type="button" onClick={onQuit}>
+        {t.game.quitYes}
+      </button>
+      <button class="btn btn--small" type="button" onClick={() => setConfirmQuit(false)}>
+        {t.common.cancel}
+      </button>
+    </span>
+  ) : (
+    <button class="btn btn--small" type="button" onClick={() => setConfirmQuit(true)}>
+      {t.game.quit}
+    </button>
+  );
 
   return (
-    <div class="game">
+    <div class="game" style={{ '--player': player.color }}>
+      {/* Cadre lumineux aux couleurs du joueur actif. */}
+      <div class="player-frame" aria-hidden="true" />
+
       <header class="game__header">
+        <ThemeBar skin={skin}>{quitControls}</ThemeBar>
         <Scoreboard game={game} skin={skin} />
-        <div class="game__quit">
-          {confirmQuit ? (
-            <div class="confirm" role="group" aria-label={t.game.quitConfirm}>
-              <span>{t.game.quitConfirm}</span>
-              <button class="btn btn--small btn--danger" type="button" onClick={onQuit}>
-                {t.game.quitYes}
-              </button>
-              <button class="btn btn--small" type="button" onClick={() => setConfirmQuit(false)}>
-                {t.common.cancel}
-              </button>
-            </div>
-          ) : (
-            <button class="btn btn--small" type="button" onClick={() => setConfirmQuit(true)}>
-              {t.game.quit}
-            </button>
-          )}
-        </div>
       </header>
 
       <main class="game__main">
-        {/* La clé force un nouveau panneau (et le focus) à chaque changement d'étape. */}
-        {game.phase === 'roll' && (
-          <RollPanel key={`roll-${game.turn}-${game.askedIds.length}`} {...panelProps} />
-        )}
-        {game.phase === 'choose' && (
-          <ChoosePanel key={`choose-${game.askedIds.length}`} {...panelProps} />
-        )}
-        {game.phase === 'question' && question && (
-          <QuestionPanel
-            key={question.id}
-            game={game}
-            question={question}
+        {showIntro ? (
+          <TurnIntro
+            key={`intro-${game.turn}`}
+            player={player}
+            tokensToWin={game.config.tokensToWin}
             skin={skin}
-            dispatch={dispatch}
+            onGo={() => setIntroDoneTurn(game.turn)}
           />
-        )}
-        {game.phase === 'result' && question && (
-          <ResultPanel key={`result-${question.id}`} {...panelProps} question={question} />
+        ) : (
+          <>
+            <div class="turn-banner">
+              <Shape shape={player.pawn} color={player.color} size={26} />
+              <span>{t.game.turnOf(player.name)}</span>
+            </div>
+
+            {/* La clé force un nouveau panneau (et le focus) à chaque étape. */}
+            {game.phase === 'roll' && (
+              <RollPanel
+                key={`roll-${game.turn}-${game.askedIds.length}`}
+                onRoll={() => {
+                  setRolling(true);
+                  dispatch({ type: 'ROLL' });
+                }}
+              />
+            )}
+            {game.phase === 'choose' && (
+              <ChoosePanel key={`choose-${game.askedIds.length}`} {...panelProps} />
+            )}
+            {game.phase === 'question' && question && rolling && (
+              <CategoryDie
+                key={`die-${question.id}`}
+                category={game.current!.category}
+                skin={skin}
+                onDone={() => setRolling(false)}
+              />
+            )}
+            {game.phase === 'question' && question && !rolling && (
+              <QuestionPanel
+                key={question.id}
+                game={game}
+                question={question}
+                skin={skin}
+                dispatch={dispatch}
+              />
+            )}
+            {game.phase === 'result' && question && (
+              <ResultPanel key={`result-${question.id}`} {...panelProps} question={question} />
+            )}
+          </>
         )}
       </main>
     </div>

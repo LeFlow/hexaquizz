@@ -94,6 +94,7 @@ describe('interface', () => {
 
   it('joue une partie complète, de l’accueil à l’écran de fin', () => {
     const errors = vi.spyOn(console, 'error');
+    vi.useFakeTimers();
     goToSetup();
     clickText(t.setup.start);
 
@@ -102,7 +103,16 @@ describe('interface', () => {
       const title = heading();
       if (title.includes('a gagné') || title === t.end.exhaustedTitle) break;
 
-      if (findButton(t.game.roll)) {
+      if (findButton(t.turnIntro.go)) {
+        seen.add('transition');
+        clickText(t.turnIntro.go);
+      } else if (findButton(t.die.showQuestion)) {
+        seen.add('dé 3D');
+        // On laisse le dé rouler jusqu'au bout (minuteries simulées).
+        act(() => {
+          vi.advanceTimersByTime(5000);
+        });
+      } else if (findButton(t.game.roll)) {
         seen.add('dé');
         clickText(t.game.roll);
       } else if (root.querySelector('.category-choice')) {
@@ -111,6 +121,11 @@ describe('interface', () => {
       } else if (root.querySelector('.choice')) {
         seen.add('question à choix');
         click(root.querySelector('.choice'));
+        // Le verdict s'affiche un instant avant l'écran de résultat.
+        expect(root.querySelector('.choice--correct')).not.toBeNull();
+        act(() => {
+          vi.advanceTimersByTime(2000);
+        });
       } else if (findButton(t.question.reveal)) {
         seen.add('question à révéler');
         clickText(t.question.reveal);
@@ -126,13 +141,15 @@ describe('interface', () => {
     const final = heading();
     expect(final.includes('a gagné') || final === t.end.exhaustedTitle).toBe(true);
     expect(root.querySelector('.ranking')).not.toBeNull();
-    expect(seen).toContain('dé');
-    expect(seen).toContain('résultat');
+    for (const screen of ['transition', 'dé', 'dé 3D', 'question à choix', 'résultat']) {
+      expect(seen).toContain(screen);
+    }
 
     expect(errors).not.toHaveBeenCalled();
 
     // « Rejouer » relance une partie avec les mêmes joueurs.
     clickText(t.end.playAgain);
-    expect(findButton(t.game.roll)).toBeDefined();
+    expect(findButton(t.turnIntro.go)).toBeDefined();
+    vi.useRealTimers();
   });
 });

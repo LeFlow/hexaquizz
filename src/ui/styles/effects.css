@@ -1,0 +1,612 @@
+/* =====================================================================
+   Ambiance et animations (jalon 5).
+   Tout est désactivé par la règle prefers-reduced-motion en fin de fichier.
+   ===================================================================== */
+
+/* ---------- Fonds d'ambiance (visuels originaux en CSS) ---------- */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg);
+}
+
+.backdrop__layer {
+  position: absolute;
+  inset: -50%;
+}
+
+.backdrop__veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 40%,
+    color-mix(in srgb, var(--bg) 70%, transparent)
+  );
+}
+
+/* Cosmos : nébuleuses colorées + deux couches d'étoiles qui dérivent lentement. */
+.backdrop--cosmos {
+  background:
+    radial-gradient(ellipse 60% 45% at 18% 12%, rgb(155 77 255 / 0.32), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 88% 28%, rgb(47 123 255 / 0.3), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 65% 95%, rgb(229 57 53 / 0.2), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 5% 80%, rgb(46 184 114 / 0.16), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 45% 50%, rgb(245 197 24 / 0.07), transparent 70%), var(--bg);
+}
+
+.backdrop--cosmos .backdrop__layer--far {
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 37% 72%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 58% 33%, #cfe0ff 60%, transparent 61%),
+    radial-gradient(1px 1px at 81% 61%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 92% 12%, #ffe9c9 60%, transparent 61%),
+    radial-gradient(1px 1px at 24% 88%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 68% 84%, #fff 60%, transparent 61%);
+  background-size: 260px 260px;
+  opacity: 0.7;
+  animation: drift 180s linear infinite;
+}
+
+.backdrop--cosmos .backdrop__layer--near {
+  background-image:
+    radial-gradient(1.6px 1.6px at 20% 30%, #fff 60%, transparent 61%),
+    radial-gradient(2px 2px at 70% 15%, #fff4d6 60%, transparent 61%),
+    radial-gradient(1.6px 1.6px at 45% 80%, #d6e4ff 60%, transparent 61%),
+    radial-gradient(1.8px 1.8px at 85% 70%, #fff 60%, transparent 61%);
+  background-size: 420px 420px;
+  animation:
+    drift 110s linear infinite,
+    twinkle 6s ease-in-out infinite alternate;
+}
+
+/* Aurore : grandes nappes douces. */
+.backdrop--aurore {
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 10%, rgb(79 209 197 / 0.25), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 90% 85%, rgb(167 139 250 / 0.22), transparent 70%), var(--bg);
+}
+
+.backdrop--aurore .backdrop__layer--far {
+  background: radial-gradient(ellipse 40% 30% at 50% 50%, rgb(79 209 197 / 0.12), transparent 70%);
+  animation: sway 40s ease-in-out infinite alternate;
+}
+
+/* Image personnelle : couvre l'écran, voile sombre pour garder le texte lisible. */
+.backdrop__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.backdrop--image .backdrop__veil {
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+}
+
+@keyframes drift {
+  to {
+    transform: translate3d(-260px, 130px, 0);
+  }
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sway {
+  to {
+    transform: translate3d(12%, 8%, 0) scale(1.1);
+  }
+}
+
+/* Surfaces légèrement translucides pour laisser deviner l'ambiance. */
+.panel,
+.card,
+.player-card,
+.theme-card {
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+/* ---------- Bandeau du thème ---------- */
+.theme-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.theme-bar__game {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.theme-bar__theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-shadow: 0 0 14px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.theme-bar__emblem {
+  font-size: 1.3rem;
+  filter: drop-shadow(0 0 6px var(--accent));
+}
+
+.theme-bar__actions {
+  margin-left: auto;
+}
+
+/* ---------- Joueur actif : cadre, bandeau, carte ---------- */
+.player-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  border: 4px solid var(--player);
+  box-shadow: inset 0 0 48px color-mix(in srgb, var(--player) 40%, transparent);
+  transition:
+    border-color 400ms ease,
+    box-shadow 400ms ease;
+}
+
+.turn-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--player);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--player) 20%, var(--surface));
+  font-size: clamp(1.1rem, 4vw, 1.35rem);
+  font-weight: 800;
+  animation: slide-in 300ms ease-out;
+}
+
+.player-card {
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.player-card--active {
+  transform: scale(1.03);
+  border-color: var(--player);
+  box-shadow: 0 0 22px color-mix(in srgb, var(--player) 55%, transparent);
+  animation: pulse-glow 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  50% {
+    box-shadow: 0 0 34px color-mix(in srgb, var(--player) 75%, transparent);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+/* ---------- Écran de transition entre joueurs ---------- */
+.turn-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  border: 3px solid var(--player);
+  border-radius: calc(var(--radius) * 1.5);
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      color-mix(in srgb, var(--player) 40%, transparent),
+      transparent 65%
+    ),
+    color-mix(in srgb, var(--surface) 88%, transparent);
+  box-shadow: 0 0 40px color-mix(in srgb, var(--player) 40%, transparent);
+  animation: zoom-in 400ms cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+.turn-intro__pawn {
+  filter: drop-shadow(0 0 22px var(--player));
+  animation: float 3s ease-in-out infinite;
+}
+
+.turn-intro__title {
+  margin: 0;
+  font-size: clamp(2rem, 9vw, 3.2rem);
+}
+
+.turn-intro__title:focus {
+  outline: none;
+}
+
+.turn-intro__hint {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+@keyframes zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ---------- Dé 3D ---------- */
+.die-idle {
+  font-size: 3.5rem;
+  line-height: 1;
+  animation: wobble 2.5s ease-in-out infinite;
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(8deg) translateY(-4px);
+  }
+}
+
+.die-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  perspective: 800px;
+  padding-top: 1.5rem;
+}
+
+.die {
+  animation: die-bounce 1.6s ease-out;
+}
+
+.die__cube {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  transform-style: preserve-3d;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.18, 0.75, 0.25, 1);
+}
+
+.die__face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--c);
+  border-radius: 20px;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--c) 38%, #1b1f33), #0f1220);
+  box-shadow: inset 0 0 20px color-mix(in srgb, var(--c) 55%, transparent);
+  backface-visibility: hidden;
+}
+
+.die__face > svg,
+.die__icon {
+  grid-area: 1 / 1;
+}
+
+.die__face > svg {
+  filter: drop-shadow(0 0 6px var(--c));
+}
+
+.die__icon {
+  font-size: 1.5rem;
+}
+
+.die__face--0 {
+  transform: translateZ(56px);
+}
+.die__face--1 {
+  transform: rotateY(90deg) translateZ(56px);
+}
+.die__face--2 {
+  transform: rotateY(180deg) translateZ(56px);
+}
+.die__face--3 {
+  transform: rotateY(-90deg) translateZ(56px);
+}
+.die__face--4 {
+  transform: rotateX(90deg) translateZ(56px);
+}
+.die__face--5 {
+  transform: rotateX(-90deg) translateZ(56px);
+}
+
+.die--landed .die__cube {
+  filter: drop-shadow(0 0 22px var(--accent));
+}
+
+.die-shadow {
+  width: 96px;
+  height: 14px;
+  margin-top: 26px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.5);
+  filter: blur(5px);
+  animation: shadow-bounce 1.6s ease-out;
+}
+
+@keyframes die-bounce {
+  0% {
+    transform: translateY(-70px);
+  }
+  35% {
+    transform: translateY(0);
+  }
+  55% {
+    transform: translateY(-26px);
+  }
+  75% {
+    transform: translateY(0);
+  }
+  87% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes shadow-bounce {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.4;
+  }
+  35%,
+  75%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  55% {
+    transform: scale(0.7);
+  }
+}
+
+.die-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 4.5rem;
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity 300ms ease,
+    transform 400ms cubic-bezier(0.2, 0.9, 0.3, 1.3);
+}
+
+.die-result:focus {
+  outline: none;
+}
+
+.die-result--shown {
+  opacity: 1;
+  transform: none;
+}
+
+.die-result__label {
+  font-size: clamp(1.8rem, 7vw, 2.6rem);
+  font-weight: 800;
+  text-shadow: 0 0 20px var(--c);
+}
+
+.die-result__image,
+.question__image {
+  width: 100%;
+  max-height: 170px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.question__image {
+  margin-bottom: 0.75rem;
+}
+
+/* ---------- Question ---------- */
+.question {
+  border-top: 4px solid var(--c);
+}
+
+.choice[aria-disabled='true'] {
+  cursor: default;
+}
+
+.choice--correct {
+  border-color: var(--success);
+  background: color-mix(in srgb, var(--success) 30%, var(--surface));
+  box-shadow: 0 0 18px color-mix(in srgb, var(--success) 60%, transparent);
+  animation: pop 400ms ease-out;
+}
+
+.choice--wrong {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 30%, var(--surface));
+  animation: shake 450ms ease-in-out;
+}
+
+.choice--dim {
+  opacity: 0.45;
+}
+
+@keyframes pop {
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-7px);
+  }
+  40%,
+  80% {
+    transform: translateX(7px);
+  }
+}
+
+/* ---------- Jetons / gemmes ---------- */
+.token--owned > svg {
+  filter: drop-shadow(0 0 5px var(--c));
+}
+
+.token--new {
+  animation: token-pop 1.3s ease-out;
+}
+
+.token-won > svg {
+  filter: drop-shadow(0 0 12px var(--accent));
+  animation: token-pop 1.1s ease-out;
+}
+
+@keyframes token-pop {
+  0% {
+    transform: scale(0.2) rotate(-30deg);
+    opacity: 0;
+  }
+  45% {
+    transform: scale(1.6) rotate(10deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+.result--correct {
+  animation: glow-success 1s ease-out;
+}
+
+@keyframes glow-success {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--success) 70%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 18px transparent;
+  }
+}
+
+/* ---------- Fin de partie ---------- */
+.end__image {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.end__trophy {
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.end__trophy > svg {
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px var(--accent));
+}
+
+.end__tokens {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.end__token {
+  animation: token-pop 900ms ease-out backwards;
+}
+
+.end__token:nth-child(2) {
+  animation-delay: 120ms;
+}
+.end__token:nth-child(3) {
+  animation-delay: 240ms;
+}
+.end__token:nth-child(4) {
+  animation-delay: 360ms;
+}
+.end__token:nth-child(5) {
+  animation-delay: 480ms;
+}
+.end__token:nth-child(6) {
+  animation-delay: 600ms;
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confetti__piece {
+  position: absolute;
+  top: -24px;
+  width: 9px;
+  height: 15px;
+  border-radius: 2px;
+  animation-name: confetti-fall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.confetti__piece--round {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translate3d(40px, 110vh, 0) rotate(760deg);
+  }
+}
+
+/* ---------- Accessibilité : moins d'animations ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,12 +1,15 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Question } from '../../content/types';
 import type { GameAction, GameState } from '../../engine';
-import { hasChoices } from '../../engine';
+import { hasChoices, isCorrectAnswer } from '../../engine';
 import { boolLabel, t } from '../../i18n/fr';
-import { useAutoFocus } from '../hooks';
+import { motionMs, useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
 import { CategoryBadge } from './CategoryBadge';
 import { Timer } from './Timer';
+
+/** Temps pendant lequel on montre bonne/mauvaise réponse avant l'écran de résultat. */
+const FEEDBACK_MS = 1100;
 
 interface Props {
   game: GameState;
@@ -15,20 +18,55 @@ interface Props {
   dispatch: (action: GameAction) => void;
 }
 
+type Given = string | boolean;
+
 /** Affiche la question en cours, quel que soit son type. */
 export function QuestionPanel({ game, question, skin, dispatch }: Props) {
   const current = game.current!;
   const [revealed, setRevealed] = useState(false);
   const [hintShown, setHintShown] = useState(false);
+  /** Réponse cliquée : on montre le verdict un instant avant de passer au résultat. */
+  const [picked, setPicked] = useState<Given | null>(null);
+  const pendingRef = useRef<ReturnType<typeof setTimeout>>();
   const titleRef = useAutoFocus<HTMLHeadingElement>();
+
+  useEffect(() => () => clearTimeout(pendingRef.current), []);
+
   const timer = game.config.timerSeconds;
   const judged = !hasChoices(question);
   const hint = question.type === 'emoji' ? question.hint : undefined;
+  const category = skin.categories[current.category];
+  const image = skin.images.categories[current.category];
+
+  const pick = (given: Given) => {
+    if (picked !== null) return;
+    setPicked(given);
+    pendingRef.current = setTimeout(
+      () => dispatch({ type: 'ANSWER', given }),
+      motionMs(FEEDBACK_MS),
+    );
+  };
+
+  /** Classe d'un bouton de réponse une fois la réponse choisie. */
+  const choiceClass = (value: Given) => {
+    if (picked === null) return 'btn choice';
+    if (isCorrectAnswer(question, value)) return 'btn choice choice--correct';
+    if (value === picked) return 'btn choice choice--wrong';
+    return 'btn choice choice--dim';
+  };
+
+  const verdict =
+    picked === null ? null : isCorrectAnswer(question, picked) ? t.result.correct : t.result.wrong;
 
   return (
-    <section class="panel question" aria-labelledby="question-prompt">
+    <section
+      class="panel question"
+      style={{ '--c': category.color }}
+      aria-labelledby="question-prompt"
+    >
+      {image && <img class="question__image" src={image} alt="" />}
       <div class="question__meta">
-        <CategoryBadge skin={skin.categories[current.category]} large />
+        <CategoryBadge skin={category} large />
         <span class="tag">{t.questionTypes[question.type]}</span>
         <span class="tag" title={t.question.difficulty(t.difficulty[question.difficulty]!)}>
           <span aria-hidden="true">
@@ -46,7 +84,11 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
       </p>
 
       {timer !== null && (
-        <Timer seconds={timer} running={!revealed} onExpire={() => dispatch({ type: 'TIMEOUT' })} />
+        <Timer
+          seconds={timer}
+          running={!revealed && picked === null}
+          onExpire={() => dispatch({ type: 'TIMEOUT' })}
+        />
       )}
 
       <h2
@@ -73,8 +115,9 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
             <button
               key={String(value)}
               type="button"
-              class="btn choice"
-              onClick={() => dispatch({ type: 'ANSWER', given: value })}
+              class={choiceClass(value)}
+              aria-disabled={picked !== null}
+              onClick={() => pick(value)}
             >
               {boolLabel(value)}
             </button>
@@ -88,8 +131,9 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
             <button
               key={choice}
               type="button"
-              class="btn choice"
-              onClick={() => dispatch({ type: 'ANSWER', given: choice })}
+              class={choiceClass(choice)}
+              aria-disabled={picked !== null}
+              onClick={() => pick(choice)}
             >
               <span class="choice__letter" aria-hidden="true">
                 {String.fromCharCode(65 + i)}
@@ -98,6 +142,12 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
             </button>
           ))}
         </div>
+      )}
+
+      {verdict && (
+        <p class="sr-only" role="status">
+          {verdict}
+        </p>
       )}
 
       {judged && !revealed && (

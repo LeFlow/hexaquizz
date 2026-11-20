@@ -82,12 +82,16 @@ Tous les thèmes partagent **6 catégories universelles** : `personnages`, `lieu
     "text": "#F2F4FA",
     "accent": "#F5C518",
     "token": "gemme",
+    "backdrop": "cosmos",
+    "emblem": "💎",
   },
   "vocabulary": { "token": "gemme", "tokens": "gemmes", "winTitle": "Tu as tout réuni !" },
 }
 ```
 
-`style.token` est la forme du jeton à collecter : `gemme`, `cercle` ou `etoile`.
+- `style.token` : forme du jeton à collecter : `gemme`, `cercle` ou `etoile`.
+- `style.backdrop` (facultatif) : fond d'ambiance dessiné par le jeu : `cosmos`, `aurore` ou `uni`.
+- `style.emblem` (facultatif) : emoji affiché à côté du nom du thème dans le bandeau.
 
 ### 3. Écrire les questions
 
@@ -146,6 +150,26 @@ Prévoir **au moins 5 questions par catégorie** (sinon un avertissement s'affic
 
 Les règles de qualité du contenu (exactitude, emojis, droits d'auteur…) sont détaillées dans
 [`CLAUDE.md`](CLAUDE.md#règles-de-contenu-obligatoires-pour-tout-ajout-de-questions).
+
+## Images personnelles (usage privé)
+
+Le jeu n'embarque **aucune image sous droit d'auteur**. Pour ton usage personnel, tu peux ajouter
+tes propres images dans un dossier `perso/` à l'intérieur d'un thème :
+
+```
+content/mcu/perso/
+  fond.jpg               image de fond pendant la partie
+  victoire.jpg           image de l'écran de victoire
+  categorie-lieux.jpg    image affichée quand le dé tombe sur cette catégorie
+  categorie-objets.png   (catégories : personnages, lieux, objets, intrigue, chronologie, enigmes)
+```
+
+Formats acceptés : jpg, jpeg, png, webp, gif, avif. Chaque image est facultative : sans fichier,
+le jeu garde ses visuels originaux. Relance `npm run dev` après avoir ajouté des images.
+
+Les dossiers `perso/` sont **ignorés par git** : ils ne sont jamais versionnés. Attention : si tu
+construis le site (`npm run build`) sur ta machine avec ces images puis que tu le publies, elles
+seront publiées aussi. Pour un site public, construis-le sans dossier `perso/`.
 
 ## Déploiement
 

@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import type { ThemePack } from '../../content/types';
 import { t } from '../../i18n/fr';
 import { CategoryBadge } from '../components/CategoryBadge';
@@ -7,14 +7,17 @@ import { useAutoFocus } from '../hooks';
 interface Props {
   packs: ThemePack[];
   initial: string | null;
+  /** Le thème sélectionné change : l'ambiance s'affiche en aperçu. */
+  onPreview: (themeId: string | null) => void;
   onContinue: (themeId: string) => void;
   onBack: () => void;
 }
 
 /** Choix du thème (un seul pour l'instant ; le mélange arrive au jalon 6). */
-export function ThemeSelectScreen({ packs, initial, onContinue, onBack }: Props) {
+export function ThemeSelectScreen({ packs, initial, onPreview, onContinue, onBack }: Props) {
   const [selected, setSelected] = useState(initial ?? packs[0]?.theme.id ?? null);
   const titleRef = useAutoFocus<HTMLHeadingElement>();
+  useEffect(() => onPreview(selected), [selected, onPreview]);
 
   return (
     <main class="screen">
@@ -43,7 +46,10 @@ export function ThemeSelectScreen({ packs, initial, onContinue, onBack }: Props)
                 onChange={() => setSelected(theme.id)}
               />
               <span class="theme-card__body">
-                <span class="theme-card__name">{theme.name}</span>
+                <span class="theme-card__name">
+                  <span aria-hidden="true">{theme.style.emblem ?? '✨'} </span>
+                  {theme.name}
+                </span>
                 <span class="muted small">{theme.description}</span>
                 <span class="muted small">{t.themes.questions(questions.length)}</span>
                 <span class="theme-card__cats" aria-hidden="true">

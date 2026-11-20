@@ -63,10 +63,19 @@ function PlayerCard({
       <ul class="token-row" aria-hidden="true">
         {CATEGORY_IDS.map((c) => {
           const has = player.tokens.includes(c);
+          const isNew =
+            game.phase === 'result' &&
+            game.lastResult?.playerId === player.id &&
+            game.lastResult.tokenWon === c;
           const progress = player.progress[c];
           const cat = skin.categories[c];
           return (
-            <li key={c} class={`token${has ? ' token--owned' : ''}`} title={cat.name}>
+            <li
+              key={c}
+              class={`token${has ? ' token--owned' : ''}${isNew ? ' token--new' : ''}`}
+              style={{ '--c': cat.color }}
+              title={cat.name}
+            >
               <Shape shape={skin.tokenShape} color={cat.color} filled={has} size={30} />
               <span class="token__icon">{cat.icon}</span>
               {!has && progress ? (

@@ -5,6 +5,7 @@
  */
 import type { CategoryId } from '../content/categories';
 import { universalCategories } from '../content/loader';
+import { personalImages, type PersonalImages } from '../content/personalImages';
 import type { CategorySkin, Theme } from '../content/types';
 
 export interface Vocabulary {
@@ -20,11 +21,18 @@ export const DEFAULT_VOCABULARY: Vocabulary = {
 };
 
 export type TokenShape = Theme['style']['token'];
+export type Backdrop = NonNullable<Theme['style']['backdrop']>;
 
 export interface Skin {
+  /** Nom affiché dans le bandeau (« Thème A + Thème B » en mélange). */
+  label: string;
+  emblem: string;
+  backdrop: Backdrop;
   categories: Record<CategoryId, CategorySkin>;
   vocabulary: Vocabulary;
   tokenShape: TokenShape;
+  /** Images personnelles de l'utilisateur (thème unique seulement). */
+  images: PersonalImages;
 }
 
 const byId = (list: CategorySkin[]) =>
@@ -34,15 +42,23 @@ export function getSkin(themes: Theme[]): Skin {
   const [only] = themes;
   if (themes.length === 1 && only) {
     return {
+      label: only.name,
+      emblem: only.style.emblem ?? '✨',
+      backdrop: only.style.backdrop ?? 'uni',
       categories: byId(only.categories),
       vocabulary: only.vocabulary,
       tokenShape: only.style.token,
+      images: personalImages(only.id),
     };
   }
   return {
+    label: themes.map((th) => th.name).join(' + '),
+    emblem: '🎲',
+    backdrop: 'aurore',
     categories: byId(universalCategories),
     vocabulary: DEFAULT_VOCABULARY,
     tokenShape: 'cercle',
+    images: personalImages(undefined),
   };
 }
 

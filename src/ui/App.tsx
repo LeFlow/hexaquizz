@@ -10,7 +10,9 @@ import {
   type GameState,
   type PlayerSetup,
 } from '../engine';
+import { GAME } from '../config';
 import { t } from '../i18n/fr';
+import { Backdrop } from './components/Backdrop';
 import { EndScreen } from './screens/EndScreen';
 import { GameScreen } from './screens/GameScreen';
 import { HomeScreen } from './screens/HomeScreen';
@@ -41,10 +43,26 @@ export function App() {
   const skin = useMemo(() => getSkin(themes), [themes]);
   const bank = useMemo(() => createQuestionBank(themePacks, themeIds), [themeIds]);
 
-  // Ambiance du thème : appliquée hors de l'accueil et des règles.
+  /** Thème survolé dans l'écran de choix : son ambiance s'affiche en aperçu. */
+  const [previewId, setPreviewId] = useState<string | null>(null);
+
+  // Ambiance (palette, fond, titre d'onglet) : neutre sur l'accueil et les règles.
+  const ambientThemes = useMemo(() => {
+    if (screen === 'home' || screen === 'rules') return [];
+    if (screen === 'themes') {
+      return themePacks.filter((p) => p.theme.id === previewId).map((p) => p.theme);
+    }
+    return themes;
+  }, [screen, previewId, themes]);
+  const ambientSkin = useMemo(
+    () => (ambientThemes.length > 0 ? getSkin(ambientThemes) : null),
+    [ambientThemes],
+  );
+
   useEffect(() => {
-    applyThemeStyle(screen === 'home' || screen === 'rules' ? [] : themes);
-  }, [screen, themes]);
+    applyThemeStyle(ambientThemes);
+    document.title = ambientSkin ? `${GAME.name} · ${ambientSkin.label}` : GAME.name;
+  }, [ambientThemes, ambientSkin]);
 
   const dispatch = useCallback(
     (action: GameAction) =>
@@ -73,68 +91,77 @@ export function App() {
     }
   };
 
-  switch (screen) {
-    case 'rules':
-      return <RulesScreen onBack={() => setScreen('home')} />;
+  const renderScreen = () => {
+    switch (screen) {
+      case 'rules':
+        return <RulesScreen onBack={() => setScreen('home')} />;
 
-    case 'themes':
-      return (
-        <ThemeSelectScreen
-          packs={themePacks}
-          initial={themeIds[0] ?? null}
-          onBack={() => setScreen('home')}
-          onContinue={(id) => {
-            setThemeIds([id]);
-            setScreen('setup');
-          }}
-        />
-      );
-
-    case 'setup':
-      return (
-        <SetupScreen
-          themes={themes}
-          skin={skin}
-          initialPlayers={players}
-          initialConfig={setup}
-          error={setupError}
-          onBack={() => setScreen('themes')}
-          onStart={startGame}
-        />
-      );
-
-    case 'game':
-      if (!game) return null;
-      if (game.phase === 'finished') {
+      case 'themes':
         return (
-          <EndScreen
-            game={game}
+          <ThemeSelectScreen
+            packs={themePacks}
+            initial={themeIds[0] ?? null}
+            onPreview={setPreviewId}
+            onBack={() => setScreen('home')}
+            onContinue={(id) => {
+              setThemeIds([id]);
+              setScreen('setup');
+            }}
+          />
+        );
+
+      case 'setup':
+        return (
+          <SetupScreen
             skin={skin}
-            onPlayAgain={() => startGame(players, setup)}
-            onHome={() => {
+            initialPlayers={players}
+            initialConfig={setup}
+            error={setupError}
+            onBack={() => setScreen('themes')}
+            onStart={startGame}
+          />
+        );
+
+      case 'game':
+        if (!game) return null;
+        if (game.phase === 'finished') {
+          return (
+            <EndScreen
+              game={game}
+              skin={skin}
+              onPlayAgain={() => startGame(players, setup)}
+              onHome={() => {
+                setGame(null);
+                setScreen('home');
+              }}
+            />
+          );
+        }
+        return (
+          <GameScreen
+            game={game}
+            bank={bank}
+            skin={skin}
+            dispatch={dispatch}
+            onQuit={() => {
               setGame(null);
               setScreen('home');
             }}
           />
         );
-      }
-      return (
-        <GameScreen
-          game={game}
-          bank={bank}
-          skin={skin}
-          dispatch={dispatch}
-          onQuit={() => {
-            setGame(null);
-            setScreen('home');
-          }}
-        />
-      );
 
-    case 'home':
-    default:
-      return (
-        <HomeScreen onNewGame={() => setScreen('themes')} onRules={() => setScreen('rules')} />
-      );
-  }
+      case 'home':
+      default:
+        return (
+          <HomeScreen onNewGame={() => setScreen('themes')} onRules={() => setScreen('rules')} />
+        );
+    }
+  };
+
+  return (
+    <>
+      <Backdrop skin={ambientSkin} />
+      {renderScreen()}
+    </>
+  );
 }

@@ -80,7 +80,20 @@ Autres fichiers clés :
 - Styles : `styles/tokens.css` (variables), `base.css`, `game.css`. Pas de texte sur fond coloré de
   catégorie : la couleur sert de liseré, le texte reste sur la surface (contraste garanti).
 - Test de bout en bout : `tests/ui.test.tsx` (happy-dom, dépendance de dev) joue une partie complète
-  en cliquant sur les vrais boutons. À maintenir quand on change les libellés ou les écrans.
+  en cliquant sur les vrais boutons (minuteries simulées pour le dé et le verdict). À maintenir quand
+  on change les libellés ou les écrans.
+- Déroulé d'un tour à l'écran : `TurnIntro` (transition plein cadre au changement de joueur) →
+  `RollPanel` → `CategoryDie` (dé 3D, le moteur a déjà tiré la catégorie ; état local `rolling`)
+  → `QuestionPanel` (verdict visible ~1 s avant `ANSWER`) → `ResultPanel`.
+- Joueur actif toujours visible : variable CSS `--player` sur `.game` → cadre `.player-frame`,
+  `.turn-banner`, carte de score agrandie.
+- Ambiance : `ThemeBar` (emblème + nom du thème, toujours visible), `Backdrop` (fond `cosmos` /
+  `aurore` / `uni` en CSS, ou image perso), aperçu d'ambiance sur l'écran de choix du thème.
+- Animations dans `styles/effects.css` ; durées JS via `motionMs()`. Tout est neutralisé par
+  `prefers-reduced-motion`.
+- Images perso : `content/<theme>/perso/` (ignoré par git) — `fond.*`, `victoire.*`,
+  `categorie-<id>.*` ; lues par `src/content/personalImages.ts`. Ne jamais y mettre de fichier
+  soi-même ni en ajouter au dépôt : c'est l'utilisateur qui les fournit pour son usage privé.
 
 ## Pistes futures
 
@@ -129,7 +142,7 @@ Autres fichiers clés :
 - [x] 2. Contenu & validation (MCU : 91 questions ; Culture générale : 13, pack d'exemple)
 - [x] 3. Moteur
 - [x] 4. UI jouable
-- [ ] 5. Finition visuelle
+- [x] 5. Finition visuelle
 - [ ] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
 - [ ] 8. Contenu étendu (lots)

@@ -6,7 +6,6 @@ import { t } from '../../i18n/fr';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
 import { CategoryBadge } from './CategoryBadge';
-import { Shape } from './Shape';
 
 interface PanelProps {
   game: GameState;
@@ -15,22 +14,18 @@ interface PanelProps {
   dispatch: (action: GameAction) => void;
 }
 
-export function RollPanel({ game, dispatch }: PanelProps) {
-  const player = activePlayer(game);
+export function RollPanel({ onRoll }: { onRoll: () => void }) {
   const titleRef = useAutoFocus<HTMLHeadingElement>();
   return (
     <section class="panel panel--center">
+      <div class="die-idle" aria-hidden="true">
+        🎲
+      </div>
       <h2 ref={titleRef} tabIndex={-1} class="turn-title">
-        <Shape shape={player.pawn} color={player.color} size={28} />
-        {t.game.turnOf(player.name)}
+        {t.game.rollTitle}
       </h2>
       <p class="muted">{t.game.rollHint}</p>
-      <button
-        class="btn btn--primary btn--big"
-        type="button"
-        onClick={() => dispatch({ type: 'ROLL' })}
-      >
-        <span aria-hidden="true">🎲 </span>
+      <button class="btn btn--primary btn--big" type="button" onClick={onRoll}>
         {t.game.roll}
       </button>
     </section>

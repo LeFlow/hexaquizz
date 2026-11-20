@@ -46,7 +46,6 @@ export const t = {
 
   setup: {
     title: 'Réglages de la partie',
-    theme: (name: string) => `Thème : ${name}`,
     playersTitle: 'Joueurs',
     playerName: (n: number) => `Nom du joueur ${n}`,
     defaultName: (n: number) => `Joueur ${n}`,
@@ -97,18 +96,36 @@ export const t = {
     ouverte: 'Question ouverte',
   } as Record<string, string>,
 
+  turnIntro: {
+    pass: (name: string) => `Passe l’écran à ${name}.`,
+    go: 'C’est parti !',
+    progress: (n: number, total: number, toks: string) => `${n} ${toks} sur ${total}`,
+  },
+
+  die: {
+    label: 'Dé des catégories',
+    rolling: 'Le dé roule…',
+    landed: (cat: string) => `Catégorie : ${cat}`,
+    showQuestion: 'Voir la question',
+  },
+
+  themeBar: {
+    label: 'Thème en cours',
+  },
+
   game: {
     quit: 'Quitter',
     quitConfirm: 'Quitter la partie en cours ?',
     quitYes: 'Oui, quitter',
     scoreboard: 'Scores',
-    turnOf: (name: string) => `À ${name} de jouer`,
+    turnOf: (name: string) => `Au tour ${de(name)}`,
     yourTurn: 'à toi',
     tokensCount: (n: number, total: number, toks: string) => `${n} / ${total} ${toks}`,
     playerSummary: (name: string, n: number, total: number, toks: string, cats: string) =>
       `${name} : ${n} ${toks} sur ${total}${cats ? ` (${cats})` : ''}`,
     progress: (n: number, total: number) => `${n}/${total}`,
     roll: 'Lancer le dé',
+    rollTitle: 'À toi de lancer le dé !',
     rollHint: 'Le dé choisit la catégorie de ta question.',
     chooseTitle: 'Choisis la catégorie',
     chooseHint: (tok: string) =>
@@ -155,7 +172,7 @@ export const t = {
       exhausted: 'Voir le classement',
       replay: 'Rejouer',
       choose: 'Choisir la catégorie',
-      'next-player': (name: string) => `Au tour de ${name}`,
+      'next-player': (name: string) => `Au tour ${de(name)}`,
     },
   },
 
@@ -177,3 +194,8 @@ export const t = {
 
 /** Libellé « Vrai » / « Faux » pour une réponse booléenne. */
 export const boolLabel = (b: boolean) => (b ? t.question.true : t.question.false);
+
+const startsWithVowel = (name: string) => /^[aeiouyhàâäéèêëîïôöùûü]/i.test(name.trim());
+
+/** « d'Alice » / « de Bruno » (élision devant une voyelle ou un h). */
+export const de = (name: string) => (startsWithVowel(name) ? `d’${name}` : `de ${name}`);

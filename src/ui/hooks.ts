@@ -11,3 +11,17 @@ export function useAutoFocus<T extends HTMLElement>() {
   }, []);
   return ref;
 }
+
+/** L'utilisateur a-t-il demandé de réduire les animations ? */
+export function prefersReducedMotion(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
+}
+
+/** Durée d'une animation, réduite à presque rien si l'utilisateur le demande. */
+export function motionMs(ms: number): number {
+  return prefersReducedMotion() ? Math.min(ms, 150) : ms;
+}

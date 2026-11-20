@@ -1,10 +1,10 @@
 import { useState } from 'preact/hooks';
 import { LIMITS } from '../../config';
 import { DIFFICULTIES, type Difficulty } from '../../content/categories';
-import type { Theme } from '../../content/types';
 import { DEFAULT_CONFIG, type GameConfig, type PlayerSetup } from '../../engine';
 import { t } from '../../i18n/fr';
 import { PAWN_SHAPES, Shape } from '../components/Shape';
+import { ThemeBar } from '../components/ThemeBar';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
 
@@ -25,7 +25,6 @@ function newPlayer(index: number, existing: PlayerSetup[]): PlayerSetup {
 export type SetupValues = Omit<GameConfig, 'themeIds'>;
 
 interface Props {
-  themes: Theme[];
   skin: Skin;
   initialPlayers: PlayerSetup[];
   initialConfig: SetupValues;
@@ -35,7 +34,7 @@ interface Props {
 }
 
 export function SetupScreen(props: Props) {
-  const { themes, skin, error, onStart, onBack } = props;
+  const { skin, error, onStart, onBack } = props;
   const [players, setPlayers] = useState(props.initialPlayers);
   const [config, setConfig] = useState(props.initialConfig);
   const titleRef = useAutoFocus<HTMLHeadingElement>();
@@ -54,10 +53,10 @@ export function SetupScreen(props: Props) {
 
   return (
     <main class="screen">
+      <ThemeBar skin={skin} />
       <h1 ref={titleRef} tabIndex={-1}>
         {t.setup.title}
       </h1>
-      <p class="muted">{t.setup.theme(themes.map((th) => th.name).join(' + '))}</p>
 
       <form
         onSubmit={(e) => {

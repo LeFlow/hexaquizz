@@ -52,7 +52,9 @@
     "surface": "#161A2B",
     "text": "#F2F4FA",
     "accent": "#F5C518",
-    "token": "gemme"
+    "token": "gemme",
+    "backdrop": "cosmos",
+    "emblem": "💎"
   },
   "vocabulary": {
     "token": "gemme",
