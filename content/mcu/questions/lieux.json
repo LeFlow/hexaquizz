@@ -1951,5 +1951,29 @@
     "answer": "À Washington, parmi les cerisiers en fleurs",
     "explanation": "Le combat se déroule près de la Maison-Blanche.",
     "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-1325",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Echo, dans quelle petite ville de l'Oklahoma Maya retourne-t-elle ?",
+    "choices": ["Tamaha", "Tulsa", "Puente Antiguo", "Rose Hill"],
+    "answer": "Tamaha",
+    "explanation": "Elle y retrouve la famille qu’elle avait fuie.",
+    "tags": ["serie:echo"]
+  },
+  {
+    "id": "mcu-1329",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la série Ironheart, de quelle ville est originaire Riri Williams ?",
+    "choices": ["Chicago", "Oakland", "Detroit", "Atlanta"],
+    "answer": "Chicago",
+    "explanation": "Elle y retourne après avoir été renvoyée du MIT.",
+    "tags": ["serie:ironheart"]
   }
 ]

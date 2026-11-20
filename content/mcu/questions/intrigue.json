@@ -3333,5 +3333,91 @@
     "answer": "Déplacer la planète entière par téléportation",
     "explanation": "Un projet titanesque, à l’échelle de la planète.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-1321",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans un épisode de la série animée What If…?, qui sauve Tony Stark de l'embuscade en Afghanistan ?",
+    "choices": ["Killmonger", "Yinsen", "James Rhodes", "Nick Fury"],
+    "answer": "Killmonger",
+    "explanation": "Il manipule ensuite Tony pour atteindre le Wakanda.",
+    "tags": ["serie:what-if"]
+  },
+  {
+    "id": "mcu-1322",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans un épisode de la série animée What If…?, pourquoi Thor est-il un fêtard insouciant qui organise une soirée géante sur Terre ?",
+    "choices": [
+      "Il a grandi sans Loki, en fils unique",
+      "Odin l’a banni pour toujours",
+      "Il a perdu Mjolnir",
+      "Il a été élevé par le Grand Maître"
+    ],
+    "answer": "Il a grandi sans Loki, en fils unique",
+    "explanation": "Odin ayant gardé le bébé Loki chez les Géants des glaces, Thor n’a jamais eu de frère.",
+    "tags": ["serie:what-if"]
+  },
+  {
+    "id": "mcu-1335",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Daredevil: Born Again, quel poste Wilson Fisk obtient-il ?",
+    "choices": [
+      "Maire de New York",
+      "Gouverneur de l’État",
+      "Directeur du FBI",
+      "Président des États-Unis"
+    ],
+    "answer": "Maire de New York",
+    "explanation": "Il prétend vouloir servir la ville… à sa manière.",
+    "tags": ["serie:daredevil-born-again"]
+  },
+  {
+    "id": "mcu-1340",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Le téléfilm Werewolf by Night, sorti en 2022, est presque entièrement en noir et blanc.",
+    "answer": true,
+    "explanation": "Un hommage aux films de monstres des années 1930 et 1940.",
+    "tags": ["serie:werewolf-by-night"]
+  },
+  {
+    "id": "mcu-1345",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie : Joyeuses Fêtes, quelle célébrité Mantis et Drax enlèvent-ils pour l'offrir à Peter Quill ?",
+    "choices": ["Kevin Bacon", "Tom Cruise", "Harrison Ford", "David Hasselhoff"],
+    "answer": "Kevin Bacon",
+    "explanation": "Peter le vénère depuis Les Gardiens de la Galaxie (2014).",
+    "tags": ["serie:les-gardiens-de-la-galaxie-joyeuses-fetes"]
+  },
+  {
+    "id": "mcu-1346",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Les Gardiens de la Galaxie : Joyeuses Fêtes, quel secret Mantis révèle-t-elle à Peter Quill ?",
+    "choices": [
+      "Elle est sa demi-sœur",
+      "Elle est une Céleste",
+      "Elle a tué Ego",
+      "Elle va quitter l’équipe"
+    ],
+    "answer": "Elle est sa demi-sœur",
+    "explanation": "Tous deux sont des enfants d’Ego.",
+    "tags": ["serie:les-gardiens-de-la-galaxie-joyeuses-fetes"]
   }
 ]

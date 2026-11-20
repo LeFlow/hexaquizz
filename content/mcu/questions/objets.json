@@ -2010,5 +2010,29 @@
     "answer": "Grâce à des pilules qu’il lui fournissait",
     "explanation": "Ces pilules ont aussi provoqué la transformation de Ross.",
     "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-1331",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Ironheart, de qui l'intelligence artificielle de l'armure de Riri reprend-elle la personnalité ?",
+    "choices": ["Natalie, sa meilleure amie disparue", "Sa mère", "Shuri", "Tony Stark"],
+    "answer": "Natalie, sa meilleure amie disparue",
+    "explanation": "L’IA porte son nom, et Riri peine à la laisser partir.",
+    "tags": ["serie:ironheart"]
+  },
+  {
+    "id": "mcu-1342",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans le téléfilm Werewolf by Night, quel objet les chasseurs se disputent-ils ?",
+    "choices": ["La Bloodstone", "Le Darkhold", "L’Œil d’Agamotto", "La Pierre de l’Âme"],
+    "answer": "La Bloodstone",
+    "explanation": "Elle confère de grands pouvoirs à celui qui la porte.",
+    "tags": ["serie:werewolf-by-night"]
   }
 ]

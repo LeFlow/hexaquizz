@@ -1760,5 +1760,29 @@
     "answer": "Le 16 décembre 1991",
     "explanation": "La vidéo montre que le Soldat de l’hiver a maquillé le meurtre en accident.",
     "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-1323",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de saisons compte la série animée What If…? ?",
+    "choices": ["3", "1", "2", "4"],
+    "answer": "3",
+    "explanation": "Elles sont sorties en 2021, 2023 et 2024.",
+    "tags": ["serie:what-if"]
+  },
+  {
+    "id": "mcu-1328",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Sous quelle bannière, destinée à des histoires plus indépendantes, la série Echo est-elle sortie ?",
+    "choices": ["Marvel Spotlight", "Marvel Knights", "Marvel Legends", "Marvel Studios Special"],
+    "answer": "Marvel Spotlight",
+    "explanation": "Ses cinq épisodes ont été mis en ligne d’un coup, en janvier 2024.",
+    "tags": ["serie:echo"]
   }
 ]
