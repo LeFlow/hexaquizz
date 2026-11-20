@@ -366,24 +366,7 @@ describe('mode coopératif', () => {
     expect(root.textContent).toContain('La marche de Thanos');
   });
 
-  it('bloque la partie et nomme les catégories quand le stock de questions manque', () => {
-    goToSetup(['culture-generale']);
-    chooseCoop();
-    const level = root.querySelector<HTMLSelectElement>('.options-grid select')!;
-    act(() => {
-      level.value = 'perso';
-      level.dispatchEvent(new Event('change', { bubbles: true }));
-    });
-    // Piste la plus longue : il faut 15 questions par catégorie, la Géographie n'en a que 14.
-    const track = root.querySelectorAll<HTMLSelectElement>('.options-grid select')[1]!;
-    act(() => {
-      track.value = '15';
-      track.dispatchEvent(new Event('change', { bubbles: true }));
-    });
-    expect(root.textContent).toContain('Pas assez de questions');
-    expect(root.textContent).toContain('Géographie');
-    expect(findButton(t.setup.start)!.disabled).toBe(true);
-  });
+  // Stock insuffisant : voir tests/ui-pool.test.tsx (contenu simulé, indépendant du volume réel).
 
   it('une partie coopérative quittée se reprend depuis l’accueil', () => {
     goToSetup();

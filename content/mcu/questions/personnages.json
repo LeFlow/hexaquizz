@@ -4526,5 +4526,118 @@
     "answer": "Hugo Weaving",
     "explanation": "Toby Jones joue Arnim Zola ; Stanley Tucci, le docteur Erskine.",
     "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1221",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Obadiah Stane dans Iron Man (2008) ?",
+    "choices": ["Jeff Bridges", "Jeff Goldblum", "Robert Redford", "Michael Douglas"],
+    "answer": "Jeff Bridges",
+    "explanation": "Il se rase le crâne pour le rôle.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1226",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue Odin dans Thor (2011) ?",
+    "choices": ["Anthony Hopkins", "Idris Elba", "Stellan Skarsgård", "Ray Stevenson"],
+    "answer": "Anthony Hopkins",
+    "explanation": "Idris Elba joue Heimdall ; Stellan Skarsgård, Erik Selvig.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1228",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), quel « secret » Bruce Banner révèle-t-il pour se transformer à volonté ?",
+    "choices": [
+      "Il est toujours en colère",
+      "Il ne dort jamais",
+      "Il pense à Betty",
+      "Il prend un sérum"
+    ],
+    "answer": "Il est toujours en colère",
+    "explanation": "Il se transforme aussitôt pour affronter le Léviathan.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1233",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur prête sa voix à Ultron dans Avengers : L'Ère d'Ultron ?",
+    "choices": ["James Spader", "Paul Bettany", "Josh Brolin", "Andy Serkis"],
+    "answer": "James Spader",
+    "explanation": "Paul Bettany, voix de JARVIS, devient Vision.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1234",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, quel prénom Clint et Laura donnent-ils à leur troisième enfant ?",
+    "choices": ["Nathaniel Pietro", "Nathaniel Tony", "Cooper Steve", "Lila Natasha"],
+    "answer": "Nathaniel Pietro",
+    "explanation": "Le deuxième prénom honore Pietro, mort pour sauver Clint.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1236",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces héros ne fait PAS partie de la nouvelle équipe des Avengers à la fin d'Avengers : L'Ère d'Ultron ?",
+    "choices": ["Iron Man", "Falcon", "War Machine", "La Sorcière rouge"],
+    "answer": "Iron Man",
+    "explanation": "Tony s’éloigne ; Steve et Natasha forment Vision, Wanda, Sam et Rhodey.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1238",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, qui coupe le bras d'Ulysses Klaue ?",
+    "choices": ["Ultron", "Black Panther", "Captain America", "Pietro Maximoff"],
+    "answer": "Ultron",
+    "explanation": "Klaue ose comparer Ultron à Tony Stark.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1242",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quelle voisine de Steve est en réalité une agente du SHIELD chargée de le protéger ?",
+    "choices": ["Sharon Carter", "Maria Hill", "Natasha Romanoff", "Peggy Carter"],
+    "answer": "Sharon Carter",
+    "explanation": "Son nom de code est « Agent 13 ».",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1243",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Qui a réalisé Captain America : Le Soldat de l'hiver ?",
+    "choices": ["Anthony et Joe Russo", "Joe Johnston", "Joss Whedon", "Jon Favreau"],
+    "answer": "Anthony et Joe Russo",
+    "explanation": "C’est leur premier film Marvel, avant Civil War, Infinity War et Endgame.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
   }
 ]

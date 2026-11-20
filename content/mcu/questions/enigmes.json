@@ -2250,5 +2250,17 @@
     "answer": "Spider-Man: Homecoming",
     "explanation": "Peter raconte à sa manière sa participation à la bataille de Civil War.",
     "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-1232",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai adoré l'ouverture où l'espionne, ligotée sur une chaise et interrogée, retourne en fait la situation… à coups de chaise. »",
+    "choices": ["Avengers", "Black Widow", "Iron Man 2", "Captain America : Le Soldat de l'hiver"],
+    "answer": "Avengers",
+    "explanation": "Natasha est en mission en Russie quand Coulson l’appelle.",
+    "tags": ["film:avengers"]
   }
 ]

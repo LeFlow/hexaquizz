@@ -1684,5 +1684,104 @@
     "answer": "Les Vita-Rays",
     "explanation": "Howard Stark pilote la machine pendant l’expérience.",
     "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1218",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), de quelle couleur est l'armure Mark II avant que Tony ne la fasse peindre ?",
+    "choices": ["Argentée", "Noire", "Grise mate", "Bleue"],
+    "answer": "Argentée",
+    "explanation": "Tony choisit ensuite le rouge et or pour la Mark III.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1219",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), comment s'appelle l'armure géante d'Obadiah Stane ?",
+    "choices": ["Iron Monger", "Iron Patriot", "War Machine", "Hulkbuster"],
+    "answer": "Iron Monger",
+    "explanation": "Stane l’a construite à partir des plans de la première armure de Tony.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1224",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), quel artefact les Géants des glaces tentent-ils de reprendre à Asgard ?",
+    "choices": ["Le Coffret des Hivers anciens", "Le Tesseract", "Gungnir", "L'Éther"],
+    "answer": "Le Coffret des Hivers anciens",
+    "explanation": "Cette relique leur permettait de plonger les mondes dans la glace.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1229",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), quels objets de collection Phil Coulson espérait-il faire signer à Captain America ?",
+    "choices": [
+      "Des cartes à collectionner",
+      "Des comics",
+      "Des affiches de propagande",
+      "Des figurines"
+    ],
+    "answer": "Des cartes à collectionner",
+    "explanation": "Fury les montre tachées de sang pour souder l’équipe : elles étaient en réalité dans son casier.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1230",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), avec quoi Natasha referme-t-elle le portail ouvert au-dessus de New York ?",
+    "choices": ["Le sceptre de Loki", "Mjolnir", "Le bouclier de Captain America", "Un missile"],
+    "answer": "Le sceptre de Loki",
+    "explanation": "Erik Selvig y avait prévu une sécurité, sensible au sceptre.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1239",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, comment s'appelle le projet des trois héliporteurs capables d'éliminer des millions de cibles ?",
+    "choices": [
+      "Le projet Insight",
+      "Le projet Pegasus",
+      "Le protocole Ultron",
+      "L'Initiative Avengers"
+    ],
+    "answer": "Le projet Insight",
+    "explanation": "HYDRA veut s’en servir pour éliminer ses futurs ennemis.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1240",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, que note Steve Rogers dans son petit carnet ?",
+    "choices": [
+      "Les choses à découvrir pour rattraper son retard",
+      "Les noms des agents d’HYDRA",
+      "Ses souvenirs de Bucky",
+      "Les codes du Triskelion"
+    ],
+    "answer": "Les choses à découvrir pour rattraper son retard",
+    "explanation": "Sam lui conseille d’y ajouter l’album Trouble Man de Marvin Gaye.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
   }
 ]

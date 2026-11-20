@@ -107,6 +107,8 @@ Autres fichiers clés :
 - Test de bout en bout : `tests/ui.test.tsx` (happy-dom, dépendance de dev) joue une partie complète
   en cliquant sur les vrais boutons (minuteries simulées pour le dé et le verdict). À maintenir quand
   on change les libellés ou les écrans.
+  `tests/ui-pool.test.tsx` : message de stock insuffisant du mode coopératif, avec un chargeur
+  simulé (5 questions par catégorie) pour ne pas dépendre du volume réel de contenu.
 - Déroulé d'un tour à l'écran : `TurnIntro` (transition plein cadre au changement de joueur) →
   `RollPanel` → `CategoryDie` (dé 3D, le moteur a déjà tiré la catégorie ; état local `rolling`)
   → `QuestionPanel` (verdict visible ~1 s avant `ANSWER`) → `ResultPanel`.
@@ -181,4 +183,4 @@ Autres fichiers clés :
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
 - [x] Mode coopératif contre l'adversaire (jalons C1 à C4)
-- [ ] 8. Contenu étendu (lots) — lots 1 à 13 faits : MCU 1124 questions, Culture générale 89
+- [ ] 8. Contenu étendu (lots) — lots 1 à 14 faits : MCU 1151 questions, Culture générale 120

@@ -3035,5 +3035,109 @@
     "answer": "Une danse",
     "explanation": "Il tiendra sa promesse… dans Avengers: Endgame.",
     "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1220",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique d'Iron Man (2008), de quel projet Nick Fury vient-il parler à Tony ?",
+    "choices": [
+      "L'Initiative Avengers",
+      "Le projet Insight",
+      "Le projet Pegasus",
+      "Le programme Ultron"
+    ],
+    "answer": "L'Initiative Avengers",
+    "explanation": "C’est la toute première apparition de Nick Fury dans le MCU.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-1223",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), qui tue Laufey, le roi des Géants des glaces ?",
+    "choices": ["Loki", "Thor", "Odin", "Heimdall"],
+    "answer": "Loki",
+    "explanation": "Loki l’a fait entrer à Asgard… pour mieux le tuer et passer pour un héros.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1225",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Thor (2011), que fait Thor pour empêcher Loki de détruire Jotunheim ?",
+    "choices": [
+      "Il détruit le Bifrost",
+      "Il tue Loki",
+      "Il réveille Odin",
+      "Il s'empare de Gungnir"
+    ],
+    "answer": "Il détruit le Bifrost",
+    "explanation": "Le pont brisé, Thor ne peut plus rejoindre Jane sur Terre.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1227",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Thor (2011), qui manipule Erik Selvig sans qu'il le sache ?",
+    "choices": ["Loki", "Nick Fury", "Odin", "Thanos"],
+    "answer": "Loki",
+    "explanation": "Fury lui montre le Tesseract ; Loki apparaît dans son reflet : il contrôle déjà son esprit.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1237",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, par quels mots Natasha parvient-elle à calmer Hulk ?",
+    "choices": [
+      "Une phrase rituelle sur le soleil qui se couche",
+      "Une chanson de son enfance",
+      "Son vrai prénom, Bruce",
+      "Un compte à rebours"
+    ],
+    "answer": "Une phrase rituelle sur le soleil qui se couche",
+    "explanation": "Elle touche sa main en lui disant que le soleil se couche.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-1241",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quelle référence est gravée sur la fausse tombe de Nick Fury ?",
+    "choices": ["Ézéchiel 25:17", "Jean 3:16", "Genèse 1:1", "Psaume 23:4"],
+    "answer": "Ézéchiel 25:17",
+    "explanation": "Un clin d’œil au passage biblique récité par Samuel L. Jackson dans Pulp Fiction.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-1244",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America : Le Soldat de l'hiver, que fait Natasha des secrets du SHIELD et d'HYDRA ?",
+    "choices": [
+      "Elle les publie sur Internet",
+      "Elle les détruit",
+      "Elle les confie à Fury",
+      "Elle les vend"
+    ],
+    "answer": "Elle les publie sur Internet",
+    "explanation": "Elle révèle au passage tout son propre passé.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
   }
 ]

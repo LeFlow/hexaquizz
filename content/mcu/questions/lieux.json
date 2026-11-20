@@ -1760,5 +1760,51 @@
     "answer": "Times Square",
     "explanation": "Nick Fury le rattrape et lui apprend qu’il a dormi près de 70 ans.",
     "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-1222",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), comment s'appelle la petite ville du Nouveau-Mexique où Thor atterrit ?",
+    "choices": ["Puente Antiguo", "Westview", "Rose Hill", "Leonia"],
+    "answer": "Puente Antiguo",
+    "explanation": "Jane Foster y mène ses recherches sur des phénomènes célestes.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-1231",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), depuis quel bâtiment le portail des Chitauris s'ouvre-t-il ?",
+    "choices": [
+      "La tour Stark",
+      "L’Empire State Building",
+      "Le Chrysler Building",
+      "Le siège des Nations unies"
+    ],
+    "answer": "La tour Stark",
+    "explanation": "Selvig y a installé le dispositif alimenté par le Tesseract.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1235",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin d'Avengers : L'Ère d'Ultron, où s'installe la nouvelle équipe des Avengers ?",
+    "choices": [
+      "Dans un complexe au nord de l'État de New York",
+      "Dans la tour Stark",
+      "Sur l’Héliporteur",
+      "Au Wakanda"
+    ],
+    "answer": "Dans un complexe au nord de l'État de New York",
+    "explanation": "Le complexe sera attaqué par Thanos dans Avengers: Endgame.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
   }
 ]
