@@ -982,5 +982,111 @@
     "answer": "Son gilet à nombreuses poches",
     "explanation": "Elle vante ses poches à Natasha, qui ne comprend pas l'enthousiasme.",
     "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0739",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Iron Man (2008), quel missile Tony Stark présente-t-il à l'armée en Afghanistan ?",
+    "choices": ["Le Jericho", "Le Mark I", "Le Tomahawk", "L'Excalibur"],
+    "answer": "Le Jericho",
+    "explanation": "Juste après la démonstration, son convoi est attaqué.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0740",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quel objet Nick Fury confie-t-il à Steve avant d'être abattu ?",
+    "choices": ["Une clé USB", "Un bipeur", "Son cache-œil", "Une carte du SHIELD"],
+    "answer": "Une clé USB",
+    "explanation": "Elle contient les données récupérées sur le Lemurian Star.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0741",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, quel surnom porte l'armure géante conçue pour maîtriser Hulk ?",
+    "choices": ["Veronica", "Betty", "Jarvis", "Friday"],
+    "answer": "Veronica",
+    "explanation": "Bruce Banner et Tony Stark l'avaient conçue ensemble ; le surnom vient de Banner.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0742",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, quelle propriété Shuri a-t-elle donnée au nouveau costume de T'Challa ?",
+    "choices": [
+      "Il absorbe l'énergie des coups et peut la relâcher",
+      "Il le rend invisible",
+      "Il lui permet de voler",
+      "Il lit dans les pensées"
+    ],
+    "answer": "Il absorbe l'énergie des coups et peut la relâcher",
+    "explanation": "Le costume s'illumine en violet quand il se charge.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0743",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, que donne Rocket à Thor, qui a perdu un œil ?",
+    "choices": [
+      "Un œil artificiel",
+      "Un cache-œil",
+      "Une Pierre d’Infinité",
+      "Des lunettes de pilote"
+    ],
+    "answer": "Un œil artificiel",
+    "explanation": "Rocket assure l'avoir gagné… pas tout à fait honnêtement.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0744",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, comment s'appelle le vaisseau qui a amené les Éternels sur Terre ?",
+    "choices": ["Le Domo", "Le Milano", "Le Benatar", "Le Commodore"],
+    "answer": "Le Domo",
+    "explanation": "Il reste caché sous la terre pendant des millénaires.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0745",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, quel objet Bébé Groot finit-il par rapporter à Yondu, après plusieurs mauvaises trouvailles ?",
+    "choices": ["Le prototype de sa crête", "Sa flèche", "Son blouson", "Une batterie"],
+    "answer": "Le prototype de sa crête",
+    "explanation": "Après plusieurs mauvaises pioches qui désespèrent Yondu et Rocket, il rapporte enfin la bonne pièce.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0746",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, quelles armes Deadpool porte-t-il dans le dos ?",
+    "choices": ["Deux katanas", "Un bouclier", "Un arc", "Un marteau"],
+    "answer": "Deux katanas",
+    "explanation": "Il les manie avec autant d'adresse que d'humour.",
+    "tags": ["film:deadpool-et-wolverine"]
   }
 ]

@@ -1138,5 +1138,156 @@
     "answer": "En Ohio, en 1995",
     "explanation": "La famille d'espions doit fuir précipitamment vers Cuba.",
     "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0775",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Bucky Barnes apparaît-il pour la première fois ?",
+    "choices": [
+      "Captain America: First Avenger",
+      "Captain America : Le Soldat de l'hiver",
+      "Avengers",
+      "Captain America: Civil War"
+    ],
+    "answer": "Captain America: First Avenger",
+    "explanation": "Meilleur ami de Steve, il tombe d'un train pendant la guerre.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0776",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Sam Wilson apparaît-il pour la première fois ?",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Avengers",
+      "Avengers : L'Ère d'Ultron",
+      "Captain America: Civil War"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "Steve le rencontre en courant autour du National Mall.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0777",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2022 ?",
+    "choices": ["3", "2", "4", "5"],
+    "answer": "3",
+    "explanation": "Doctor Strange in the Multiverse of Madness, Thor: Love and Thunder et Black Panther: Wakanda Forever.",
+    "tags": [
+      "film:doctor-strange-multiverse-of-madness",
+      "film:thor-love-and-thunder",
+      "film:black-panther-wakanda-forever"
+    ]
+  },
+  {
+    "id": "mcu-0778",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2016 ?",
+    "choices": ["2", "1", "3", "4"],
+    "answer": "2",
+    "explanation": "Captain America: Civil War et Doctor Strange.",
+    "tags": ["film:captain-america-civil-war", "film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0779",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2015 ?",
+    "choices": ["2", "1", "3", "4"],
+    "answer": "2",
+    "explanation": "Avengers : L'Ère d'Ultron et Ant-Man.",
+    "tags": ["film:avengers-l-ere-d-ultron", "film:ant-man"]
+  },
+  {
+    "id": "mcu-0780",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2024 ?",
+    "choices": ["1", "2", "3", "0"],
+    "answer": "1",
+    "explanation": "Seulement Deadpool & Wolverine.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0781",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films compte la Phase 1 du MCU ?",
+    "choices": ["6", "5", "7", "8"],
+    "answer": "6",
+    "explanation": "Iron Man, L'Incroyable Hulk, Iron Man 2, Thor, Captain America: First Avenger et Avengers.",
+    "tags": ["film:iron-man", "film:avengers"]
+  },
+  {
+    "id": "mcu-0782",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films compte la Phase 2 du MCU ?",
+    "choices": ["6", "5", "7", "8"],
+    "answer": "6",
+    "explanation": "Iron Man 3, Thor 2, Le Soldat de l'hiver, Les Gardiens de la Galaxie, L'Ère d'Ultron et Ant-Man.",
+    "tags": ["film:iron-man-3", "film:ant-man"]
+  },
+  {
+    "id": "mcu-0783",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films compte la Phase 3 du MCU ?",
+    "choices": ["11", "8", "9", "13"],
+    "answer": "11",
+    "explanation": "De Captain America: Civil War à Spider-Man: Far From Home.",
+    "tags": ["film:captain-america-civil-war", "film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0784",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin d'Avengers: Endgame, combien de temps s'écoule pour les autres pendant que Steve va rapporter les Pierres ?",
+    "choices": ["Quelques secondes", "Une heure", "Une journée", "Cinq ans"],
+    "answer": "Quelques secondes",
+    "explanation": "Pour lui, toute une vie s'est écoulée avec Peggy.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0785",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en dernier ?",
+    "choices": [
+      "Ant-Man",
+      "Avengers : L'Ère d'Ultron",
+      "Les Gardiens de la Galaxie",
+      "Captain America : Le Soldat de l'hiver"
+    ],
+    "answer": "Ant-Man",
+    "explanation": "Le Soldat de l'hiver (printemps 2014), Les Gardiens (été 2014), L'Ère d'Ultron (printemps 2015), Ant-Man (été 2015).",
+    "tags": ["film:ant-man"]
   }
 ]

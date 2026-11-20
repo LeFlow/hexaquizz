@@ -1593,5 +1593,213 @@
     "answer": "Les Gardiens de la Galaxie",
     "explanation": "Pendant l'évasion du Kyln, Rocket réclame la jambe d'un détenu, puis avoue que c'était une blague.",
     "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0786",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« La série où le héros fait des allers-retours involontaires dans le temps… et finit seul au bout du temps, tenant le multivers à bout de bras. »",
+    "choices": [
+      "Loki",
+      "WandaVision",
+      "Doctor Strange in the Multiverse of Madness",
+      "Agatha All Along"
+    ],
+    "answer": "Loki",
+    "explanation": "Dans la saison 2, Loki accepte ce rôle pour sauver ses amis et toutes les lignes temporelles.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0787",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré quand un immeuble de laboratoire entier rétrécit pour devenir une valise à roulettes. »",
+    "choices": [
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Avengers: Endgame"
+    ],
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "Hank Pym transporte ainsi son laboratoire pour échapper au FBI et aux trafiquants.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0788",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, à peine transformé, poursuit à pied un espion dans les rues de Brooklyn, en se cognant partout parce qu'il ne maîtrise pas encore sa force. »",
+    "choices": [
+      "Captain America: First Avenger",
+      "Captain America : Le Soldat de l'hiver",
+      "Spider-Man: Homecoming",
+      "L'Incroyable Hulk"
+    ],
+    "answer": "Captain America: First Avenger",
+    "explanation": "Steve rattrape l'agent d'HYDRA qui vient de tuer le docteur Erskine.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0789",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai ri quand le héros teste ses bottes à réaction dans son atelier et finit encastré dans le plafond. »",
+    "choices": ["Iron Man", "Iron Man 2", "Iron Man 3", "Spider-Man: Homecoming"],
+    "answer": "Iron Man",
+    "explanation": "Tony apprend à voler, avec quelques chutes, avant de réussir son premier vol.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0790",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'héroïne atterrit sur une planète où tout le monde communique en chantant… et où elle a un mari. »",
+    "choices": [
+      "The Marvels",
+      "Captain Marvel",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Thor: Love and Thunder"
+    ],
+    "answer": "The Marvels",
+    "explanation": "Sur Aladna, Carol retrouve son époux, le prince Yan.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0791",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film qui s'ouvre sur des funérailles toutes de blanc, en hommage au roi disparu. »",
+    "choices": [
+      "Black Panther: Wakanda Forever",
+      "Black Panther",
+      "Avengers: Endgame",
+      "Les Éternels"
+    ],
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "Le Wakanda dit adieu à T'Challa.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0792",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré le vieux super-héros soviétique, très vantard, qui ne rentre plus du tout dans son ancien costume. »",
+    "choices": ["Black Widow", "Thunderbolts*", "Hawkeye", "Captain America: Civil War"],
+    "answer": "Black Widow",
+    "explanation": "Alexei, alias Red Guardian, peine à enfiler sa tenue d'autrefois.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0793",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le héros, jaloux, envoie par erreur une frappe de drones sur un camarade de classe… depuis des lunettes. »",
+    "choices": [
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Spider-Man: No Way Home",
+      "Iron Man 3"
+    ],
+    "answer": "Spider-Man: Far From Home",
+    "explanation": "Peter ordonne sans le vouloir à EDITH de viser Brad.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0794",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai ri quand le dieu banni entre dans une animalerie et réclame… un cheval. »",
+    "choices": ["Thor", "Thor: Ragnarok", "Thor : Le Monde des ténèbres", "Avengers"],
+    "answer": "Thor",
+    "explanation": "Thor, perdu au Nouveau-Mexique, ne comprend pas encore la Terre.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0795",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où, en Allemagne, un vieil homme refuse de s'agenouiller devant le méchant au sceptre. »",
+    "choices": ["Avengers", "Captain America: First Avenger", "Thor", "Avengers : L'Ère d'Ultron"],
+    "answer": "Avengers",
+    "explanation": "À Stuttgart, l'homme se dresse face à Loki ; Captain America intervient juste à temps.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0796",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où un sorcier observe 14 000 605 futurs possibles… et n'en trouve qu'un seul où ils gagnent. »",
+    "choices": [
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Doctor Strange",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "Doctor Strange utilise la Pierre du Temps sur Titan.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0797",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où une goutte de sang du héros tombe dans une bouteille de soda… qui part ensuite aux États-Unis. »",
+    "choices": ["L'Incroyable Hulk", "Avengers", "Thor: Ragnarok", "Iron Man"],
+    "answer": "L'Incroyable Hulk",
+    "explanation": "Bruce se coupe à l'usine au Brésil ; la bouteille contaminée trahit sa cachette.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0798",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où le maître abandonne son élève au sommet de l'Everest pour l'obliger à ouvrir enfin un portail. »",
+    "choices": [
+      "Doctor Strange",
+      "Doctor Strange in the Multiverse of Madness",
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Doctor Strange",
+    "explanation": "L'Ancien force ainsi Strange à réussir à créer un portail pour revenir.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0799",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« La série où chaque fausse pub glissée entre les épisodes cache un indice inquiétant. »",
+    "choices": ["WandaVision", "Agatha All Along", "Loki", "Miss Marvel"],
+    "answer": "WandaVision",
+    "explanation": "Les publicités rétro font écho aux traumatismes de Wanda.",
+    "tags": ["serie:wandavision"]
   }
 ]

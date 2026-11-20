@@ -160,4 +160,4 @@ Autres fichiers clés :
 - [x] 5. Finition visuelle
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
-- [ ] 8. Contenu étendu (lots) — lots 1 à 5 faits : MCU 606 questions, Culture générale 31
+- [ ] 8. Contenu étendu (lots) — lots 1 à 6 faits : MCU 706 questions, Culture générale 31

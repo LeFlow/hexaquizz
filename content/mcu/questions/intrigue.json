@@ -1622,5 +1622,441 @@
     "answer": "Isaiah Bradley",
     "explanation": "Manipulé à son insu, il est emprisonné ; Sam veut prouver son innocence.",
     "tags": ["film:captain-america-brave-new-world"]
+  },
+  {
+    "id": "mcu-0747",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Iron Man (2008), comment Tony Stark est-il gravement blessé ?",
+    "choices": [
+      "Par un missile fabriqué par sa propre entreprise",
+      "Dans un accident de voiture",
+      "Par un tir d’Obadiah Stane",
+      "En testant son armure"
+    ],
+    "answer": "Par un missile fabriqué par sa propre entreprise",
+    "explanation": "Il découvre que ses armes sont aussi vendues à ses ennemis.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0748",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, à qui Tony confie-t-il la direction de Stark Industries ?",
+    "choices": ["Pepper Potts", "James Rhodes", "Happy Hogan", "Natasha Romanoff"],
+    "answer": "Pepper Potts",
+    "explanation": "Persuadé de bientôt mourir, il la nomme PDG.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0749",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), que arrive-t-il à Odin juste après le bannissement de Thor ?",
+    "choices": [
+      "Il sombre dans le « sommeil d'Odin »",
+      "Il est tué par Laufey",
+      "Il part pour Midgard",
+      "Il perd son œil"
+    ],
+    "answer": "Il sombre dans le « sommeil d'Odin »",
+    "explanation": "Loki en profite pour s'emparer du trône.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0750",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, qu'arrive-t-il à Jane Foster à Londres ?",
+    "choices": [
+      "Elle absorbe l'Éther",
+      "Elle est enlevée par Loki",
+      "Elle devient la Puissante Thor",
+      "Elle perd la mémoire"
+    ],
+    "answer": "Elle absorbe l'Éther",
+    "explanation": "Thor l'emmène à Asgard pour tenter de la soigner.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0751",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), que décide le conseil qui dirige le SHIELD pendant la bataille de New York ?",
+    "choices": [
+      "De lancer un missile nucléaire sur la ville",
+      "D'arrêter les Avengers",
+      "De livrer le Tesseract à Loki",
+      "D'évacuer l'Héliporteur"
+    ],
+    "answer": "De lancer un missile nucléaire sur la ville",
+    "explanation": "Nick Fury s'y oppose ; Tony détourne le missile vers le portail.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0752",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America : Le Soldat de l'hiver, qui sort Steve inconscient du fleuve ?",
+    "choices": ["Bucky Barnes", "Sam Wilson", "Natasha Romanoff", "Nick Fury"],
+    "answer": "Bucky Barnes",
+    "explanation": "Le Soldat de l'hiver commence à se souvenir de son ami.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0753",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: Civil War, que fait Steve après que Tony lui a dit que le bouclier ne lui appartenait pas ?",
+    "choices": [
+      "Il le laisse tomber",
+      "Il le donne à Bucky",
+      "Il le brise",
+      "Il le jette dans un lac"
+    ],
+    "answer": "Il le laisse tomber",
+    "explanation": "Le bouclier avait été fabriqué par Howard Stark.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0754",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), pourquoi Stephen Strange a-t-il son accident de voiture ?",
+    "choices": [
+      "Il regarde des dossiers médicaux sur son téléphone en conduisant",
+      "Il est poursuivi par Kaecilius",
+      "Il a bu à une fête",
+      "Ses freins sont sabotés"
+    ],
+    "answer": "Il regarde des dossiers médicaux sur son téléphone en conduisant",
+    "explanation": "Il roulait vite, distrait par les cas qu'on lui proposait.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0755",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, quel est le vrai projet d'Ego ?",
+    "choices": [
+      "Recouvrir l'univers de lui-même grâce à des graines plantées sur des milliers de planètes",
+      "Retrouver Meredith Quill",
+      "Voler les Pierres d’Infinité",
+      "Détruire les Ravageurs"
+    ],
+    "answer": "Recouvrir l'univers de lui-même grâce à des graines plantées sur des milliers de planètes",
+    "explanation": "Il a besoin d'un autre Céleste, son fils Peter, pour mener à bien cette « Expansion ».",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0756",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Spider-Man: Homecoming, où l'avion piloté par le Vautour s'écrase-t-il ?",
+    "choices": [
+      "Sur la plage de Coney Island",
+      "Sur le pont de Brooklyn",
+      "Dans Central Park",
+      "Sur la tour des Avengers"
+    ],
+    "answer": "Sur la plage de Coney Island",
+    "explanation": "Peter sauve Adrian Toomes des flammes.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0757",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, pourquoi Odin avait-il emprisonné Hela et effacé son existence ?",
+    "choices": [
+      "Son ambition de conquête était devenue incontrôlable",
+      "Elle avait tué Frigga",
+      "Elle avait volé Mjolnir",
+      "Elle s'était alliée à Thanos"
+    ],
+    "answer": "Son ambition de conquête était devenue incontrôlable",
+    "explanation": "Elle avait aidé Odin à bâtir son empire par la force.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0758",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, qui avait tué N'Jobu, le père de Killmonger ?",
+    "choices": ["Le roi T'Chaka", "Ulysses Klaue", "Zuri", "T'Challa"],
+    "answer": "Le roi T'Chaka",
+    "explanation": "N'Jobu avait trahi le Wakanda ; T'Chaka a laissé son fils derrière lui à Oakland.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0759",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe, pourquoi Ghost veut-elle s'emparer du laboratoire de Hank Pym ?",
+    "choices": [
+      "Pour utiliser l'énergie quantique de Janet afin de se soigner",
+      "Pour le revendre",
+      "Pour se venger de Scott",
+      "Pour retrouver son père"
+    ],
+    "answer": "Pour utiliser l'énergie quantique de Janet afin de se soigner",
+    "explanation": "Son corps se désagrège sans cesse depuis son accident.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0760",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, pourquoi Wenwu reprend-il les Dix Anneaux après des années de paix ?",
+    "choices": [
+      "À la mort de sa femme, Jiang Li",
+      "Pour combattre Thanos",
+      "Pour protéger Ta Lo",
+      "Sur ordre du Mandarin"
+    ],
+    "answer": "À la mort de sa femme, Jiang Li",
+    "explanation": "Elle a été tuée par des ennemis de Wenwu ; il replonge dans la violence.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0761",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, de quel mal souffre Thena, qui la pousse à attaquer ses proches ?",
+    "choices": ["Le Mahd Wy’ry", "La malédiction du Darkhold", "L'Éther", "Une maladie quantique"],
+    "answer": "Le Mahd Wy’ry",
+    "explanation": "Ses souvenirs accumulés depuis des millénaires la submergent.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0762",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, qu'est-ce qui pousse Gorr à vouloir tuer tous les dieux ?",
+    "choices": [
+      "Son dieu se moque de lui après la mort de sa fille",
+      "Thor a détruit sa planète",
+      "Hela lui a donné ses pouvoirs",
+      "Zeus a volé son épée"
+    ],
+    "answer": "Son dieu se moque de lui après la mort de sa fille",
+    "explanation": "Rapu, le dieu qu'il vénérait, ignore sa souffrance et se rit de lui.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0763",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe : Quantumania, pourquoi Kang est-il prisonnier du Royaume quantique ?",
+    "choices": [
+      "Il a été exilé par d'autres variantes de lui-même",
+      "Janet l’y a enfermé",
+      "La TVA l’a capturé",
+      "Il s’y cache des Avengers"
+    ],
+    "answer": "Il a été exilé par d'autres variantes de lui-même",
+    "explanation": "Les autres Kang le jugeaient trop dangereux.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0764",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin des Gardiens de la Galaxie Vol. 3, qui sauve Peter Quill, en train de mourir dans le vide spatial ?",
+    "choices": ["Adam Warlock", "Rocket", "Gamora", "Cosmo"],
+    "answer": "Adam Warlock",
+    "explanation": "Celui qui était venu pour les détruire rend enfin la pareille aux Gardiens.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0765",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de The Marvels, quelle héroïne Kamala Khan va-t-elle recruter pour former une équipe de jeunes héros ?",
+    "choices": ["Kate Bishop", "Riri Williams", "America Chavez", "Cassie Lang"],
+    "answer": "Kate Bishop",
+    "explanation": "Une scène qui annonce de futures Young Avengers.",
+    "tags": ["film:the-marvels"]
+  },
+  {
+    "id": "mcu-0766",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, quelle variante de Wolverine Deadpool finit-il par recruter ?",
+    "choices": [
+      "Le « pire » Wolverine, qui a laissé tomber les siens",
+      "Un Wolverine enfant",
+      "Un Wolverine zombie",
+      "Le Wolverine de son propre univers"
+    ],
+    "answer": "Le « pire » Wolverine, qui a laissé tomber les siens",
+    "explanation": "Ce Logan porte le poids d'avoir abandonné les X-Men de son univers.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0767",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de Thunderbolts*, sous quel nom Valentina présente-t-elle l'équipe au public ?",
+    "choices": [
+      "Les nouveaux Avengers",
+      "Les Thunderbolts",
+      "Les Défenseurs",
+      "Les Vengeurs secrets"
+    ],
+    "answer": "Les nouveaux Avengers",
+    "explanation": "Un nom pompeux qui surprend tout le monde, à commencer par l'équipe.",
+    "tags": ["film:thunderbolts"]
+  },
+  {
+    "id": "mcu-0768",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les 4 Fantastiques : Premiers pas, quel heureux événement vit la famille pendant la menace de Galactus ?",
+    "choices": [
+      "La naissance du fils de Sue et Reed",
+      "Le mariage de Johnny",
+      "La guérison de Ben",
+      "La fondation des Avengers"
+    ],
+    "answer": "La naissance du fils de Sue et Reed",
+    "explanation": "Le bébé, Franklin, devient l'enjeu de toute l'histoire.",
+    "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0769",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, que gagne Monica Rambeau en traversant à nouveau la barrière de Westview ?",
+    "choices": [
+      "Des pouvoirs",
+      "La mémoire de Wanda",
+      "Une variante d’elle-même",
+      "Un poste au SWORD"
+    ],
+    "answer": "Des pouvoirs",
+    "explanation": "Sa structure cellulaire est réécrite : elle peut désormais percevoir et manipuler l'énergie.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0770",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Comment se termine la saison 2 de Loki ?",
+    "choices": [
+      "Loki prend place au bout du temps pour maintenir les lignes temporelles",
+      "Loki retourne à Asgard",
+      "Loki devient agent de la TVA",
+      "Loki disparaît dans le Vide"
+    ],
+    "answer": "Loki prend place au bout du temps pour maintenir les lignes temporelles",
+    "explanation": "Il accepte sa « glorieuse destinée » en tenant ensemble les branches du multivers.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0771",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Agatha All Along, quelle est la véritable identité de l'adolescent surnommé Teen ?",
+    "choices": [
+      "Billy, le fils de Wanda, réincarné",
+      "Le fils d’Agatha",
+      "Pietro Maximoff",
+      "Une variante de Loki"
+    ],
+    "answer": "Billy, le fils de Wanda, réincarné",
+    "explanation": "Ses pouvoirs et ses souvenirs se réveillent pendant le voyage sur la route.",
+    "tags": ["serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0772",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de la série Hawkeye, qu'arrive-t-il à Eleanor Bishop, la mère de Kate ?",
+    "choices": [
+      "Elle est arrêtée",
+      "Elle s’enfuit à Madripoor",
+      "Elle devient la nouvelle Caïd",
+      "Elle rejoint le SHIELD"
+    ],
+    "answer": "Elle est arrêtée",
+    "explanation": "Ses liens avec le Caïd sont révélés au grand jour.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0773",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin de la série Miss Marvel, que révèle l'analyse des gènes de Kamala ?",
+    "choices": ["Une mutation", "Des gènes kree", "Des gènes skrulls", "Un lien avec Asgard"],
+    "answer": "Une mutation",
+    "explanation": "Bruno remarque quelque chose d'inhabituel dans son ADN.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0774",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, chez qui Steve et Natasha trouvent-ils refuge quand HYDRA les traque ?",
+    "choices": ["Sam Wilson", "Peggy Carter", "Nick Fury", "Sharon Carter"],
+    "answer": "Sam Wilson",
+    "explanation": "Sam les accueille et décide de les aider avec ses ailes.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
   }
 ]
