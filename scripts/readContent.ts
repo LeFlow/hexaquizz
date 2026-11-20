@@ -30,5 +30,9 @@ export function readContent(contentDir: string): RawContent {
         questionFiles: files.map((file) => ({ file, data: readJson(join(questionsDir, file)) })),
       };
     });
-  return { categories: readJson(join(contentDir, 'categories.json')), packs };
+  return {
+    categories: readJson(join(contentDir, 'categories.json')),
+    coop: readJson(join(contentDir, 'coop.json')),
+    packs,
+  };
 }

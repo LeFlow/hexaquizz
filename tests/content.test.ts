@@ -1,10 +1,11 @@
 /**
  * Vérifie le VRAI contenu du dépôt : `npm test` échoue si un pack est invalide.
  */
+import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { CATEGORY_IDS } from '../src/content/categories';
-import { themePacks, universalCategories } from '../src/content/loader';
+import { defaultCoop, themePacks, universalCategories } from '../src/content/loader';
 import { validateContent } from '../src/content/validate';
 import { readContent } from '../scripts/readContent';
 
@@ -55,5 +56,24 @@ describe('chargeur navigateur (import.meta.glob)', () => {
 
   it('charge les 6 catégories universelles', () => {
     expect(universalCategories.map((c) => c.id)).toEqual([...CATEGORY_IDS]);
+  });
+});
+
+describe('mode coopératif (vrai contenu)', () => {
+  it('le MCU a un adversaire et l’adversaire générique est chargé', () => {
+    const mcu = result.packs.find((p) => p.theme.id === 'mcu')!;
+    expect(mcu.theme.coop?.antagonist.name).toBe('Thanos');
+    expect(result.defaultCoop).not.toBeNull();
+    expect(defaultCoop?.antagonist.name).toBe(result.defaultCoop?.antagonist.name);
+  });
+
+  it('le moteur ne contient aucun vocabulaire du MCU', () => {
+    const files = readdirSync(resolve(import.meta.dirname, '..', 'src', 'engine')).filter(
+      (f) => f.endsWith('.ts') && !f.endsWith('.test.ts'),
+    );
+    for (const f of files) {
+      const code = readFileSync(resolve(import.meta.dirname, '..', 'src', 'engine', f), 'utf8');
+      expect(code, f).not.toMatch(/thanos|gant|infinit/i);
+    }
   });
 });

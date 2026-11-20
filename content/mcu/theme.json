@@ -62,5 +62,23 @@
     "tokens": "gemmes",
     "winTitle": "Tu as réuni toutes les gemmes !",
     "feminine": true
+  },
+  "coop": {
+    "antagonist": {
+      "name": "Thanos",
+      "description": "Le Titan fou, en quête des six Pierres d'Infinité.",
+      "icon": "🟣"
+    },
+    "goalLabel": "le Gant de l'Infini",
+    "goalIcon": "🧤",
+    "trackLabel": "La marche de Thanos",
+    "stageMessages": {
+      "start": "Thanos se met en quête des Pierres d'Infinité.",
+      "middle": "Thanos se rapproche du Gant de l'Infini.",
+      "danger": "Le Titan fou n'est plus très loin de son but…",
+      "last": "Encore une erreur, et Thanos claquera des doigts."
+    },
+    "victoryMessage": "Les Pierres sont hors de sa portée : Thanos repart les mains vides.",
+    "defeatMessage": "Thanos a réuni les Pierres et claque des doigts : la moitié de toute vie disparaît."
   }
 }

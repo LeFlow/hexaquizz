@@ -1,6 +1,6 @@
-import type { CategorySkin, Question, Theme } from './schema';
+import type { CategorySkin, CoopSkin, Question, Theme } from './schema';
 
-export type { CategorySkin, Question, Theme };
+export type { CategorySkin, CoopSkin, Question, Theme };
 
 /** Un pack de thème chargé : métadonnées + toutes ses questions. */
 export interface ThemePack {
@@ -12,6 +12,8 @@ export interface ThemePack {
 export interface RawContent {
   /** Contenu de content/categories.json */
   categories: unknown;
+  /** Contenu de content/coop.json (adversaire générique du mode coopératif). */
+  coop: unknown;
   packs: RawPack[];
 }
 

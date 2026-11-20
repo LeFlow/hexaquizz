@@ -1,0 +1,18 @@
+{
+  "antagonist": {
+    "name": "Le Chaos",
+    "description": "Une force aveugle qui défait tout ce qu'elle touche.",
+    "icon": "🌀"
+  },
+  "goalLabel": "le cœur du monde",
+  "goalIcon": "💠",
+  "trackLabel": "La marée du Chaos",
+  "stageMessages": {
+    "start": "Le Chaos s'éveille au loin. Rien n'est encore perdu.",
+    "middle": "La marée du Chaos monte : chaque erreur la rapproche.",
+    "danger": "Le Chaos gronde aux portes du monde…",
+    "last": "Encore une erreur, et le Chaos engloutira tout."
+  },
+  "victoryMessage": "L'équipe a tenu bon : le Chaos reflue, le monde est sauvé.",
+  "defeatMessage": "Le Chaos a atteint le cœur du monde. Tout est à reconstruire."
+}

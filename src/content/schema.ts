@@ -53,6 +53,29 @@ export const themeSchema = z.strictObject({
     /** Le mot du jeton est féminin (« la gemme ») : accorde les articles. */
     feminine: z.boolean().optional(),
   }),
+  /** Mode coopératif : adversaire du thème. Facultatif (sinon adversaire générique). */
+  coop: z.lazy(() => coopSchema).optional(),
+});
+
+/**
+ * Habillage du mode coopératif : l'adversaire, son but et sa piste, les messages
+ * d'ambiance selon son avancement, et les messages de fin.
+ */
+export const coopSchema = z.strictObject({
+  antagonist: z.strictObject({
+    name: text,
+    description: text,
+    /** Emoji ou court symbole (jamais d'image sous droit d'auteur). */
+    icon: text,
+  }),
+  /** Ce que l'adversaire cherche à atteindre (au bout de la piste). */
+  goalLabel: text,
+  goalIcon: text,
+  /** Nom de la piste de progression. */
+  trackLabel: text,
+  stageMessages: z.strictObject({ start: text, middle: text, danger: text, last: text }),
+  victoryMessage: text,
+  defeatMessage: text,
 });
 
 const baseQuestion = {
@@ -91,4 +114,5 @@ export const questionFileSchema = z.array(questionSchema);
 
 export type CategorySkin = z.infer<typeof categorySkinSchema>;
 export type Theme = z.infer<typeof themeSchema>;
+export type CoopSkin = z.infer<typeof coopSchema>;
 export type Question = z.infer<typeof questionSchema>;

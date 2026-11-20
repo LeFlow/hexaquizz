@@ -4,11 +4,14 @@
  */
 import type { ZodError } from 'zod';
 import { CATEGORY_IDS, DIFFICULTIES } from './categories';
+import { COOP_BALANCE } from '../engine/balance';
 import {
+  coopSchema,
   questionSchema,
   themeSchema,
   universalCategoriesSchema,
   type CategorySkin,
+  type CoopSkin,
   type Question,
 } from './schema';
 import type { RawContent, ThemePack } from './types';
@@ -26,8 +29,16 @@ export interface ValidationResult {
   errors: ContentIssue[];
   warnings: ContentIssue[];
   universalCategories: CategorySkin[];
+  /** Adversaire générique du mode coopératif (content/coop.json), si valide. */
+  defaultCoop: CoopSkin | null;
   packs: ThemePack[];
 }
+
+/**
+ * Questions nécessaires par catégorie pour une partie coopérative sur la piste par défaut
+ * la plus longue (niveau facile), avec une bonne réponse par catégorie.
+ */
+export const COOP_QUESTIONS_NEEDED = 1 + COOP_BALANCE.trackLength.facile - 1;
 
 const normalize = (s: string) => s.trim().toLowerCase();
 
@@ -105,6 +116,12 @@ export function validateContent(raw: RawContent): ValidationResult {
     errors.push(...zodIssues('content/categories.json', cats.error));
   }
 
+  // 1 bis. Adversaire générique du mode coopératif
+  let defaultCoop: CoopSkin | null = null;
+  const coop = coopSchema.safeParse(raw.coop);
+  if (coop.success) defaultCoop = coop.data;
+  else errors.push(...zodIssues('content/coop.json', coop.error));
+
   if (raw.packs.length === 0) errors.push({ where: 'content/', message: 'aucun pack de thème' });
 
   // 2. Packs
@@ -173,10 +190,21 @@ export function validateContent(raw: RawContent): ValidationResult {
       }
     }
 
+    // 4. Mode coopératif : assez de questions dans chaque catégorie ? (avertissement)
+    for (const category of CATEGORY_IDS) {
+      const count = questions.filter((q) => q.category === category).length;
+      if (count > 0 && count < COOP_QUESTIONS_NEEDED) {
+        warnings.push({
+          where: `content/${pack.dir}`,
+          message: `mode coopératif : ${count} question(s) en « ${category} », il en faut jusqu'à ${COOP_QUESTIONS_NEEDED} pour la piste la plus longue`,
+        });
+      }
+    }
+
     if (theme) packs.push({ theme, questions });
   }
 
-  return { errors, warnings, universalCategories, packs };
+  return { errors, warnings, universalCategories, defaultCoop, packs };
 }
 
 /** Statistiques d'un pack : nombre de questions par catégorie × difficulté, et par type. */

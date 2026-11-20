@@ -23,6 +23,17 @@ const theme = (id = 'test') => ({
   vocabulary: { token: 'jeton', tokens: 'jetons', winTitle: 'Bravo !' },
 });
 
+/** Bloc « coop » valide (adversaire générique ou bloc d'un thème). */
+const coop = () => ({
+  antagonist: { name: 'Le Rival', description: 'Un adversaire de test.', icon: '😈' },
+  goalLabel: 'le trophée',
+  goalIcon: '🏆',
+  trackLabel: 'La course du Rival',
+  stageMessages: { start: 'Début.', middle: 'Milieu.', danger: 'Danger.', last: 'Dernière.' },
+  victoryMessage: 'Gagné.',
+  defeatMessage: 'Perdu.',
+});
+
 let counter = 0;
 /** Question QCM valide ; une valeur `undefined` dans `overrides` supprime le champ. */
 const qcm = (overrides: Record<string, unknown> = {}) => {
@@ -43,10 +54,15 @@ const qcm = (overrides: Record<string, unknown> = {}) => {
 };
 
 /** Un pack valide : une question par catégorie, plus des questions supplémentaires. */
-function content(extra: unknown[] = [], themeData: unknown = theme()): RawContent {
+function content(
+  extra: unknown[] = [],
+  themeData: unknown = theme(),
+  coopData: unknown = coop(),
+): RawContent {
   const base = CATEGORY_IDS.map((category) => qcm({ category }));
   return {
     categories: skins(),
+    coop: coopData,
     packs: [
       {
         dir: 'test',
@@ -143,6 +159,43 @@ describe('validateContent', () => {
   it('avertit (sans erreur) quand une catégorie a peu de questions', () => {
     const result = validateContent(content());
     expect(result.errors).toEqual([]);
-    expect(result.warnings.length).toBe(CATEGORY_IDS.length);
+    const lean = result.warnings.filter((w) => w.message.includes('conseillé'));
+    expect(lean).toHaveLength(CATEGORY_IDS.length);
+  });
+});
+
+describe('mode coopératif', () => {
+  it('accepte un thème avec un bloc « coop » valide', () => {
+    const result = validateContent(content([], { ...theme(), coop: coop() }));
+    expect(result.errors).toEqual([]);
+    expect(result.packs[0]!.theme.coop?.antagonist.name).toBe('Le Rival');
+  });
+
+  it('accepte un thème sans bloc « coop » (adversaire générique)', () => {
+    const result = validateContent(content());
+    expect(result.errors).toEqual([]);
+    expect(result.packs[0]!.theme.coop).toBeUndefined();
+    expect(result.defaultCoop?.trackLabel).toBe('La course du Rival');
+  });
+
+  it('refuse un bloc « coop » incomplet ou avec un champ inconnu', () => {
+    const incomplete = coop() as Record<string, unknown>;
+    incomplete.stageMessages = { start: 'a', middle: 'b', danger: 'c' };
+    expect(messages(content([], { ...theme(), coop: incomplete }))).toMatch(/stageMessages.last/);
+    expect(messages(content([], { ...theme(), coop: { ...coop(), boss: 'x' } }))).toMatch(/boss/);
+    expect(messages(content([], { ...theme(), coop: { ...coop(), goalLabel: ' ' } }))).toMatch(
+      /goalLabel/,
+    );
+  });
+
+  it('refuse un adversaire générique (content/coop.json) invalide', () => {
+    const result = validateContent(content([], theme(), { antagonist: { name: 'X' } }));
+    expect(result.defaultCoop).toBeNull();
+    expect(result.errors.some((e) => e.where === 'content/coop.json')).toBe(true);
+  });
+
+  it('avertit quand une catégorie manque de questions pour une partie coopérative', () => {
+    const result = validateContent(content());
+    expect(result.warnings.some((w) => w.message.includes('mode coopératif'))).toBe(true);
   });
 });

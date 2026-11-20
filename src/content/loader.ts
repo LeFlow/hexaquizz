@@ -3,7 +3,7 @@
  * Ajouter un dossier content/<id>/ suffit : aucun code à modifier.
  * Le contenu est validé en amont (script, tests, build) : ici on ne fait que l'assembler.
  */
-import type { CategorySkin, Question, Theme, ThemePack } from './types';
+import type { CategorySkin, CoopSkin, Question, Theme, ThemePack } from './types';
 
 const themeModules = import.meta.glob<Theme>('/content/*/theme.json', {
   eager: true,
@@ -35,3 +35,11 @@ export const themePacks: ThemePack[] = Object.entries(themeModules)
     return { theme, questions };
   })
   .sort((a, b) => a.theme.name.localeCompare(b.theme.name, 'fr'));
+
+const coopModule = import.meta.glob<CoopSkin>('/content/coop.json', {
+  eager: true,
+  import: 'default',
+});
+
+/** Adversaire générique du mode coopératif (thèmes sans bloc « coop », ou mélange). */
+export const defaultCoop: CoopSkin | undefined = Object.values(coopModule)[0];
