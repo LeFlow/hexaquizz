@@ -3197,5 +3197,73 @@
     "answer": "Immigrant Song",
     "explanation": "Son texte évoque justement les terres du Nord et les dieux.",
     "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-1275",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, comment Everett Ross est-il gravement blessé ?",
+    "choices": [
+      "Il s'interpose pour protéger Nakia d'une balle",
+      "Il tombe d’un avion",
+      "Il est blessé par Klaue en Corée",
+      "Il affronte Killmonger"
+    ],
+    "answer": "Il s'interpose pour protéger Nakia d'une balle",
+    "explanation": "Shuri le soigne en une nuit grâce à la technologie wakandaise.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1282",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, que Gamora fait-elle promettre à Peter Quill ?",
+    "choices": [
+      "De la tuer si Thanos la capture",
+      "De retourner sur Terre",
+      "De détruire l’Orbe",
+      "De protéger Nébula"
+    ],
+    "answer": "De la tuer si Thanos la capture",
+    "explanation": "Elle sait où se trouve la Pierre de l’Âme et refuse de la livrer.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1284",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, quelle phrase Steve Rogers prononce-t-il pour tromper les agents dans l'ascenseur ?",
+    "choices": [
+      "« Hail Hydra »",
+      "« Avengers, rassemblement »",
+      "« Je peux faire ça toute la journée »",
+      "« Je suis Groot »"
+    ],
+    "answer": "« Hail Hydra »",
+    "explanation": "Il récupère ainsi le sceptre sans combat.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1290",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, que dit Morgan à son père pour lui dire qu'elle l'aime ?",
+    "choices": [
+      "« Je t’aime 3000 »",
+      "« Je t’aime à l’infini »",
+      "« Je t’aime plus que tout »",
+      "« Je t’aime 1000 »"
+    ],
+    "answer": "« Je t’aime 3000 »",
+    "explanation": "Tony reprend la formule dans son message d’adieu.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

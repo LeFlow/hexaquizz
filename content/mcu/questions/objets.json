@@ -1889,5 +1889,97 @@
     "answer": "Une poupée troll",
     "explanation": "Yondu ne découvre la supercherie qu’une fois parti.",
     "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1274",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, d'où vient le vibranium du Wakanda ?",
+    "choices": [
+      "D'une météorite tombée il y a très longtemps",
+      "D’une mine creusée par les Kree",
+      "D’un cadeau d’Odin",
+      "D’une plante sacrée"
+    ],
+    "answer": "D'une météorite tombée il y a très longtemps",
+    "explanation": "Sa découverte est à l’origine de l’histoire du Wakanda.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1278",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, comment s'appelle le vaisseau de Thanos ?",
+    "choices": ["Le Sanctuaire II", "Le Dark Aster", "Le Statesman", "Le Benatar"],
+    "answer": "Le Sanctuaire II",
+    "explanation": "Il surgit devant le vaisseau des Asgardiens au tout début du film.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1279",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, comment Thanos obtient-il la Pierre de l'Espace ?",
+    "choices": [
+      "En écrasant le Tesseract",
+      "En la volant à Odin",
+      "En la gagnant contre le Collectionneur",
+      "En l’arrachant à Vision"
+    ],
+    "answer": "En écrasant le Tesseract",
+    "explanation": "Loki lui avait remis le cube pour sauver Thor.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1283",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, en quoi Thanos transforme-t-il le tir de Peter Quill sur Knowhere ?",
+    "choices": ["En bulles", "En fleurs", "En papillons", "En flocons"],
+    "answer": "En bulles",
+    "explanation": "Il utilise la Pierre de la Réalité, déjà en sa possession.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1287",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, quelle forme mathématique aide Tony à résoudre le voyage dans le temps ?",
+    "choices": [
+      "Un ruban de Möbius",
+      "Une spirale de Fibonacci",
+      "Un triangle de Penrose",
+      "Une fractale de Mandelbrot"
+    ],
+    "answer": "Un ruban de Möbius",
+    "explanation": "Il teste ensuite la modélisation sur une photo de Peter Parker.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1291",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lors des funérailles de Tony dans Avengers: Endgame, que Pepper fait-elle flotter sur le lac ?",
+    "choices": [
+      "Son premier réacteur Arc, sur une couronne de fleurs",
+      "Son casque d’Iron Man",
+      "Le Gant de l’Infini",
+      "Une photo de Morgan"
+    ],
+    "answer": "Son premier réacteur Arc, sur une couronne de fleurs",
+    "explanation": "Celui que Pepper avait fait encadrer : la preuve que Tony avait un cœur.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

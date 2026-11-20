@@ -4723,5 +4723,118 @@
     "answer": "Howard le canard",
     "explanation": "Un canard anthropomorphe des comics Marvel.",
     "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1270",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Black Panther, quel surnom les enfants wakandais donnent-ils à Bucky Barnes ?",
+    "choices": ["Le Loup blanc", "Le Soldat d’hiver", "Le Fantôme", "Le Lion d’argent"],
+    "answer": "Le Loup blanc",
+    "explanation": "Bucky se remet au Wakanda, loin de son passé.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1271",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, que représentent les scarifications sur le corps de Killmonger ?",
+    "choices": [
+      "Chacune des personnes qu’il a tuées",
+      "Les tribus du Wakanda",
+      "Ses années de captivité",
+      "Les étoiles du ciel wakandais"
+    ],
+    "answer": "Chacune des personnes qu’il a tuées",
+    "explanation": "Il en porte une pour chaque victime, dont il fait le compte.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1272",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quelle actrice joue la reine Ramonda dans Black Panther ?",
+    "choices": ["Angela Bassett", "Lupita Nyong’o", "Danai Gurira", "Letitia Wright"],
+    "answer": "Angela Bassett",
+    "explanation": "Elle reprend le rôle dans Wakanda Forever.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1273",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel acteur joue M'Baku dans Black Panther ?",
+    "choices": ["Winston Duke", "Daniel Kaluuya", "Sterling K. Brown", "Forest Whitaker"],
+    "answer": "Winston Duke",
+    "explanation": "Le chef des Jabari devient ensuite un allié précieux.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1276",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, quel membre de l'Ordre noir est le compagnon de Proxima Midnight ?",
+    "choices": ["Corvus Glaive", "Ebony Maw", "Cull Obsidian", "Thanos"],
+    "answer": "Corvus Glaive",
+    "explanation": "Vision le blesse grièvement à Édimbourg.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1277",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, qui tente de retirer la Pierre de l'Esprit du front de Vision sans le tuer ?",
+    "choices": ["Shuri", "Bruce Banner", "Tony Stark", "Helen Cho"],
+    "answer": "Shuri",
+    "explanation": "L’opération est interrompue par l’attaque des troupes de Thanos.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1285",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, avec qui Bruce Banner négocie-t-il pour obtenir la Pierre du Temps en 2012 ?",
+    "choices": ["L'Ancien", "Doctor Strange", "Wong", "Mordo"],
+    "answer": "L'Ancien",
+    "explanation": "Elle accepte en échange de la promesse de rapporter la Pierre.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1286",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, qui Tony Stark rencontre-t-il au Camp Lehigh en 1970 ?",
+    "choices": ["Son père, Howard Stark", "Peggy Carter", "Nick Fury", "Arnim Zola"],
+    "answer": "Son père, Howard Stark",
+    "explanation": "Howard attend la naissance de son fils : Tony.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-1288",
+    "theme": "mcu",
+    "category": "personnages",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, comment s'appelle l'armure que porte Pepper Potts lors de la bataille finale ?",
+    "choices": ["Rescue", "Iron Patriot", "Mark 85", "Iron Heart"],
+    "answer": "Rescue",
+    "explanation": "Tony l’avait conçue pour elle.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

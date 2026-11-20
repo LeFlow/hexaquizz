@@ -1869,5 +1869,58 @@
     "answer": "La tête coupée d'un Céleste",
     "explanation": "On y exploite les restes de cet être géant comme une mine.",
     "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-1269",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène en milieu de générique de Black Panther, où T'Challa annonce-t-il que le Wakanda va s'ouvrir au monde ?",
+    "choices": [
+      "Aux Nations unies, à Vienne",
+      "À la Maison-Blanche",
+      "À Oakland",
+      "Au siège du SHIELD"
+    ],
+    "answer": "Aux Nations unies, à Vienne",
+    "explanation": "Un délégué demande, moqueur, ce qu’un pays de fermiers pourrait offrir.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-1280",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, où Thanos s'empare-t-il de la Pierre de la Réalité ?",
+    "choices": ["Sur Knowhere, chez le Collectionneur", "Sur Vormir", "À Asgard", "Sur Titan"],
+    "answer": "Sur Knowhere, chez le Collectionneur",
+    "explanation": "Il fait croire aux Gardiens qu’il est encore en train de piller les lieux.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1281",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Sur quelle planète Thanos a-t-il obtenu la Pierre du Pouvoir, juste avant le début d'Avengers: Infinity War ?",
+    "choices": ["Xandar", "Morag", "Titan", "Sakaar"],
+    "answer": "Xandar",
+    "explanation": "Le Nova Corps y gardait la Pierre ; Thor l’apprend aux Gardiens.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-1289",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Endgame, comment Thanos appelle-t-il la planète où il s'est retiré ?",
+    "choices": ["Le Jardin", "Titan", "Le Paradis", "Vormir"],
+    "answer": "Le Jardin",
+    "explanation": "Il y a détruit les Pierres pour qu’on ne puisse pas annuler son geste.",
+    "tags": ["film:avengers-endgame"]
   }
 ]

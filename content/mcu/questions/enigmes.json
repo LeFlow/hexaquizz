@@ -2262,5 +2262,22 @@
     "answer": "Avengers",
     "explanation": "Natasha est en mission en Russie quand Coulson l’appelle.",
     "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-1292",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai adoré la scène où deux héros cachés regardent un type danser tout seul avec son casque sur les oreilles… sans entendre la moindre musique. »",
+    "choices": [
+      "Avengers: Endgame",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "Sur Morag, Nébula et Rhodey observent Peter Quill de 2014, qu’ils assomment ensuite.",
+    "tags": ["film:avengers-endgame"]
   }
 ]
