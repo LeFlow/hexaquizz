@@ -134,12 +134,16 @@ export function SetupScreen(props: Props) {
             <legend class="field__label">{t.setup.difficulty}</legend>
             <div class="checks">
               {DIFFICULTIES.map((d) => (
-                <label key={d} class="check">
+                <label key={d} class={`chip${config.difficulties.includes(d) ? ' chip--on' : ''}`}>
                   <input
+                    class="sr-only"
                     type="checkbox"
                     checked={config.difficulties.includes(d)}
                     onChange={() => toggleDifficulty(d)}
                   />
+                  <span class="chip__mark" aria-hidden="true">
+                    {config.difficulties.includes(d) ? '✓' : ''}
+                  </span>
                   {t.difficulty[d]}
                 </label>
               ))}

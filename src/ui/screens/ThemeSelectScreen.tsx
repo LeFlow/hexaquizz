@@ -47,13 +47,18 @@ export function ThemeSelectScreen({ packs, initial, onPreview, onContinue, onBac
             const checked = selected.includes(theme.id);
             return (
               <label key={theme.id} class={`theme-card${checked ? ' theme-card--selected' : ''}`}>
+                {/* Vraie case, invisible mais utilisable au clavier et par les lecteurs d'écran. */}
                 <input
+                  class="sr-only"
                   type="checkbox"
                   name="theme"
                   value={theme.id}
                   checked={checked}
                   onChange={() => toggle(theme.id)}
                 />
+                <span class="theme-card__check" aria-hidden="true">
+                  {checked ? '✓' : ''}
+                </span>
                 <span class="theme-card__body">
                   <span class="theme-card__name">
                     <span aria-hidden="true">{theme.style.emblem ?? '✨'} </span>

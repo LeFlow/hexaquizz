@@ -780,3 +780,93 @@
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+
+/* ---------- Cases à cocher stylées (cartes de thème, pastilles de difficulté) ---------- */
+.theme-card {
+  position: relative;
+  padding-right: 3.25rem;
+  transition:
+    border-color var(--duration) ease,
+    box-shadow var(--duration) ease;
+}
+
+.theme-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, var(--surface-2));
+}
+
+.theme-card--selected {
+  box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* La carte entière est cliquable : le focus clavier s'affiche sur la carte. */
+.theme-card:focus-within,
+.chip:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.theme-card__check {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 2px solid color-mix(in srgb, var(--text) 35%, transparent);
+  border-radius: 50%;
+  font-weight: 800;
+  transition:
+    background-color var(--duration) ease,
+    transform var(--duration) ease;
+}
+
+.theme-card--selected .theme-card__check {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+  animation: pop 300ms ease-out;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.35rem 1rem 0.35rem 0.5rem;
+  border: 2px solid var(--surface-2);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color var(--duration) ease,
+    border-color var(--duration) ease;
+}
+
+.chip:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, var(--surface-2));
+}
+
+.chip--on {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+}
+
+.chip__mark {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid color-mix(in srgb, var(--text) 35%, transparent);
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.chip--on .chip__mark {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
