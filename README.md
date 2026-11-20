@@ -6,6 +6,16 @@ Jeu de société de culture générale dans le navigateur : de 2 à 6 joueurs, s
 (ordinateur, tablette ou téléphone), répondent à des questions pour réunir 6 jetons, un par catégorie.
 Le jeu est conçu pour accueillir plusieurs **thèmes** et les mélanger dans une même partie.
 
+## Fonctionnalités
+
+- 2 à 6 joueurs sur le même écran, dé de catégorie, 5 types de questions (QCM, vrai/faux,
+  énigme emoji, « avis à chaud », question ouverte validée par l'animateur), chrono facultatif.
+- **Mélange de thèmes** : coche plusieurs thèmes ; le dé tire équitablement dans chacun et chaque
+  question affiche le badge de son thème.
+- **Sauvegarde automatique** : la partie en cours est enregistrée dans le navigateur à chaque coup.
+  Si l'onglet se ferme, « Reprendre la partie » apparaît sur l'accueil. Les derniers joueurs,
+  thèmes et réglages sont mémorisés.
+
 ## Prérequis
 
 - [Node.js](https://nodejs.org/) 20 ou plus récent (avec npm)
@@ -69,6 +79,7 @@ Tous les thèmes partagent **6 catégories universelles** : `personnages`, `lieu
 {
   "id": "mon-theme",
   "name": "Mon thème",
+  "shortName": "Thème",
   "description": "Une phrase de présentation.",
   "version": "1.0.0",
   "categories": [
@@ -92,6 +103,7 @@ Tous les thèmes partagent **6 catégories universelles** : `personnages`, `lieu
 - `style.token` : forme du jeton à collecter : `gemme`, `cercle` ou `etoile`.
 - `style.backdrop` (facultatif) : fond d'ambiance dessiné par le jeu : `cosmos`, `aurore` ou `uni`.
 - `style.emblem` (facultatif) : emoji affiché à côté du nom du thème dans le bandeau.
+- `shortName` (facultatif) : nom court affiché sur les questions en mode mélange et dans le bandeau.
 
 ### 3. Écrire les questions
 

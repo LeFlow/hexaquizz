@@ -18,6 +18,10 @@ export const t = {
     tagline: GAME.tagline,
     menu: 'Menu principal',
     newGame: 'Nouvelle partie',
+    resume: 'Reprendre la partie',
+    resumeInfo: (players: string, theme: string, date: string) =>
+      `${players} · ${theme} · sauvegardée le ${date}`,
+    newGameWarning: 'Une nouvelle partie remplacera la partie sauvegardée.',
     rules: 'Règles du jeu',
     version: `Version ${GAME.version}`,
   },
@@ -38,7 +42,10 @@ export const t = {
   },
 
   themes: {
-    title: 'Choisis un thème',
+    title: 'Choisis un ou plusieurs thèmes',
+    hint: 'Coche plusieurs thèmes pour les mélanger dans la même partie.',
+    mixInfo: (n: number) => `Mélange de ${n} thèmes : les questions alternent entre eux.`,
+    pickOne: 'Choisis au moins un thème.',
     questions: (n: number) => `${n} questions`,
     continue: 'Continuer',
     none: 'Aucun thème disponible.',
@@ -115,8 +122,8 @@ export const t = {
 
   game: {
     quit: 'Quitter',
-    quitConfirm: 'Quitter la partie en cours ?',
-    quitYes: 'Oui, quitter',
+    quitConfirm: 'Revenir à l’accueil ? La partie reste sauvegardée.',
+    quitYes: 'Oui, revenir à l’accueil',
     scoreboard: 'Scores',
     turnOf: (name: string) => `Au tour ${de(name)}`,
     yourTurn: 'à toi',
@@ -137,6 +144,7 @@ export const t = {
 
   question: {
     bonus: 'Question bonus',
+    themeTag: (name: string) => `Thème : ${name}`,
     bonusHint: (tok: string) =>
       `Tu as déjà ce ${tok} : une bonne réponse te laisse choisir la suite.`,
     difficulty: (label: string) => `Difficulté : ${label}`,

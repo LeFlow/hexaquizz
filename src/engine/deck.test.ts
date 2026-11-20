@@ -88,3 +88,25 @@ describe('réponses', () => {
     expect(hasChoices(makeQuestion('lieux', 1, 'ouverte'))).toBe(false);
   });
 });
+
+describe('mélange de thèmes', () => {
+  it('tire équitablement entre un gros et un petit thème', () => {
+    const big = Array.from({ length: 40 }, () => makeQuestion('lieux', 1, 'qcm', 'gros'));
+    const small = Array.from({ length: 4 }, () => makeQuestion('lieux', 1, 'qcm', 'petit'));
+    const bank = createQuestionBank(
+      [
+        { theme: { id: 'gros' } as never, questions: big },
+        { theme: { id: 'petit' } as never, questions: small },
+      ],
+      ['gros', 'petit'],
+    );
+    let smallCount = 0;
+    for (let seed = 0; seed < 400; seed++) {
+      const [draw] = drawQuestion(bank, 'lieux', [1], [], seed);
+      if (draw!.question.theme === 'petit') smallCount++;
+    }
+    // Sans équilibrage on aurait ~9 % ; avec, ~50 %.
+    expect(smallCount).toBeGreaterThan(150);
+    expect(smallCount).toBeLessThan(250);
+  });
+});

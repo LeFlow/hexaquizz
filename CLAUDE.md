@@ -34,7 +34,9 @@ Autres fichiers clés :
   dans le code (le titre HTML est injecté par `vite.config.ts`).
 - `src/i18n/fr.ts` — **tous les textes d'interface**. Pas de texte en dur dans les composants.
 - `src/content/` — schéma, validation et chargement des packs.
-- `src/storage/` — sauvegarde/reprise (format versionné, on stocke des ids, pas le texte des questions).
+- `src/storage/save.ts` — sauvegarde `localStorage` (clés préfixées par `STORAGE_PREFIX`) : partie en
+  cours (`saveGame` à chaque coup, `loadGame` vérifie qu'elle est encore jouable avec le contenu
+  actuel, sinon l'ignore) et préférences (thèmes, joueurs, réglages). Tout accès est en try/catch.
 
 ## Modèle de jeu (décisions validées)
 
@@ -48,6 +50,8 @@ Autres fichiers clés :
 - Questions ouvertes / emoji / résumé sans choix : « Révéler la réponse » puis validation par l'animateur
   (pas de saisie texte en v1).
 - Chrono facultatif (désactivé par défaut) ; temps écoulé = mauvaise réponse.
+- Mélange de thèmes : le tirage choisit d'abord un thème au hasard (parmi ceux qui ont des
+  questions éligibles), puis une question : un petit pack n'est pas écrasé par un gros.
 - Difficulté épuisée dans une catégorie : repli sur la difficulté la plus proche (`difficultyFallback`).
   Plus aucune question nulle part : fin de partie `endReason: 'exhausted'` (sans vainqueur).
 
@@ -143,6 +147,6 @@ Autres fichiers clés :
 - [x] 3. Moteur
 - [x] 4. UI jouable
 - [x] 5. Finition visuelle
-- [ ] 6. Mélange de thèmes & sauvegarde
+- [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
 - [ ] 8. Contenu étendu (lots)

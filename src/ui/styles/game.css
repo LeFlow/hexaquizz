@@ -595,3 +595,20 @@ select:focus-visible {
   margin: var(--gap) 0;
   text-align: left;
 }
+
+.resume {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.resume p,
+.stack > p {
+  margin: 0;
+}
+
+.tag--theme {
+  border-color: var(--accent);
+  color: var(--text);
+  font-weight: 700;
+}

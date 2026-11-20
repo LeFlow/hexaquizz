@@ -30,6 +30,8 @@ export const universalCategoriesSchema = z.array(categorySkinSchema).length(CATE
 export const themeSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9-]+$/, 'id en minuscules, chiffres et tirets'),
   name: text,
+  /** Nom court (badge des questions en mode mélange). Par défaut : name. */
+  shortName: text.optional(),
   description: text,
   version: z.string().regex(/^\d+\.\d+\.\d+$/, 'version au format X.Y.Z'),
   categories: z.array(categorySkinSchema).length(CATEGORY_IDS.length),

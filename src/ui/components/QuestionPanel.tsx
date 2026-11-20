@@ -66,6 +66,15 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
     >
       {image && <img class="question__image" src={image} alt="" />}
       <div class="question__meta">
+        {skin.mixed && skin.themeTags[question.theme] && (
+          <span
+            class="tag tag--theme"
+            aria-label={t.question.themeTag(skin.themeTags[question.theme]!.name)}
+          >
+            <span aria-hidden="true">{skin.themeTags[question.theme]!.emblem} </span>
+            <span aria-hidden="true">{skin.themeTags[question.theme]!.name}</span>
+          </span>
+        )}
         <CategoryBadge skin={category} large />
         <span class="tag">{t.questionTypes[question.type]}</span>
         <span class="tag" title={t.question.difficulty(t.difficulty[question.difficulty]!)}>

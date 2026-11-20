@@ -42,6 +42,20 @@ export interface Draw {
 }
 
 /**
+ * Tire équitablement entre thèmes : on choisit d'abord un thème au hasard parmi ceux
+ * qui ont des candidates, puis une question de ce thème. Sans cela, un gros pack
+ * écraserait un petit en mode mélange.
+ */
+function pickBalanced(rng: RngState, candidates: Question[]): [Question, RngState] {
+  const themes = [...new Set(candidates.map((q) => q.theme))];
+  const [theme, afterTheme] = pick(rng, themes);
+  return pick(
+    afterTheme,
+    candidates.filter((q) => q.theme === theme),
+  );
+}
+
+/**
  * Tire une question non posée dans la catégorie.
  * 1. parmi les difficultés choisies ;
  * 2. sinon, parmi la difficulté la plus proche disponible (repli) ;
@@ -59,14 +73,14 @@ export function drawQuestion(
 
   const preferred = pool.filter((q) => difficulties.includes(q.difficulty));
   if (preferred.length > 0) {
-    const [question, next] = pick(rng, preferred);
+    const [question, next] = pickBalanced(rng, preferred);
     return [{ question, difficultyFallback: false }, next];
   }
 
   // Repli : difficulté la plus proche des difficultés choisies.
   const distance = (d: Difficulty) => Math.min(...difficulties.map((x) => Math.abs(x - d)));
   const best = Math.min(...pool.map((q) => distance(q.difficulty)));
-  const [question, next] = pick(
+  const [question, next] = pickBalanced(
     rng,
     pool.filter((q) => distance(q.difficulty) === best),
   );

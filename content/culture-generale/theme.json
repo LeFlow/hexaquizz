@@ -1,6 +1,7 @@
 {
   "id": "culture-generale",
   "name": "Culture générale",
+  "shortName": "Culture G",
   "description": "Pack d'exemple : histoire, géographie, sciences et contes.",
   "version": "1.0.0",
   "categories": [

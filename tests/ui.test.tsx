@@ -12,6 +12,7 @@ import { App } from '../src/ui/App';
 let root: HTMLElement;
 
 beforeEach(() => {
+  localStorage.clear();
   root = document.createElement('div');
   document.body.appendChild(root);
   act(() => render(<App />, root));
@@ -35,15 +36,20 @@ function clickText(text: string) {
   click(findButton(text));
 }
 
-/** Accueil → choix du thème MCU → réglages. */
-function goToSetup() {
+/** Accueil → choix des thèmes (MCU par défaut) → réglages. */
+function goToSetup(themeIds: string[] = ['mcu']) {
   clickText(t.home.newGame);
-  const mcu = [...root.querySelectorAll<HTMLInputElement>('input[type=radio]')].find(
-    (r) => r.value === 'mcu',
-  );
-  click(mcu);
+  for (const box of root.querySelectorAll<HTMLInputElement>('input[type=checkbox]')) {
+    if (box.checked !== themeIds.includes(box.value)) click(box);
+  }
   clickText(t.themes.continue);
   expect(heading()).toBe(t.setup.title);
+}
+
+/** Démonte puis remonte l'application (comme un rechargement de page). */
+function reload() {
+  act(() => render(null, root));
+  act(() => render(<App />, root));
 }
 
 function setInput(input: HTMLInputElement, value: string) {
@@ -98,53 +104,12 @@ describe('interface', () => {
     goToSetup();
     clickText(t.setup.start);
 
-    const seen = new Set<string>();
-    for (let step = 0; step < 1000; step++) {
-      const title = heading();
-      if (title.includes('a gagné') || title === t.end.exhaustedTitle) break;
+    const seen = playToEnd();
 
-      if (findButton(t.turnIntro.go)) {
-        seen.add('transition');
-        clickText(t.turnIntro.go);
-      } else if (findButton(t.die.showQuestion)) {
-        seen.add('dé 3D');
-        // On laisse le dé rouler jusqu'au bout (minuteries simulées).
-        act(() => {
-          vi.advanceTimersByTime(5000);
-        });
-      } else if (findButton(t.game.roll)) {
-        seen.add('dé');
-        clickText(t.game.roll);
-      } else if (root.querySelector('.category-choice')) {
-        seen.add('choix');
-        click(root.querySelector('.category-choice'));
-      } else if (root.querySelector('.choice')) {
-        seen.add('question à choix');
-        click(root.querySelector('.choice'));
-        // Le verdict s'affiche un instant avant l'écran de résultat.
-        expect(root.querySelector('.choice--correct')).not.toBeNull();
-        act(() => {
-          vi.advanceTimersByTime(2000);
-        });
-      } else if (findButton(t.question.reveal)) {
-        seen.add('question à révéler');
-        clickText(t.question.reveal);
-        clickText(t.question.judgeYes);
-      } else if (root.querySelector('.result')) {
-        seen.add('résultat');
-        click(root.querySelector('.result .btn--primary'));
-      } else {
-        throw new Error(`Écran inattendu : « ${title} »`);
-      }
-    }
-
-    const final = heading();
-    expect(final.includes('a gagné') || final === t.end.exhaustedTitle).toBe(true);
     expect(root.querySelector('.ranking')).not.toBeNull();
     for (const screen of ['transition', 'dé', 'dé 3D', 'question à choix', 'résultat']) {
       expect(seen).toContain(screen);
     }
-
     expect(errors).not.toHaveBeenCalled();
 
     // « Rejouer » relance une partie avec les mêmes joueurs.
@@ -152,4 +117,106 @@ describe('interface', () => {
     expect(findButton(t.turnIntro.go)).toBeDefined();
     vi.useRealTimers();
   });
+
+  it('mélange deux thèmes et affiche le thème de chaque question', () => {
+    const errors = vi.spyOn(console, 'error');
+    vi.useFakeTimers();
+    goToSetup(['mcu', 'culture-generale']);
+    expect(root.textContent).toContain('Culture G + MCU');
+    clickText(t.setup.start);
+
+    const themesSeen = new Set<string>();
+    playToEnd(() => {
+      const tag = root.querySelector('.tag--theme');
+      if (tag) themesSeen.add(tag.textContent ?? '');
+    });
+
+    expect([...themesSeen].some((x) => x.includes('MCU'))).toBe(true);
+    expect([...themesSeen].some((x) => x.includes('Culture G'))).toBe(true);
+    expect(errors).not.toHaveBeenCalled();
+    vi.useRealTimers();
+  });
+
+  it('reprend une partie après un rechargement de la page', () => {
+    vi.useFakeTimers();
+    goToSetup();
+    clickText(t.setup.start);
+    clickText(t.turnIntro.go);
+    clickText(t.game.roll);
+    act(() => {
+      vi.advanceTimersByTime(5000);
+    });
+    const prompt = root.querySelector('#question-prompt')!.textContent;
+
+    reload();
+    expect(findButton(t.home.resume)).toBeDefined();
+    expect(root.textContent).toContain('Joueur 1, Joueur 2');
+    clickText(t.home.resume);
+    // Même question, même joueur : la partie reprend exactement où elle était.
+    expect(root.querySelector('#question-prompt')!.textContent).toBe(prompt);
+    vi.useRealTimers();
+  });
+
+  it('mémorise les joueurs et les thèmes pour la partie suivante', () => {
+    goToSetup(['culture-generale']);
+    setInput(root.querySelector<HTMLInputElement>('input[type=text]')!, 'Zoé');
+    clickText(t.setup.start);
+
+    reload();
+    clickText(t.home.newGame);
+    const checked = [...root.querySelectorAll<HTMLInputElement>('input[type=checkbox]')]
+      .filter((b) => b.checked)
+      .map((b) => b.value);
+    expect(checked).toEqual(['culture-generale']);
+    clickText(t.themes.continue);
+    expect(root.querySelector<HTMLInputElement>('input[type=text]')!.value).toBe('Zoé');
+  });
 });
+
+/**
+ * Joue jusqu'à l'écran de fin en cliquant comme un joueur (minuteries simulées).
+ * `onStep` est appelé avant chaque action. Renvoie les types d'écrans traversés.
+ */
+function playToEnd(onStep: () => void = () => {}): Set<string> {
+  const seen = new Set<string>();
+  for (let step = 0; step < 2000; step++) {
+    const title = heading();
+    if (title.includes('a gagné') || title === t.end.exhaustedTitle) return seen;
+    onStep();
+
+    if (findButton(t.turnIntro.go)) {
+      seen.add('transition');
+      clickText(t.turnIntro.go);
+    } else if (findButton(t.die.showQuestion)) {
+      seen.add('dé 3D');
+      // On laisse le dé rouler jusqu'au bout.
+      act(() => {
+        vi.advanceTimersByTime(5000);
+      });
+    } else if (findButton(t.game.roll)) {
+      seen.add('dé');
+      clickText(t.game.roll);
+    } else if (root.querySelector('.category-choice')) {
+      seen.add('choix');
+      click(root.querySelector('.category-choice'));
+    } else if (root.querySelector('.choice')) {
+      seen.add('question à choix');
+      click(root.querySelector('.choice'));
+      // Le verdict s'affiche un instant avant l'écran de résultat.
+      expect(root.querySelector('.choice--correct')).not.toBeNull();
+      act(() => {
+        vi.advanceTimersByTime(2000);
+      });
+    } else if (findButton(t.question.reveal)) {
+      seen.add('question à révéler');
+      clickText(t.question.reveal);
+      clickText(t.question.judgeYes);
+    } else if (root.querySelector('.result')) {
+      seen.add('résultat');
+      click(root.querySelector('.result .btn--primary'));
+    } else {
+      throw new Error(`Écran inattendu : « ${title} »`);
+    }
+  }
+  throw new Error('La partie ne se termine pas');
+}

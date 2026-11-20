@@ -1,6 +1,7 @@
 {
   "id": "mcu",
   "name": "Univers cinématographique Marvel",
+  "shortName": "MCU",
   "description": "Films et séries du MCU, d'Iron Man (2008) à aujourd'hui.",
   "version": "1.0.0",
   "categories": [

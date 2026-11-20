@@ -33,32 +33,46 @@ export interface Skin {
   tokenShape: TokenShape;
   /** Images personnelles de l'utilisateur (thème unique seulement). */
   images: PersonalImages;
+  /** Plusieurs thèmes mélangés : chaque question affiche le badge de son thème. */
+  mixed: boolean;
+  /** Badge court de chaque thème (emblème + nom court), par id. */
+  themeTags: Record<string, { emblem: string; name: string }>;
 }
 
 const byId = (list: CategorySkin[]) =>
   Object.fromEntries(list.map((c) => [c.id, c])) as Record<CategoryId, CategorySkin>;
 
+const emblemOf = (theme: Theme) => theme.style.emblem ?? '✨';
+const shortNameOf = (theme: Theme) => theme.shortName ?? theme.name;
+
 export function getSkin(themes: Theme[]): Skin {
+  const themeTags = Object.fromEntries(
+    themes.map((th) => [th.id, { emblem: emblemOf(th), name: shortNameOf(th) }]),
+  );
   const [only] = themes;
   if (themes.length === 1 && only) {
     return {
       label: only.name,
-      emblem: only.style.emblem ?? '✨',
+      emblem: emblemOf(only),
       backdrop: only.style.backdrop ?? 'uni',
       categories: byId(only.categories),
       vocabulary: only.vocabulary,
       tokenShape: only.style.token,
       images: personalImages(only.id),
+      mixed: false,
+      themeTags,
     };
   }
   return {
-    label: themes.map((th) => th.name).join(' + '),
-    emblem: '🎲',
+    label: themes.map(shortNameOf).join(' + '),
+    emblem: themes.map(emblemOf).join(''),
     backdrop: 'aurore',
     categories: byId(universalCategories),
     vocabulary: DEFAULT_VOCABULARY,
     tokenShape: 'cercle',
     images: personalImages(undefined),
+    mixed: true,
+    themeTags,
   };
 }
 

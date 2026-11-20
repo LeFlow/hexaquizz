@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'preact/hooks';
+import { GAME } from '../config';
 import { themePacks } from '../content/loader';
 import {
   createGame,
@@ -10,8 +11,14 @@ import {
   type GameState,
   type PlayerSetup,
 } from '../engine';
-import { GAME } from '../config';
 import { t } from '../i18n/fr';
+import {
+  clearSavedGame,
+  loadGame,
+  loadPreferences,
+  saveGame,
+  savePreferences,
+} from '../storage/save';
 import { Backdrop } from './components/Backdrop';
 import { EndScreen } from './screens/EndScreen';
 import { GameScreen } from './screens/GameScreen';
@@ -28,32 +35,44 @@ import { applyThemeStyle, getSkin } from './skin';
 
 export type Screen = 'home' | 'rules' | 'themes' | 'setup' | 'game';
 
+const themesOf = (ids: string[]) =>
+  themePacks.filter((p) => ids.includes(p.theme.id)).map((p) => p.theme);
+
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
+
 export function App() {
+  // Préférences mémorisées (derniers thèmes, joueurs, réglages), lues une seule fois.
+  const [prefs] = useState(() => loadPreferences(themePacks));
   const [screen, setScreen] = useState<Screen>('home');
-  const [themeIds, setThemeIds] = useState<string[]>([]);
-  const [players, setPlayers] = useState<PlayerSetup[]>(defaultPlayers());
-  const [setup, setSetup] = useState<SetupValues>(DEFAULT_SETUP);
+  const [themeIds, setThemeIds] = useState<string[]>(prefs?.themeIds ?? []);
+  const [players, setPlayers] = useState<PlayerSetup[]>(prefs?.players ?? defaultPlayers());
+  const [setup, setSetup] = useState<SetupValues>({ ...DEFAULT_SETUP, ...prefs?.config });
   const [setupError, setSetupError] = useState<string | null>(null);
   const [game, setGame] = useState<GameState | null>(null);
+  /** Sélection en cours sur l'écran des thèmes : son ambiance s'affiche en aperçu. */
+  const [previewIds, setPreviewIds] = useState<string[]>([]);
 
-  const themes = useMemo(
-    () => themePacks.filter((p) => themeIds.includes(p.theme.id)).map((p) => p.theme),
-    [themeIds],
-  );
+  const themes = useMemo(() => themesOf(themeIds), [themeIds]);
   const skin = useMemo(() => getSkin(themes), [themes]);
   const bank = useMemo(() => createQuestionBank(themePacks, themeIds), [themeIds]);
 
-  /** Thème survolé dans l'écran de choix : son ambiance s'affiche en aperçu. */
-  const [previewId, setPreviewId] = useState<string | null>(null);
+  // Sauvegarde automatique à chaque coup ; effacée quand la partie est terminée.
+  useEffect(() => {
+    if (!game) return;
+    if (game.phase === 'finished') clearSavedGame();
+    else saveGame(game);
+  }, [game]);
+
+  // Partie à reprendre, proposée sur l'accueil.
+  const saved = useMemo(() => (screen === 'home' ? loadGame(themePacks) : null), [screen]);
 
   // Ambiance (palette, fond, titre d'onglet) : neutre sur l'accueil et les règles.
   const ambientThemes = useMemo(() => {
     if (screen === 'home' || screen === 'rules') return [];
-    if (screen === 'themes') {
-      return themePacks.filter((p) => p.theme.id === previewId).map((p) => p.theme);
-    }
+    if (screen === 'themes') return themesOf(previewIds);
     return themes;
-  }, [screen, previewId, themes]);
+  }, [screen, previewIds, themes]);
   const ambientSkin = useMemo(
     () => (ambientThemes.length > 0 ? getSkin(ambientThemes) : null),
     [ambientThemes],
@@ -84,11 +103,24 @@ export function App() {
     setSetup(values);
     try {
       setGame(createGame({ ...values, themeIds }, newPlayers, bank, seedFromClock()));
+      savePreferences({ themeIds, players: newPlayers, config: values });
       setSetupError(null);
       setScreen('game');
     } catch (e) {
       setSetupError(e instanceof GameError ? e.message : t.errors.unexpected);
     }
+  };
+
+  const resume = () => {
+    if (!saved) return;
+    setThemeIds(saved.game.config.themeIds);
+    setGame(saved.game);
+    setScreen('game');
+  };
+
+  const goHome = () => {
+    setGame(null);
+    setScreen('home');
   };
 
   const renderScreen = () => {
@@ -100,11 +132,11 @@ export function App() {
         return (
           <ThemeSelectScreen
             packs={themePacks}
-            initial={themeIds[0] ?? null}
-            onPreview={setPreviewId}
+            initial={themeIds}
+            onPreview={setPreviewIds}
             onBack={() => setScreen('home')}
-            onContinue={(id) => {
-              setThemeIds([id]);
+            onContinue={(ids) => {
+              setThemeIds(ids);
               setScreen('setup');
             }}
           />
@@ -130,30 +162,31 @@ export function App() {
               game={game}
               skin={skin}
               onPlayAgain={() => startGame(players, setup)}
-              onHome={() => {
-                setGame(null);
-                setScreen('home');
-              }}
+              onHome={goHome}
             />
           );
         }
         return (
-          <GameScreen
-            game={game}
-            bank={bank}
-            skin={skin}
-            dispatch={dispatch}
-            onQuit={() => {
-              setGame(null);
-              setScreen('home');
-            }}
-          />
+          <GameScreen game={game} bank={bank} skin={skin} dispatch={dispatch} onQuit={goHome} />
         );
 
       case 'home':
       default:
         return (
-          <HomeScreen onNewGame={() => setScreen('themes')} onRules={() => setScreen('rules')} />
+          <HomeScreen
+            onNewGame={() => setScreen('themes')}
+            onRules={() => setScreen('rules')}
+            onResume={saved ? resume : undefined}
+            resumeInfo={
+              saved
+                ? t.home.resumeInfo(
+                    saved.game.players.map((p) => p.name).join(', '),
+                    getSkin(themesOf(saved.game.config.themeIds)).label,
+                    formatDate(saved.savedAt),
+                  )
+                : undefined
+            }
+          />
         );
     }
   };
