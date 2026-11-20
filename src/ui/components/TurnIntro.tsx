@@ -2,7 +2,7 @@ import type { PlayerState } from '../../engine';
 import { t } from '../../i18n/fr';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
-import { Shape } from './Shape';
+import { Pawn } from './Pawn';
 
 interface Props {
   player: PlayerState;
@@ -17,7 +17,7 @@ export function TurnIntro({ player, tokensToWin, skin, onGo }: Props) {
   return (
     <section class="turn-intro" style={{ '--player': player.color }}>
       <div class="turn-intro__pawn" aria-hidden="true">
-        <Shape shape={player.pawn} color={player.color} size={110} />
+        <Pawn pawn={player.pawn} color={player.color} size={120} />
       </div>
       <h2 ref={titleRef} tabIndex={-1} class="turn-intro__title">
         {t.game.turnOf(player.name)}

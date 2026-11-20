@@ -4,7 +4,7 @@ import { ranking } from '../../engine';
 import { t } from '../../i18n/fr';
 import { Confetti } from '../components/Confetti';
 import { Scoreboard } from '../components/Scoreboard';
-import { Shape } from '../components/Shape';
+import { Pawn } from '../components/Pawn';
 import { ThemeBar } from '../components/ThemeBar';
 import { TokenIcon } from '../components/TokenIcon';
 import { useAutoFocus } from '../hooks';
@@ -65,7 +65,7 @@ export function EndScreen({ game, skin, onPlayAgain, onHome }: Props) {
             </div>
           )}
           <div class="end__trophy" aria-hidden="true">
-            <Shape shape={winner.pawn} color={winner.color} size={96} />
+            <Pawn pawn={winner.pawn} color={winner.color} size={104} />
             {/* Sans bandeau, les jetons du vainqueur s'affichent sous son pion. */}
             {!skin.images.victory && (
               <span class="end__tokens">
@@ -95,7 +95,7 @@ export function EndScreen({ game, skin, onPlayAgain, onHome }: Props) {
           {ranking(game).map(({ player, rank }) => (
             <li key={player.id} class="ranking__row">
               <span class="ranking__rank">{t.end.rankLine(rank)}</span>
-              <Shape shape={player.pawn} color={player.color} size={24} />
+              <Pawn pawn={player.pawn} color={player.color} size={30} />
               <span class="ranking__name">{player.name}</span>
               <span class="muted small">
                 {t.game.tokensCount(

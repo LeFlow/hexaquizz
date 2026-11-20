@@ -7,11 +7,11 @@ import { CategoryLegend } from '../components/CategoryLegend';
 import { QuestionPanel } from '../components/QuestionPanel';
 import { ResultPanel } from '../components/ResultPanel';
 import { Scoreboard } from '../components/Scoreboard';
-import { Shape } from '../components/Shape';
 import { ThemeBar } from '../components/ThemeBar';
 import { TurnIntro } from '../components/TurnIntro';
 import { ChoosePanel, RollPanel } from '../components/TurnPanels';
 import type { Skin } from '../skin';
+import { Pawn } from '../components/Pawn';
 
 interface Props {
   game: GameState;
@@ -86,7 +86,7 @@ export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
         ) : (
           <>
             <div class="turn-banner">
-              <Shape shape={player.pawn} color={player.color} size={26} />
+              <Pawn pawn={player.pawn} color={player.color} size={30} />
               <span>{t.game.turnOf(player.name)}</span>
             </div>
 

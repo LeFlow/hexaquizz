@@ -2,9 +2,9 @@ import { CATEGORY_IDS } from '../../content/categories';
 import type { GameState, PlayerState } from '../../engine';
 import { t } from '../../i18n/fr';
 import type { Skin } from '../skin';
-import { Shape } from './Shape';
 import { categoryTooltip } from './CategoryLegend';
 import { TokenIcon } from './TokenIcon';
+import { Pawn } from './Pawn';
 
 interface Props {
   game: GameState;
@@ -52,7 +52,7 @@ function PlayerCard({
       aria-current={active ? 'true' : undefined}
     >
       <div class="player-card__head">
-        <Shape shape={player.pawn} color={player.color} size={22} />
+        <Pawn pawn={player.pawn} color={player.color} size={26} />
         <span class="player-card__name">{player.name}</span>
         {active && <span class="player-card__turn">{t.game.yourTurn}</span>}
         <span class="player-card__count" aria-hidden="true">

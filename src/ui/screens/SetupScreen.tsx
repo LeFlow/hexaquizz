@@ -3,11 +3,12 @@ import { LIMITS } from '../../config';
 import { DIFFICULTIES, type Difficulty } from '../../content/categories';
 import { DEFAULT_CONFIG, type GameConfig, type PlayerSetup } from '../../engine';
 import { t } from '../../i18n/fr';
-import { PAWN_SHAPES, Shape } from '../components/Shape';
+import { PAWN_SHAPES } from '../components/Shape';
 import { CategoryLegend } from '../components/CategoryLegend';
 import { ThemeBar } from '../components/ThemeBar';
 import { useAutoFocus } from '../hooks';
 import type { Skin } from '../skin';
+import { Pawn } from '../components/Pawn';
 
 export const PLAYER_COLORS = Object.keys(t.playerColors);
 
@@ -78,7 +79,7 @@ export function SetupScreen(props: Props) {
           <ol class="player-setup-list">
             {players.map((p, i) => (
               <li key={i} class="player-setup">
-                <Shape shape={p.pawn} color={p.color} size={32} />
+                <Pawn pawn={p.pawn} color={p.color} size={40} />
                 <label class="field field--grow">
                   <span class="sr-only">{t.setup.playerName(i + 1)}</span>
                   <input
