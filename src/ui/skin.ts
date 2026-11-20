@@ -4,9 +4,9 @@
  * Plusieurs thèmes (mélange) : habillage neutre des catégories universelles.
  */
 import type { CategoryId } from '../content/categories';
-import { universalCategories } from '../content/loader';
+import { defaultCoop, universalCategories } from '../content/loader';
 import { personalImages, type PersonalImages } from '../content/personalImages';
-import type { CategorySkin, Theme } from '../content/types';
+import type { CategorySkin, CoopSkin, Theme } from '../content/types';
 
 export interface Vocabulary {
   token: string;
@@ -36,9 +36,22 @@ export interface Skin {
   images: PersonalImages;
   /** Plusieurs thèmes mélangés : chaque question affiche le badge de son thème. */
   mixed: boolean;
+  /** Adversaire du mode coopératif (celui du thème, sinon l'adversaire générique). */
+  coop: CoopSkin;
   /** Badge court de chaque thème (emblème + nom court), par id. */
   themeTags: Record<string, { emblem: string; name: string }>;
 }
+
+/** Adversaire générique (content/coop.json), avec une valeur de secours si absent. */
+const GENERIC_COOP: CoopSkin = defaultCoop ?? {
+  antagonist: { name: 'Le Chaos', description: 'Une force aveugle.', icon: '🌀' },
+  goalLabel: 'le cœur du monde',
+  goalIcon: '💠',
+  trackLabel: 'La marée du Chaos',
+  stageMessages: { start: '…', middle: '…', danger: '…', last: '…' },
+  victoryMessage: 'Victoire !',
+  defeatMessage: 'Défaite…',
+};
 
 const byId = (list: CategorySkin[]) =>
   Object.fromEntries(list.map((c) => [c.id, c])) as Record<CategoryId, CategorySkin>;
@@ -61,6 +74,7 @@ export function getSkin(themes: Theme[]): Skin {
       tokenShape: only.style.token,
       images: personalImages(only.id),
       mixed: false,
+      coop: only.coop ?? GENERIC_COOP,
       themeTags,
     };
   }
@@ -73,6 +87,7 @@ export function getSkin(themes: Theme[]): Skin {
     tokenShape: 'cercle',
     images: personalImages(undefined),
     mixed: true,
+    coop: GENERIC_COOP,
     themeTags,
   };
 }

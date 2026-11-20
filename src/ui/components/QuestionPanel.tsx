@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Question } from '../../content/types';
-import type { GameAction, GameState } from '../../engine';
+import type { AnyGameState, GameAction } from '../../engine';
 import { hasChoices, isCorrectAnswer } from '../../engine';
 import { boolLabel, t } from '../../i18n/fr';
 import { motionMs, useAutoFocus } from '../hooks';
@@ -12,8 +12,11 @@ import { Timer } from './Timer';
 const FEEDBACK_MS = 1100;
 
 interface Props {
-  game: GameState;
+  /** Ce dont la question a besoin, quel que soit le mode de jeu. */
+  game: Pick<AnyGameState, 'current'> & { config: { timerSeconds: number | null } };
   question: Question;
+  /** Petite ligne d'information facultative (ex. « Question 2 sur 3 max ce tour »). */
+  turnLabel?: string;
   skin: Skin;
   dispatch: (action: GameAction) => void;
 }
@@ -21,7 +24,7 @@ interface Props {
 type Given = string | boolean;
 
 /** Affiche la question en cours, quel que soit son type. */
-export function QuestionPanel({ game, question, skin, dispatch }: Props) {
+export function QuestionPanel({ game, question, turnLabel, skin, dispatch }: Props) {
   const current = game.current!;
   const [revealed, setRevealed] = useState(false);
   const [hintShown, setHintShown] = useState(false);
@@ -88,9 +91,7 @@ export function QuestionPanel({ game, question, skin, dispatch }: Props) {
 
       {current.isBonus && <p class="muted small">{t.question.bonusHint(skin.vocabulary)}</p>}
       {current.difficultyFallback && <p class="muted small">{t.question.fallback}</p>}
-      <p class="muted small">
-        {t.game.questionNumber(game.questionsThisTurn, game.config.maxQuestionsPerTurn)}
-      </p>
+      {turnLabel && <p class="muted small">{turnLabel}</p>}
 
       {timer !== null && (
         <Timer

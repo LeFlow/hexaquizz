@@ -116,6 +116,10 @@ export function GameScreen({ game, bank, skin, dispatch, onQuit }: Props) {
                 key={question.id}
                 game={game}
                 question={question}
+                turnLabel={t.game.questionNumber(
+                  game.questionsThisTurn,
+                  game.config.maxQuestionsPerTurn,
+                )}
                 skin={skin}
                 dispatch={dispatch}
               />

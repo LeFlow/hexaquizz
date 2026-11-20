@@ -2,13 +2,17 @@ import { useCallback, useEffect, useMemo, useState } from 'preact/hooks';
 import { GAME } from '../config';
 import { themePacks } from '../content/loader';
 import {
+  checkCoopPool,
+  createCoopGame,
   createGame,
   createQuestionBank,
   gameReducer,
   GameError,
+  isCoop,
+  questionsNeededPerCategory,
   seedFromClock,
+  type AnyGameState,
   type GameAction,
-  type GameState,
   type PlayerSetup,
 } from '../engine';
 import { t } from '../i18n/fr';
@@ -23,11 +27,14 @@ import {
   savePreferences,
 } from '../storage/save';
 import { Backdrop } from './components/Backdrop';
+import { CoopEndScreen } from './screens/CoopEndScreen';
+import { CoopGameScreen } from './screens/CoopGameScreen';
 import { EndScreen } from './screens/EndScreen';
 import { GameScreen } from './screens/GameScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { RulesScreen } from './screens/RulesScreen';
 import {
+  coopTrackLength,
   DEFAULT_SETUP,
   defaultPlayers,
   SetupScreen,
@@ -52,7 +59,7 @@ export function App() {
   const [players, setPlayers] = useState<PlayerSetup[]>(prefs?.players ?? defaultPlayers());
   const [setup, setSetup] = useState<SetupValues>({ ...DEFAULT_SETUP, ...prefs?.config });
   const [setupError, setSetupError] = useState<string | null>(null);
-  const [game, setGame] = useState<GameState | null>(null);
+  const [game, setGame] = useState<AnyGameState | null>(null);
   /** Sélection en cours sur l'écran des thèmes : son ambiance s'affiche en aperçu. */
   const [previewIds, setPreviewIds] = useState<string[]>([]);
 
@@ -65,6 +72,8 @@ export function App() {
   useEffect(() => {
     if (!game) return;
     recordHistory(game.askedIds);
+    // Sauvegarde du mode coopératif : jalon C4.
+    if (isCoop(game)) return;
     if (game.phase === 'finished') clearSavedGame();
     else saveGame(game);
   }, [game]);
@@ -115,9 +124,32 @@ export function App() {
     setPlayers(newPlayers);
     setSetup(values);
     try {
-      setGame(
-        createGame({ ...values, themeIds }, newPlayers, bank, seedFromClock(), loadHistory()),
-      );
+      if (values.mode === 'coop') {
+        const config = {
+          themeIds,
+          difficulties: values.difficulties,
+          answersPerToken: values.answersPerToken,
+          timerSeconds: values.timerSeconds,
+          level: values.coopLevel,
+          trackLength: coopTrackLength(values, newPlayers.length),
+          categoryPick: values.categoryPick,
+        };
+        const shortages = checkCoopPool(bank, config);
+        if (shortages.length > 0) {
+          setSetupError(
+            t.coop.poolShort(
+              shortages.map((s) => skin.categories[s.category].name).join(', '),
+              questionsNeededPerCategory(config),
+            ),
+          );
+          return;
+        }
+        setGame(createCoopGame(config, newPlayers, bank, seedFromClock(), loadHistory()));
+      } else {
+        setGame(
+          createGame({ ...values, themeIds }, newPlayers, bank, seedFromClock(), loadHistory()),
+        );
+      }
       savePreferences({ themeIds, players: newPlayers, config: values });
       setSetupError(null);
       setScreen('game');
@@ -161,6 +193,7 @@ export function App() {
         return (
           <SetupScreen
             skin={skin}
+            bank={bank}
             initialPlayers={players}
             initialConfig={setup}
             error={setupError}
@@ -177,6 +210,24 @@ export function App() {
 
       case 'game':
         if (!game) return null;
+        if (isCoop(game)) {
+          return game.phase === 'finished' ? (
+            <CoopEndScreen
+              game={game}
+              skin={skin}
+              onPlayAgain={() => startGame(players, setup)}
+              onHome={goHome}
+            />
+          ) : (
+            <CoopGameScreen
+              game={game}
+              bank={bank}
+              skin={skin}
+              dispatch={dispatch}
+              onQuit={goHome}
+            />
+          );
+        }
         if (game.phase === 'finished') {
           return (
             <EndScreen

@@ -6,7 +6,8 @@
 import { render } from 'preact';
 import { act } from 'preact/test-utils';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { t } from '../src/i18n/fr';
+import { themePacks } from '../src/content/loader';
+import { boolLabel, t } from '../src/i18n/fr';
 import { App } from '../src/ui/App';
 
 let root: HTMLElement;
@@ -287,5 +288,111 @@ describe('couleurs des joueurs', () => {
     });
     act(() => root.querySelector('form')!.requestSubmit());
     expect(root.querySelector('[role=alert]')?.textContent).toContain('même couleur');
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Mode coopératif
+// ---------------------------------------------------------------------------
+
+const allQuestions = themePacks.flatMap((p) => p.questions);
+
+/** Passe en mode coopératif sur l'écran de réglages. */
+function chooseCoop() {
+  click(root.querySelector<HTMLInputElement>('input[name=mode][value=coop]'));
+}
+
+/** Répond à la question affichée, volontairement juste ou faux (d'après le contenu). */
+function answer(correct: boolean) {
+  const prompt = root.querySelector('#question-prompt')!.textContent;
+  const q = allQuestions.find((x) => x.prompt === prompt)!;
+  if (q.type === 'vrai-faux') {
+    clickText(boolLabel(correct ? q.answer : !q.answer));
+  } else if (root.querySelector('.choice')) {
+    const target = [...root.querySelectorAll<HTMLElement>('.choice')].find(
+      (b) => (b.textContent!.slice(1) === q.answer) === correct,
+    );
+    click(target);
+  } else {
+    clickText(t.question.reveal);
+    clickText(correct ? t.question.judgeYes : t.question.judgeNo);
+  }
+  act(() => {
+    vi.advanceTimersByTime(2000);
+  });
+}
+
+/** Joue une partie coopérative jusqu'à la fin, en répondant toujours juste ou toujours faux. */
+function playCoop(correct: boolean) {
+  for (let step = 0; step < 200; step++) {
+    if (root.querySelector('.coop-stats')) return;
+    if (root.querySelector('.category-choice')) click(root.querySelector('.category-choice'));
+    else if (findButton(t.die.showQuestion)) {
+      act(() => {
+        vi.advanceTimersByTime(5000);
+      });
+    } else if (root.querySelector('#question-prompt')) answer(correct);
+    else if (root.querySelector('.result')) click(root.querySelector('.result .btn--primary'));
+    else throw new Error(`Écran inattendu : « ${heading()} »`);
+  }
+  throw new Error('La partie coopérative ne se termine pas');
+}
+
+describe('mode coopératif', () => {
+  it('se choisit sur les réglages et accepte une équipe d’un seul joueur', () => {
+    goToSetup();
+    chooseCoop();
+    expect(root.textContent).toContain('Thanos');
+    expect(root.textContent).toContain(t.coop.level);
+    click(root.querySelector(`button[aria-label="${t.setup.removePlayer('Joueur 2')}"]`));
+    expect(root.querySelectorAll('input[type=text]')).toHaveLength(1);
+    clickText(t.setup.start);
+    expect(root.querySelector('[role=progressbar]')).not.toBeNull();
+    expect(root.textContent).toContain('La marche de Thanos');
+  });
+
+  it('bloque la partie et nomme les catégories quand le stock de questions manque', () => {
+    goToSetup(['culture-generale']);
+    chooseCoop();
+    const level = root.querySelector<HTMLSelectElement>('.options-grid select')!;
+    act(() => {
+      level.value = 'facile';
+      level.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    expect(root.textContent).toContain('Pas assez de questions');
+    expect(root.textContent).toContain('Célébrités');
+    expect(findButton(t.setup.start)!.disabled).toBe(true);
+  });
+
+  it('victoire : l’équipe valide les 6 catégories', () => {
+    vi.useFakeTimers();
+    const errors = vi.spyOn(console, 'error');
+    goToSetup();
+    chooseCoop();
+    clickText(t.setup.start);
+    playCoop(true);
+    expect(heading()).toContain(t.coop.victoryTitle);
+    expect(root.textContent).toContain('Thanos repart les mains vides');
+    expect(root.textContent).toContain(t.coop.statRate(100));
+    expect(errors).not.toHaveBeenCalled();
+    vi.useRealTimers();
+  });
+
+  it('défaite : l’adversaire atteint son but, la piste l’annonce clairement', () => {
+    vi.useFakeTimers();
+    goToSetup();
+    chooseCoop();
+    clickText(t.setup.start);
+    clickText(root.querySelector('.category-choice')!.textContent!.slice(0, 4));
+    answer(false);
+    expect(root.textContent).toContain(t.coop.enemyAdvances('Thanos'));
+    const bar = root.querySelector('[role=progressbar]')!;
+    expect(bar.getAttribute('aria-valuenow')).toBe('1');
+    expect(bar.getAttribute('aria-valuetext')).toContain('Erreurs encore permises : 6');
+    click(root.querySelector('.result .btn--primary'));
+    playCoop(false);
+    expect(heading()).toContain(t.coop.defeatTitle('Thanos'));
+    expect(root.textContent).toContain('claque des doigts');
+    vi.useRealTimers();
   });
 });

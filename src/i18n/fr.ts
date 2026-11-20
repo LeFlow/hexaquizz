@@ -201,6 +201,76 @@ export const t = {
   errors: {
     unexpected: 'Une erreur inattendue est survenue.',
   },
+
+  mode: {
+    title: 'Mode de jeu',
+    competitive: 'Compétitif',
+    competitiveDesc: 'Chacun pour soi : le premier qui réunit ses jetons gagne.',
+    coop: 'Coopératif',
+    coopDesc: (enemy: string) =>
+      `Toute l'équipe contre ${enemy} : validez toutes les catégories avant qu'il n'atteigne son but.`,
+  },
+
+  coop: {
+    optionsTitle: (enemy: string) => `Réglages contre ${enemy}`,
+    level: "Niveau de l'adversaire",
+    levels: {
+      facile: 'Facile',
+      normal: 'Normal',
+      difficile: 'Difficile',
+      perso: 'Personnalisé',
+    } as Record<string, string>,
+    levelHint: (steps: number) => `Piste de ${steps} étapes : ${steps - 1} erreur(s) permise(s).`,
+    trackLength: 'Longueur de la piste',
+    steps: (n: number) => `${n} étapes`,
+    pick: 'Choix de la catégorie',
+    pickChoice: "L'équipe choisit",
+    pickRandom: 'Tirage au hasard',
+    answersPerToken: (tok: string) => `Bonnes réponses par ${tok}`,
+    teamTitle: 'Équipe',
+    teamHint: "De 1 à 6 joueurs : l'équipe discute, le porte-parole du tour donne la réponse.",
+    poolShort: (cats: string, needed: number) =>
+      `Pas assez de questions pour cette piste dans : ${cats} (il en faut jusqu'à ${needed} par catégorie). Choisis une piste plus courte ou ajoute un thème.`,
+    trackValue: (enemy: string, pos: number, total: number, left: number) =>
+      `${enemy} est à l'étape ${pos} sur ${total}. Erreurs encore permises : ${left}.`,
+    start: 'Départ',
+    goal: (goal: string) => `But : ${goal}`,
+    errorsLeft: (n: number) =>
+      n === 0
+        ? 'Plus aucune erreur permise !'
+        : `${n} erreur${n > 1 ? 's' : ''} encore permise${n > 1 ? 's' : ''}`,
+    spokesperson: 'Porte-parole',
+    spokespersonHint: (name: string) => `L'équipe discute, ${name} donne la réponse finale.`,
+    teamTokens: (toks: string) => `${toks.charAt(0).toUpperCase()}${toks.slice(1)} de l'équipe`,
+    teamSummary: (n: number, toks: string, cats: string) =>
+      `L'équipe a validé ${n} ${toks} sur 6${cats ? ` : ${cats}` : ''}.`,
+    chooseTitle: "Quelle catégorie l'équipe tente-t-elle ?",
+    chooseHint: 'Visez vos points forts… ou prenez le risque tant que la piste le permet.',
+    letDieDecide: 'Laisser le dé décider',
+    enemyAdvances: (enemy: string) => `${enemy} avance d'une étape !`,
+    teamWins: (tok: string, cat: string) => `L'équipe récupère ${tok} « ${cat} » !`,
+    teamProgress: (n: number, total: number, cat: string) =>
+      `Encore ${total - n} bonne(s) réponse(s) en « ${cat} ».`,
+    continue: {
+      victory: 'Voir la victoire',
+      defeat: 'Voir la fin',
+      exhausted: 'Voir le bilan',
+      next: (name: string) => `Question suivante (porte-parole : ${name})`,
+    },
+    victoryTitle: "Victoire de l'équipe !",
+    defeatTitle: (enemy: string) => `${enemy} l'emporte…`,
+    exhaustedTitle: 'Plus de questions disponibles',
+    exhaustedText: "La partie s'arrête faute de questions : ni victoire, ni défaite.",
+    statsTitle: 'Le bilan de la partie',
+    statAnswered: (n: number) => `${n} question(s) jouée(s)`,
+    statRate: (pct: number) => `${pct} % de bonnes réponses`,
+    statStreak: (n: number) => `Meilleure série : ${n} bonne(s) réponse(s) d'affilée`,
+    statStrongest: (cat: string) => `Point fort de l'équipe : ${cat}`,
+    statWeakest: (cat: string) => `À retravailler : ${cat}`,
+    statMention: (names: string) => `Mention spéciale : ${names}, porte-parole en forme !`,
+    statFinalTrack: (pos: number, total: number) =>
+      `Position finale de l'adversaire : étape ${pos} sur ${total}`,
+  },
 };
 
 /** Libellé « Vrai » / « Faux » pour une réponse booléenne. */
