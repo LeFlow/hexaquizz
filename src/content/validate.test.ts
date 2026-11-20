@@ -133,6 +133,18 @@ describe('validateContent', () => {
     expect(messages(content([emoji]))).toMatch(/au moins 2 emojis/);
   });
 
+  it('rébus : refuse une seule image, accepte une image répétée (même son)', () => {
+    const rebus = (prompt: string) =>
+      qcm({ type: 'rebus', prompt, choices: undefined, answer: 'Bonbon' });
+    expect(messages(content([rebus('👍')]))).toMatch(/au moins 2 images/);
+    expect(validateContent(content([rebus('👍 + 👍')])).errors).toEqual([]);
+  });
+
+  it('rébus : refuse des choix (réponse toujours révélée puis validée)', () => {
+    const rebus = qcm({ type: 'rebus', prompt: '🐱 + 🍯', answer: 'Chapeau' });
+    expect(messages(content([rebus]))).toMatch(/choices|clé|key/i);
+  });
+
   it('accepte un vrai-faux avec réponse booléenne et refuse une chaîne', () => {
     const ok = qcm({ type: 'vrai-faux', choices: undefined, answer: true });
     const ko = qcm({ type: 'vrai-faux', choices: undefined, answer: 'vrai' });

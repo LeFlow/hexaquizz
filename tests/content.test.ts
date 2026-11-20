@@ -34,10 +34,10 @@ describe('contenu du dépôt', () => {
     }
   });
 
-  it('le pack MCU utilise les 5 types de questions', () => {
+  it('le pack MCU utilise les 6 types de questions', () => {
     const mcu = result.packs.find((p) => p.theme.id === 'mcu')!;
     const types = new Set(mcu.questions.map((q) => q.type));
-    expect([...types].sort()).toEqual(['emoji', 'ouverte', 'qcm', 'resume', 'vrai-faux']);
+    expect([...types].sort()).toEqual(['emoji', 'ouverte', 'qcm', 'rebus', 'resume', 'vrai-faux']);
   });
 });
 

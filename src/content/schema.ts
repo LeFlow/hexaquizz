@@ -101,6 +101,13 @@ export const questionSchema = z.discriminatedUnion('type', [
     answer: text,
     hint: text.optional(),
   }),
+  // Rébus : chaque image se prononce ; l'enchaînement des sons donne la réponse.
+  z.strictObject({
+    ...baseQuestion,
+    type: z.literal('rebus'),
+    answer: text,
+    hint: text.optional(),
+  }),
   z.strictObject({
     ...baseQuestion,
     type: z.literal('resume'),

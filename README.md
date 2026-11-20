@@ -10,7 +10,7 @@ Le jeu est conçu pour accueillir plusieurs **thèmes** et les mélanger dans un
 ## Fonctionnalités
 
 - 2 à 6 joueurs sur le même écran, dé de catégorie, 5 types de questions (QCM, vrai/faux,
-  énigme emoji, « avis à chaud », question ouverte validée par l'animateur), chrono facultatif.
+  énigme emoji, rébus, « avis à chaud », question ouverte validée par l'animateur), chrono facultatif.
 - **Mode coopératif** : toute l'équipe contre l'adversaire du thème (Thanos pour le MCU,
   « Le Chaos » sinon). Chaque erreur le fait avancer sur sa piste ; l'équipe gagne si elle réunit
   les 6 jetons avant qu'il n'arrive au bout. Un porte-parole tournant donne la réponse finale.
@@ -143,7 +143,7 @@ Chaque fichier de `questions/` contient un **tableau** de questions. Champs comm
 | `theme`           | oui         | l'id du thème                                                     |
 | `category`        | oui         | une des 6 catégories universelles                                 |
 | `difficulty`      | oui         | `1` (facile), `2` (moyen) ou `3` (difficile)                      |
-| `type`            | oui         | `qcm`, `vrai-faux`, `emoji`, `resume` ou `ouverte`                |
+| `type`            | oui         | `qcm`, `vrai-faux`, `emoji`, `rebus`, `resume` ou `ouverte`       |
 | `prompt`          | oui         | l'énoncé (ou la suite d'emojis)                                   |
 | `answer`          | oui         | la bonne réponse (`true`/`false` pour `vrai-faux`)                |
 | `explanation`     | oui         | courte explication, vraie, affichée après la réponse              |
@@ -156,6 +156,9 @@ Selon le type :
 - **`vrai-faux`** : `answer` vaut `true` ou `false`.
 - **`emoji`** : `prompt` = les emojis (sans doublon) ; `hint` (indice) facultatif ;
   `choices` facultatif (sinon : « Révéler la réponse » puis validation par les joueurs).
+- **`rebus`** : `prompt` = des images séparées par « + » ; chaque image se prononce, les sons
+  bout à bout donnent la réponse (ex. `🐱 + 🍯` → « chapeau »). `hint` facultatif ; l'`explanation`
+  détaille la lecture de chaque image. Révélation puis validation par l'animateur.
 - **`resume`** : résumé familier façon « avis à chaud » ; `choices` facultatif.
 - **`ouverte`** : réponse à voix haute, puis « Révéler la réponse » et validation par l'animateur.
 

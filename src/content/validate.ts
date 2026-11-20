@@ -89,6 +89,12 @@ export function checkQuestion(q: Question, packId: string): string[] {
     if (dupes.length) problems.push(`emoji en double : ${[...new Set(dupes)].join(' ')}`);
   }
 
+  if (q.type === 'rebus') {
+    // Un même son peut revenir : les doublons sont permis, pas les rébus d'une seule image.
+    const images = graphemes(q.prompt).filter((g) => /\p{Extended_Pictographic}/u.test(g));
+    if (images.length < 2) problems.push('le rébus doit contenir au moins 2 images');
+  }
+
   if (q.acceptedAnswers && typeof q.answer === 'string') {
     const answer = normalize(q.answer);
     const accepted = q.acceptedAnswers.map(normalize);

@@ -37,7 +37,8 @@ export function QuestionPanel({ game, question, turnLabel, skin, dispatch }: Pro
 
   const timer = game.config.timerSeconds;
   const judged = !hasChoices(question);
-  const hint = question.type === 'emoji' ? question.hint : undefined;
+  const hint = question.type === 'emoji' || question.type === 'rebus' ? question.hint : undefined;
+  const pictorial = question.type === 'emoji' || question.type === 'rebus';
   const category = skin.categories[current.category];
   const image = skin.images.categories[current.category];
 
@@ -105,10 +106,11 @@ export function QuestionPanel({ game, question, turnLabel, skin, dispatch }: Pro
         id="question-prompt"
         ref={titleRef}
         tabIndex={-1}
-        class={`question__prompt${question.type === 'emoji' ? ' question__prompt--emoji' : ''}`}
+        class={`question__prompt${pictorial ? ' question__prompt--emoji' : ''}`}
       >
         {question.prompt}
       </h2>
+      {question.type === 'rebus' && <p class="muted small rebus-rule">{t.question.rebusRule}</p>}
 
       {hint &&
         (hintShown ? (

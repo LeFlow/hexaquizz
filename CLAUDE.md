@@ -50,7 +50,7 @@ Autres fichiers clés :
   Catégorie déjà possédée = question bonus ; bonne réponse = choix libre de la catégorie suivante.
   Mauvaise réponse = main suivante. Premier à réunir les jetons requis gagne.
 - Pas de répétition de question dans une partie. Difficulté réglable (1 à 3).
-- Questions ouvertes / emoji / résumé sans choix : « Révéler la réponse » puis validation par l'animateur
+- Questions ouvertes / emoji / rébus / résumé sans choix : « Révéler la réponse » puis validation par l'animateur
   (pas de saisie texte en v1).
 - Chrono facultatif (désactivé par défaut) ; temps écoulé = mauvaise réponse.
 - Mélange de thèmes : le tirage choisit d'abord un thème au hasard (parmi ceux qui ont des
@@ -155,23 +155,27 @@ Autres fichiers clés :
    (une saga = un seul titre désigné).
 3. Énigmes emoji : emojis **pertinents et uniques** (pas de doublon, pas d'emoji sans lien clair,
    pas de drapeau réel pour un pays fictif). L'`explanation` justifie chaque emoji.
-4. Résumés « avis à chaud » : ton familier et drôle (« J'ai trop kiffé… ») mais **détails vrais
+4. **Rébus** (type `rebus`) : images séparées par « + », chacune se **prononce** ; les sons bout à
+   bout doivent donner **exactement** la réponse en français (vérifier chaque syllabe ; « chat + eau »
+   ne donne pas « château »). L'`explanation` détaille la lecture de chaque image. N'utiliser que des
+   emojis affichés en couleur partout (pas de cartes à jouer 🂡 ni d'emojis très récents).
+5. Résumés « avis à chaud » : ton familier et drôle (« J'ai trop kiffé… ») mais **détails vrais
    et identifiables**.
-5. Œuvres non sorties ou mal connues : pas de questions détaillées. (MCU : aucune question sur
+6. Œuvres non sorties ou mal connues : pas de questions détaillées. (MCU : aucune question sur
    _Spider-Man: Brand New Day_ ; seulement des faits certains sur _Brave New World_, _Thunderbolts\*_,
    _Les 4 Fantastiques : Premiers pas_.)
-6. Chaque question a une `explanation` courte, vraie et utile.
-7. **Aucune image sous droit d'auteur** (affiches, captures, personnages officiels) : texte, emojis et
+7. Chaque question a une `explanation` courte, vraie et utile.
+8. **Aucune image sous droit d'auteur** (affiches, captures, personnages officiels) : texte, emojis et
    visuels originaux uniquement.
-8. Pas de longues citations de dialogues : reformuler.
-9. Termes de la **VF** dans les énoncés (ex. MCU : « Pierres d'Infinité »). Le mot du jeton
-   (« gemme ») vient de `vocabulary` du thème.
-10. **Aucun nom de marque** dans le nom, le titre ou le logo du jeu : seulement dans le contenu des questions.
-11. `id` de question unique et **stable** (`<theme>-NNNN`), ne jamais réutiliser un id supprimé.
+9. Pas de longues citations de dialogues : reformuler.
+10. Termes de la **VF** dans les énoncés (ex. MCU : « Pierres d'Infinité »). Le mot du jeton
+    (« gemme ») vient de `vocabulary` du thème.
+11. **Aucun nom de marque** dans le nom, le titre ou le logo du jeu : seulement dans le contenu des questions.
+12. `id` de question unique et **stable** (`<theme>-NNNN`), ne jamais réutiliser un id supprimé.
     Nouvel id = **plus grand id existant du thème + 1**, tous fichiers confondus (les anciennes
     tranches par catégorie, 00xx, 01xx…, sont pleines : ne plus s'y fier). Le validateur refuse
     les doublons.
-12. Toujours lancer `npm run validate-content` après un ajout.
+13. Toujours lancer `npm run validate-content` après un ajout.
 
 ## Jalons
 
@@ -183,4 +187,4 @@ Autres fichiers clés :
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
 - [x] Mode coopératif contre l'adversaire (jalons C1 à C4)
-- [ ] 8. Contenu étendu (lots) — lots 1 à 20 faits : MCU 1306 questions, Culture générale 274
+- [ ] 8. Contenu étendu (lots) — lots 1 à 21 faits : MCU 1321 questions, Culture générale 287 (dont des rébus)

@@ -42,7 +42,7 @@ export const t = {
       'Le premier à réunir tous ses jetons gagne la partie.',
     ],
     openQuestions:
-      'Questions sans choix (ouvertes, énigmes, avis à chaud) : répondez à voix haute, révélez la réponse, puis l’animateur valide ou non.',
+      'Questions sans choix (ouvertes, énigmes, rébus, avis à chaud) : répondez à voix haute, révélez la réponse, puis l’animateur valide ou non.',
     competitiveTitle: 'Mode compétitif',
     coopTitle: 'Mode coopératif',
     coopIntro:
@@ -109,6 +109,7 @@ export const t = {
     qcm: 'QCM',
     'vrai-faux': 'Vrai ou faux',
     emoji: 'Énigme emoji',
+    rebus: 'Rébus',
     resume: 'Avis à chaud',
     ouverte: 'Question ouverte',
   } as Record<string, string>,
@@ -174,6 +175,8 @@ export const t = {
     hint: (h: string) => `Indice : ${h}`,
     reveal: 'Révéler la réponse',
     revealHint: 'Réponds à voix haute, puis révèle la réponse.',
+    rebusRule:
+      'Rébus : prononce chaque image à voix haute, les sons mis bout à bout donnent la réponse.',
     answerIs: 'Réponse',
     alsoAccepted: (list: string) => `Aussi accepté : ${list}`,
     judgeTitle: 'La réponse donnée était-elle bonne ?',

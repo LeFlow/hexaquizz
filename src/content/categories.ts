@@ -17,5 +17,5 @@ export type CategoryId = (typeof CATEGORY_IDS)[number];
 export const DIFFICULTIES = [1, 2, 3] as const;
 export type Difficulty = (typeof DIFFICULTIES)[number];
 
-export const QUESTION_TYPES = ['qcm', 'emoji', 'resume', 'vrai-faux', 'ouverte'] as const;
+export const QUESTION_TYPES = ['qcm', 'emoji', 'rebus', 'resume', 'vrai-faux', 'ouverte'] as const;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
