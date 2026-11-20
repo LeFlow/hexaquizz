@@ -143,10 +143,10 @@ Autres fichiers clés :
 ## Jalons
 
 - [x] 1. Fondations
-- [x] 2. Contenu & validation (MCU : 91 questions ; Culture générale : 13, pack d'exemple)
+- [x] 2. Contenu & validation
 - [x] 3. Moteur
 - [x] 4. UI jouable
 - [x] 5. Finition visuelle
 - [x] 6. Mélange de thèmes & sauvegarde
 - [ ] 7. Qualité & build
-- [ ] 8. Contenu étendu (lots)
+- [ ] 8. Contenu étendu (lots) — lot 1 fait : MCU 175 questions, Culture générale 31

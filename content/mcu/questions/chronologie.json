@@ -177,5 +177,186 @@
     "answer": "2019",
     "explanation": "Il est sorti en avril 2019, un an après Avengers: Infinity War.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0414",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": ["Iron Man 2", "Thor", "Captain America: First Avenger", "Avengers"],
+    "answer": "Iron Man 2",
+    "explanation": "Ordre de sortie : Iron Man 2 (2010), Thor (2011), Captain America: First Avenger (2011), Avengers (2012).",
+    "tags": ["film:iron-man-2", "film:thor", "film:captain-america-first-avenger", "film:avengers"]
+  },
+  {
+    "id": "mcu-0415",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année Black Panther est-il sorti au cinéma ?",
+    "choices": ["2018", "2016", "2017", "2019"],
+    "answer": "2018",
+    "explanation": "Il est sorti en février 2018, deux mois avant Avengers: Infinity War.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0416",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Combien de temps Steve Rogers reste-t-il pris dans la glace avant d'être retrouvé ?",
+    "choices": ["Environ 70 ans", "Environ 20 ans", "Environ 50 ans", "Environ 100 ans"],
+    "answer": "Environ 70 ans",
+    "explanation": "Il s'écrase en 1945 et se réveille au début des années 2010.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0417",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films sortis en 2021 est arrivé en dernier au cinéma ?",
+    "choices": [
+      "Spider-Man: No Way Home",
+      "Black Widow",
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Les Éternels"
+    ],
+    "answer": "Spider-Man: No Way Home",
+    "explanation": "Ordre de sortie : Black Widow (juillet), Shang-Chi (septembre), Les Éternels (novembre), No Way Home (décembre).",
+    "tags": [
+      "film:spider-man-no-way-home",
+      "film:black-widow",
+      "film:shang-chi",
+      "film:les-eternels"
+    ]
+  },
+  {
+    "id": "mcu-0418",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Doctor Strange in the Multiverse of Madness ?",
+    "choices": ["2022", "2020", "2021", "2023"],
+    "answer": "2022",
+    "explanation": "Il est sorti au printemps 2022, après la série WandaVision qui prépare l'histoire de Wanda.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0419",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "vrai-faux",
+    "prompt": "Spider-Man: Homecoming est sorti au cinéma avant Thor: Ragnarok.",
+    "answer": true,
+    "explanation": "Homecoming est sorti à l'été 2017, Ragnarok à l'automne 2017.",
+    "tags": ["film:spider-man-homecoming", "film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0420",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année Black Widow est-il sorti au cinéma ?",
+    "choices": ["2021", "2019", "2020", "2022"],
+    "answer": "2021",
+    "explanation": "Prévu en 2020, il a été repoussé à cause de la pandémie de Covid-19.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0421",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel film a ouvert la Phase 4 du MCU au cinéma ?",
+    "choices": [
+      "Black Widow",
+      "Shang-Chi et la Légende des Dix Anneaux",
+      "Les Éternels",
+      "Spider-Man: Far From Home"
+    ],
+    "answer": "Black Widow",
+    "explanation": "La Phase 4 avait commencé sur Disney+ avec WandaVision ; au cinéma, c'est Black Widow qui l'ouvre.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0422",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Les Gardiens de la Galaxie Vol. 3 ?",
+    "choices": ["2023", "2021", "2022", "2024"],
+    "answer": "2023",
+    "explanation": "Il conclut la trilogie des Gardiens réalisée par James Gunn.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0423",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année est sorti Deadpool & Wolverine ?",
+    "choices": ["2024", "2022", "2023", "2025"],
+    "answer": "2024",
+    "explanation": "Il est sorti à l'été 2024.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0424",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, dans quelle année les Avengers retournent-ils à New York, pendant la bataille contre Loki et les Chitauri ?",
+    "choices": ["2012", "2008", "2014", "2016"],
+    "answer": "2012",
+    "explanation": "Ils y récupèrent le sceptre et la Pierre du Temps, et tentent de prendre le Tesseract.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0425",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Ant-Man (2015) est sorti au cinéma après Avengers : L'Ère d'Ultron.",
+    "answer": true,
+    "explanation": "L'Ère d'Ultron est sorti au printemps 2015, Ant-Man à l'été 2015.",
+    "tags": ["film:ant-man", "film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0426",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Laquelle de ces séries est sortie en premier sur Disney+ ?",
+    "choices": ["Loki", "Hawkeye", "Miss Marvel", "Agatha All Along"],
+    "answer": "Loki",
+    "explanation": "Loki (2021), Hawkeye (fin 2021), Miss Marvel (2022), Agatha All Along (2024).",
+    "tags": ["serie:loki", "serie:hawkeye", "serie:miss-marvel", "serie:agatha-all-along"]
+  },
+  {
+    "id": "mcu-0427",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année est sortie la série Agatha All Along ?",
+    "choices": ["2024", "2021", "2022", "2023"],
+    "answer": "2024",
+    "explanation": "Elle met en scène Agatha Harkness, apparue d'abord dans WandaVision.",
+    "tags": ["serie:agatha-all-along"]
   }
 ]

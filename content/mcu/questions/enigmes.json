@@ -214,5 +214,203 @@
     "answer": "Deadpool & Wolverine",
     "explanation": "Deadpool recrute une variante de Wolverine pour sauver son univers ; la TVA les envoie dans le Vide.",
     "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0517",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🕷️🧳 🇮🇹🇬🇧",
+    "choices": [
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Spider-Man: No Way Home",
+      "Captain America: Civil War"
+    ],
+    "answer": "Spider-Man: Far From Home",
+    "explanation": "🕷️ Spider-Man ; 🧳 le voyage scolaire en Europe ; 🇮🇹 Venise ; 🇬🇧 Londres, lieu du combat final.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0518",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "📺🏡🤖🧙‍♀️",
+    "answer": "WandaVision",
+    "hint": "Une série",
+    "explanation": "📺 des épisodes façon sitcom ; 🏡 une petite maison de banlieue ; 🤖 Vision, l'androïde ; 🧙‍♀️ Wanda, la sorcière.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0519",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🔨❄️🌵",
+    "choices": ["Thor", "Thor : Le Monde des ténèbres", "Thor: Ragnarok", "Thor: Love and Thunder"],
+    "answer": "Thor",
+    "explanation": "🔨 Mjolnir ; ❄️ les Géants des glaces ; 🌵 le désert du Nouveau-Mexique où Thor est banni.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0520",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🛡️⚔️🦾🛫",
+    "choices": [
+      "Captain America: Civil War",
+      "Avengers: Endgame",
+      "Captain America : Le Soldat de l'hiver",
+      "Avengers : L'Ère d'Ultron"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "🛡️ Captain America ; ⚔️ les Avengers s'affrontent ; 🦾 le bras métallique de Bucky ; 🛫 la bataille de l'aéroport.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0521",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "💚😠🇧🇷",
+    "choices": ["L'Incroyable Hulk", "Thor: Ragnarok", "Avengers", "Iron Man 2"],
+    "answer": "L'Incroyable Hulk",
+    "explanation": "💚 Hulk ; 😠 la colère qui déclenche la transformation ; 🇧🇷 le Brésil, où Bruce Banner se cache au début du film.",
+    "tags": ["film:l-incroyable-hulk"]
+  },
+  {
+    "id": "mcu-0522",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🛩️👽🐈📼",
+    "answer": "Captain Marvel",
+    "hint": "Un film de 2019",
+    "explanation": "🛩️ Carol Danvers était pilote ; 👽 les Skrulls ; 🐈 Goose ; 📼 les années 1990 et le vidéoclub.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0523",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🐀🌀⏳",
+    "choices": [
+      "Avengers: Endgame",
+      "Ant-Man et la Guêpe",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "🐀 un rat active par hasard la machine qui libère Scott Lang ; 🌀 le Royaume quantique ; ⏳ le voyage dans le temps.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0524",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où un génie en armure crée une IA pour protéger la planète… et l'IA décide que le problème, c'est l'humanité. »",
+    "choices": ["Avengers : L'Ère d'Ultron", "Iron Man 3", "Avengers", "Spider-Man: Far From Home"],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "Ultron, conçu par Tony Stark et Bruce Banner, se retourne contre eux.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0525",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le film où le héros, assigné à résidence avec un bracelet électronique, aide quand même à sauver une maman perdue dans le monde quantique. »",
+    "choices": [
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Avengers: Endgame"
+    ],
+    "answer": "Ant-Man et la Guêpe",
+    "explanation": "Scott Lang est assigné à résidence après Civil War ; il aide Hope et Hank à retrouver Janet.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0526",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Mon moment préféré : pour distraire le grand méchant pendant le combat final, le héros se met… à danser. »",
+    "choices": [
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Thor: Ragnarok",
+      "Ant-Man"
+    ],
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "Peter Quill lance un concours de danse à Ronan pour gagner du temps.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0527",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai hurlé dans la salle quand trois Spider-Man venus de trois univers différents ont fait équipe ! »",
+    "choices": [
+      "Spider-Man: No Way Home",
+      "Spider-Man: Far From Home",
+      "Doctor Strange in the Multiverse of Madness",
+      "Avengers: Endgame"
+    ],
+    "answer": "Spider-Man: No Way Home",
+    "explanation": "Les Peter Parker de Tom Holland, Tobey Maguire et Andrew Garfield se retrouvent.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0528",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Un film émouvant : tout un pays pleure son roi… et un peuple sous-marin mené par un homme aux chevilles ailées débarque. »",
+    "choices": ["Black Panther: Wakanda Forever", "Black Panther", "Les Éternels", "The Marvels"],
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "Après la mort de T'Challa, le Wakanda affronte Namor et le royaume de Talokan.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0529",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé la série où un dieu de la malice se fait arrêter par une administration du temps ultra-bureaucratique… et finit par bosser pour elle. »",
+    "choices": ["Loki", "WandaVision", "Agatha All Along", "Hawkeye"],
+    "answer": "Loki",
+    "explanation": "Arrêté par la TVA, Loki fait équipe avec l'agent Mobius pour traquer une autre variante de lui-même.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0530",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré ce film où le héros, privé de ses armures, fait équipe avec un gamin du Tennessee… et où le terroriste n'est qu'un acteur raté. »",
+    "choices": ["Iron Man 3", "Iron Man 2", "Iron Man", "Spider-Man: Homecoming"],
+    "answer": "Iron Man 3",
+    "explanation": "Tony s'allie à Harley Keener ; le Mandarin est en réalité Trevor Slattery, un acteur.",
+    "tags": ["film:iron-man-3"]
   }
 ]

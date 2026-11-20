@@ -178,5 +178,202 @@
     "answer": true,
     "explanation": "Steve Rogers prouve qu'il en est digne et l'utilise contre Thanos.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0215",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: First Avenger, quel scientifique a mis au point le sérum qui transforme Steve Rogers ?",
+    "choices": ["Abraham Erskine", "Arnim Zola", "Howard Stark", "Hank Pym"],
+    "answer": "Abraham Erskine",
+    "explanation": "Le docteur Erskine est tué juste après l'expérience, emportant le secret de la formule.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0216",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), comment s'appelle l'intelligence artificielle qui assiste Tony Stark ?",
+    "choices": ["JARVIS", "FRIDAY", "EDITH", "Karen"],
+    "answer": "JARVIS",
+    "explanation": "JARVIS gère la maison et les armures ; il deviendra plus tard une partie de Vision.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0217",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Far From Home, comment s'appelle le système de sécurité que Tony Stark lègue à Peter, accessible par des lunettes ?",
+    "choices": ["EDITH", "Karen", "FRIDAY", "JARVIS"],
+    "answer": "EDITH",
+    "explanation": "Mysterio manipule Peter pour récupérer ces lunettes et leur réseau de drones.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0218",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, quel prénom Peter donne-t-il à l'intelligence artificielle de son costume ?",
+    "choices": ["Karen", "EDITH", "FRIDAY", "JARVIS"],
+    "answer": "Karen",
+    "explanation": "Peter découvre cette assistante après avoir désactivé les limitations de son costume.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0219",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, Ultron est créé par Tony Stark et Bruce Banner.",
+    "answer": true,
+    "explanation": "Ils voulaient en faire un bouclier pour protéger la Terre.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0220",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), comment s'appelle le marteau de Thor ?",
+    "choices": ["Mjolnir", "Stormbreaker", "Gungnir", "Jarnbjorn"],
+    "answer": "Mjolnir",
+    "explanation": "Odin le lui retire en le bannissant sur Terre.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0221",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), quelle condition Odin pose-t-il pour pouvoir soulever Mjolnir ?",
+    "choices": [
+      "En être digne",
+      "Être de sang royal",
+      "Porter une Pierre d'Infinité",
+      "Être né à Asgard"
+    ],
+    "answer": "En être digne",
+    "explanation": "Thor retrouve son marteau quand il accepte de se sacrifier pour protéger les autres.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0222",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, qu'utilisent les Avengers pour voyager dans le temps ?",
+    "choices": [
+      "Des combinaisons quantiques et des particules Pym",
+      "L'Œil d'Agamotto",
+      "Le Tesseract",
+      "Une machine du SHIELD"
+    ],
+    "answer": "Des combinaisons quantiques et des particules Pym",
+    "explanation": "Ils passent par le Royaume quantique pour rejoindre différents moments du passé.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0223",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), quel objet Peter Quill défend-il au péril de sa vie parce qu'il lui vient de sa mère ?",
+    "choices": [
+      "Son baladeur et sa cassette « Awesome Mix »",
+      "Une montre à gousset",
+      "Un médaillon en or",
+      "Une photo de famille"
+    ],
+    "answer": "Son baladeur et sa cassette « Awesome Mix »",
+    "explanation": "Sa mère lui avait préparé cette compilation de chansons.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0224",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), quel objet magique choisit Stephen Strange et lui permet de voler ?",
+    "choices": [
+      "La cape de lévitation",
+      "L'Œil d'Agamotto",
+      "Le livre de Cagliostro",
+      "Le sceptre de Loki"
+    ],
+    "answer": "La cape de lévitation",
+    "explanation": "La cape a sa propre volonté et aide Strange pendant les combats.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0225",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), de quel livre Kaecilius arrache-t-il des pages à Kamar-Taj ?",
+    "choices": [
+      "Le livre de Cagliostro",
+      "Le Darkhold",
+      "Le livre de Vishanti",
+      "Le grimoire de Merlin"
+    ],
+    "answer": "Le livre de Cagliostro",
+    "explanation": "Ces pages lui permettent d'appeler Dormammu.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0226",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, combien de Pierres d'Infinité Thanos cherche-t-il à réunir ?",
+    "choices": ["6", "4", "5", "7"],
+    "answer": "6",
+    "explanation": "Espace, Esprit, Réalité, Pouvoir, Temps et Âme.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0227",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, comment s'appelle le traitement qui donne des pouvoirs explosifs aux hommes d'Aldrich Killian ?",
+    "choices": ["Extremis", "Le sérum du super-soldat", "Les particules Pym", "Le vibranium"],
+    "answer": "Extremis",
+    "explanation": "Extremis régénère le corps, mais le rend parfois instable au point d'exploser.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0228",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, quel costume, porté autrefois par Clint Barton, Kate Bishop récupère-t-elle lors d'une vente aux enchères ?",
+    "choices": [
+      "Le costume de Ronin",
+      "Le costume de Black Widow",
+      "Une armure d'Iron Man",
+      "Le bouclier de Captain America"
+    ],
+    "answer": "Le costume de Ronin",
+    "explanation": "Clint l'avait porté pendant ses années sombres, entre Infinity War et Endgame.",
+    "tags": ["serie:hawkeye"]
   }
 ]

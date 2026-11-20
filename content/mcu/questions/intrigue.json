@@ -183,5 +183,224 @@
     "acceptedAnswers": ["High Evolutionary"],
     "explanation": "Ce savant veut créer une société parfaite ; le film révèle le passé douloureux de Rocket.",
     "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0316",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "À la fin d'Iron Man (2008), que révèle Tony Stark lors d'une conférence de presse ?",
+    "choices": [
+      "Qu'il est Iron Man",
+      "Qu'il quitte Stark Industries",
+      "Qu'il va se marier",
+      "Qu'il rachète le SHIELD"
+    ],
+    "answer": "Qu'il est Iron Man",
+    "explanation": "Au lieu de lire l'alibi préparé par le SHIELD, il avoue tout.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0317",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, quel personnage meurt en protégeant Clint Barton et un enfant ?",
+    "choices": ["Pietro Maximoff", "Vision", "Phil Coulson", "Nick Fury"],
+    "answer": "Pietro Maximoff",
+    "explanation": "Pietro, le jumeau de Wanda, s'interpose entre eux et les tirs.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0318",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, quel être Thor fait-il réveiller pour détruire Asgard et vaincre Hela ?",
+    "choices": ["Surtur", "Fenris", "Ymir", "Le Destructeur"],
+    "answer": "Surtur",
+    "explanation": "Loki place la couronne de Surtur dans la Flamme éternelle : le Ragnarok a lieu.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0319",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "À la fin d'Avengers: Infinity War, Captain America fait partie des héros qui disparaissent.",
+    "answer": false,
+    "explanation": "Steve Rogers survit ; il assiste à la disparition de Bucky.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0320",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "À la fin d'Avengers: Endgame, à qui Steve Rogers, devenu vieux, confie-t-il son bouclier ?",
+    "choices": ["Sam Wilson", "Bucky Barnes", "Peter Parker", "Clint Barton"],
+    "answer": "Sam Wilson",
+    "explanation": "Sam deviendra le nouveau Captain America dans la série Falcon et le Soldat de l'hiver.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0321",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, que fait Steve Rogers après avoir rapporté les Pierres à leur époque ?",
+    "choices": [
+      "Il reste dans le passé pour vivre avec Peggy Carter",
+      "Il disparaît dans le Royaume quantique",
+      "Il part dans l'espace avec les Gardiens",
+      "Il devient roi du Wakanda"
+    ],
+    "answer": "Il reste dans le passé pour vivre avec Peggy Carter",
+    "explanation": "On le retrouve âgé, assis sur un banc, après avoir vécu sa vie.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0322",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, quels Spider-Man venus d'autres univers aident Peter ?",
+    "choices": [
+      "Ceux joués par Tobey Maguire et Andrew Garfield",
+      "Miles Morales et Gwen Stacy",
+      "Spider-Man 2099 et Spider-Cochon",
+      "Aucun : il se bat seul"
+    ],
+    "answer": "Ceux joués par Tobey Maguire et Andrew Garfield",
+    "explanation": "Les trois Peter Parker font équipe contre les méchants venus des autres univers.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0323",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, quel méchant blesse mortellement Tante May ?",
+    "choices": ["Le Bouffon vert", "Docteur Octopus", "Electro", "L'Homme-Sable"],
+    "answer": "Le Bouffon vert",
+    "explanation": "Avant de mourir, May rappelle à Peter qu'un grand pouvoir implique de grandes responsabilités.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0324",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, quelle révélation déclenche le combat final entre Tony, Steve et Bucky ?",
+    "choices": [
+      "Bucky, sous l'emprise d'HYDRA, a tué les parents de Tony",
+      "Steve a signé les accords en secret",
+      "Tony a créé le Soldat de l’hiver",
+      "Natasha travaille pour HYDRA"
+    ],
+    "answer": "Bucky, sous l'emprise d'HYDRA, a tué les parents de Tony",
+    "explanation": "Zemo leur montre une vidéo de 1991 ; Tony découvre aussi que Steve le savait.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0325",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, comment Thanos obtient-il la Pierre de l'Esprit ?",
+    "choices": [
+      "En l'arrachant du front de Vision",
+      "En l'échangeant contre Gamora",
+      "En la volant à Doctor Strange",
+      "En la trouvant sur Vormir"
+    ],
+    "answer": "En l'arrachant du front de Vision",
+    "explanation": "Wanda vient de détruire la Pierre, mais Thanos remonte le temps avec la Pierre du Temps.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0326",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man et la Guêpe, que cherchent à faire Hank Pym et Hope van Dyne ?",
+    "choices": [
+      "Ramener Janet van Dyne du Royaume quantique",
+      "Arrêter Thanos",
+      "Retrouver le Tesseract",
+      "Fonder une nouvelle équipe d'Avengers"
+    ],
+    "answer": "Ramener Janet van Dyne du Royaume quantique",
+    "explanation": "Janet, la mère de Hope, y est restée piégée pendant une trentaine d'années.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0327",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, quel méchant s'est juré de tuer tous les dieux ?",
+    "choices": ["Gorr", "Hela", "Malekith", "Surtur"],
+    "answer": "Gorr",
+    "explanation": "Gorr, surnommé le Boucher des dieux, manie une épée capable de tuer les dieux.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0328",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, que découvre Carol Danvers sur les Skrulls ?",
+    "choices": [
+      "Ce sont des réfugiés pourchassés par les Kree",
+      "Ils ont créé les Pierres d'Infinité",
+      "Ils travaillent pour Thanos",
+      "Ils viennent d'Asgard"
+    ],
+    "answer": "Ce sont des réfugiés pourchassés par les Kree",
+    "explanation": "Les Kree présentaient les Skrulls comme des ennemis ; Carol change de camp.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0329",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, qui devient la nouvelle Panthère noire ?",
+    "choices": ["Shuri", "Nakia", "Okoye", "Ramonda"],
+    "answer": "Shuri",
+    "explanation": "Après la mort de T'Challa, Shuri recrée l'herbe en forme de cœur.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0330",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), comment Tony Stark détruit-il le vaisseau-mère des Chitauri ?",
+    "choices": [
+      "Il emmène un missile nucléaire à travers le portail",
+      "Il pirate leurs ordinateurs",
+      "Il utilise le Tesseract",
+      "Il fait exploser son armure à bord"
+    ],
+    "answer": "Il emmène un missile nucléaire à travers le portail",
+    "explanation": "Il manque de rester de l'autre côté : Hulk le rattrape dans sa chute.",
+    "tags": ["film:avengers"]
   }
 ]

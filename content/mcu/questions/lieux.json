@@ -187,5 +187,163 @@
     "answer": "Nouveau-Mexique",
     "explanation": "Il atterrit près de la petite ville de Puente Antiguo, où il rencontre Jane Foster.",
     "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0117",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, dans quel pays se déroule la grande bataille contre l'armée de Thanos sur Terre ?",
+    "choices": ["Wakanda", "Sokovie", "Écosse", "États-Unis"],
+    "answer": "Wakanda",
+    "explanation": "Les Avengers y emmènent Vision pour que Shuri retire la Pierre de l'Esprit.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0118",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), comment s'appelle le pont qui relie Asgard aux autres mondes ?",
+    "choices": ["Bifrost", "Yggdrasil", "Valhalla", "Midgard"],
+    "answer": "Bifrost",
+    "explanation": "Heimdall en garde l'accès ; Thor le détruit à la fin du film.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0119",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "Dans les films Thor, les Asgardiens appellent la Terre « Midgard ».",
+    "answer": true,
+    "explanation": "Midgard est le nom du monde des humains dans la mythologie nordique, repris par les films.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0120",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), dans quelles villes se trouvent les trois sanctuaires qui protègent la Terre ?",
+    "choices": [
+      "New York, Londres et Hong Kong",
+      "New York, Paris et Tokyo",
+      "Londres, Katmandou et Rome",
+      "Hong Kong, Le Caire et Moscou"
+    ],
+    "answer": "New York, Londres et Hong Kong",
+    "explanation": "Kaecilius détruit ceux de Londres et de New York ; la bataille finale a lieu à Hong Kong.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0121",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie (2014), sur quelle planète se trouve le quartier général du Nova Corps, que Ronan veut détruire ?",
+    "choices": ["Xandar", "Hala", "Morag", "Sakaar"],
+    "answer": "Xandar",
+    "explanation": "Ronan veut anéantir Xandar avec la Pierre du Pouvoir.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
+  },
+  {
+    "id": "mcu-0122",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, dans quelle petite ville du Tennessee Tony Stark se réfugie-t-il avec son armure en panne ?",
+    "choices": ["Rose Hill", "Nashville", "Memphis", "Puente Antiguo"],
+    "answer": "Rose Hill",
+    "explanation": "Il y rencontre Harley Keener, un garçon qui l'aide à se remettre sur pied.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0123",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, où se trouve la villa de Tony Stark détruite par une attaque d'hélicoptères ?",
+    "choices": ["Malibu", "New York", "Miami", "Seattle"],
+    "answer": "Malibu",
+    "explanation": "La villa perchée au-dessus de l'océan s'effondre dans le Pacifique.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0124",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, dans quel quartier de New York vit Peter Parker ?",
+    "choices": ["Queens", "Brooklyn", "Manhattan", "Le Bronx"],
+    "answer": "Queens",
+    "explanation": "Peter vit avec sa tante May dans le Queens.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0126",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, dans quel quartier de Londres a lieu la bataille finale contre Malekith ?",
+    "choices": ["Greenwich", "Soho", "Camden", "Westminster"],
+    "answer": "Greenwich",
+    "explanation": "La Convergence des mondes s'y produit, et le combat traverse plusieurs royaumes.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0127",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "ouverte",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, comment s'appelle le village caché d'où vient la mère de Shang-Chi ?",
+    "answer": "Ta Lo",
+    "explanation": "Ta Lo, protégé par une forêt qui se déplace, abrite des créatures légendaires.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0128",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 1,
+    "type": "vrai-faux",
+    "prompt": "La série Hawkeye se déroule à New York pendant les fêtes de fin d'année.",
+    "answer": true,
+    "explanation": "Clint espère rentrer chez lui à temps pour Noël.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0129",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, dans quelle ville de Corée du Sud se déroule la poursuite en voiture contre Klaue ?",
+    "choices": ["Busan", "Séoul", "Incheon", "Daegu"],
+    "answer": "Busan",
+    "explanation": "Tout commence dans un casino clandestin de Busan.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0130",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Far From Home, dans quelle ville a lieu le combat final contre Mysterio ?",
+    "choices": ["Londres", "Venise", "Prague", "Berlin"],
+    "answer": "Londres",
+    "explanation": "Le combat se déroule autour du Tower Bridge.",
+    "tags": ["film:spider-man-far-from-home"]
   }
 ]
