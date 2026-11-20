@@ -13,9 +13,12 @@ import {
 } from '../engine';
 import { t } from '../i18n/fr';
 import {
+  clearHistory,
   clearSavedGame,
   loadGame,
+  loadHistory,
   loadPreferences,
+  recordHistory,
   saveGame,
   savePreferences,
 } from '../storage/save';
@@ -58,11 +61,21 @@ export function App() {
   const bank = useMemo(() => createQuestionBank(themePacks, themeIds), [themeIds]);
 
   // Sauvegarde automatique à chaque coup ; effacée quand la partie est terminée.
+  // L'historique (questions vues, toutes parties confondues) est mis à jour en même temps.
   useEffect(() => {
     if (!game) return;
+    recordHistory(game.askedIds);
     if (game.phase === 'finished') clearSavedGame();
     else saveGame(game);
   }, [game]);
+
+  /** Nombre de questions des thèmes choisis déjà vues lors de parties précédentes. */
+  const [historyVersion, setHistoryVersion] = useState(0);
+  const seenCount = useMemo(
+    () => loadHistory().filter((id) => bank.byId.has(id)).length,
+    // historyVersion force le recalcul après un effacement ; screen, au retour sur les réglages.
+    [bank, historyVersion, screen],
+  );
 
   // Partie à reprendre, proposée sur l'accueil.
   const saved = useMemo(() => (screen === 'home' ? loadGame(themePacks) : null), [screen]);
@@ -102,7 +115,9 @@ export function App() {
     setPlayers(newPlayers);
     setSetup(values);
     try {
-      setGame(createGame({ ...values, themeIds }, newPlayers, bank, seedFromClock()));
+      setGame(
+        createGame({ ...values, themeIds }, newPlayers, bank, seedFromClock(), loadHistory()),
+      );
       savePreferences({ themeIds, players: newPlayers, config: values });
       setSetupError(null);
       setScreen('game');
@@ -149,6 +164,12 @@ export function App() {
             initialPlayers={players}
             initialConfig={setup}
             error={setupError}
+            seenCount={seenCount}
+            totalCount={bank.questions.length}
+            onForgetHistory={() => {
+              clearHistory();
+              setHistoryVersion((v) => v + 1);
+            }}
             onBack={() => setScreen('themes')}
             onStart={startGame}
           />

@@ -91,6 +91,11 @@ export interface GameState {
   winnerId: string | null;
   /** Raison de fin : victoire, ou plus aucune question disponible. */
   endReason: 'victory' | 'exhausted' | null;
+  /**
+   * Questions vues lors des parties précédentes (de la plus ancienne à la plus récente) :
+   * reprises seulement en dernier recours. Facultatif (anciennes sauvegardes).
+   */
+  recentIds?: string[];
 }
 
 export type GameAction =

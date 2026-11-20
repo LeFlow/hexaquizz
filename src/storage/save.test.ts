@@ -4,7 +4,17 @@ import { STORAGE_PREFIX } from '../config';
 import { themePacks } from '../content/loader';
 import { createGame, createQuestionBank, DEFAULT_CONFIG, gameReducer } from '../engine';
 import { PLAYERS } from '../engine/testUtils';
-import { clearSavedGame, loadGame, loadPreferences, saveGame, savePreferences } from './save';
+import {
+  clearHistory,
+  clearSavedGame,
+  HISTORY_MAX,
+  loadGame,
+  loadHistory,
+  loadPreferences,
+  recordHistory,
+  saveGame,
+  savePreferences,
+} from './save';
 
 const bank = createQuestionBank(themePacks, ['mcu']);
 const newGame = () => createGame({ ...DEFAULT_CONFIG, themeIds: ['mcu'] }, PLAYERS, bank, 123);
@@ -68,5 +78,26 @@ describe('préférences', () => {
   it('résiste à un stockage corrompu', () => {
     localStorage.setItem(`${STORAGE_PREFIX}preferences`, '42');
     expect(loadPreferences(themePacks)).toBeNull();
+  });
+});
+
+describe('historique des questions vues', () => {
+  it('ajoute les questions dans l’ordre, sans doublon, la plus récente à la fin', () => {
+    recordHistory(['a', 'b']);
+    recordHistory(['c', 'a']);
+    expect(loadHistory()).toEqual(['b', 'c', 'a']);
+  });
+
+  it('oublie les plus anciennes au-delà du plafond', () => {
+    recordHistory(Array.from({ length: HISTORY_MAX + 10 }, (_, i) => `q${i}`));
+    const history = loadHistory();
+    expect(history).toHaveLength(HISTORY_MAX);
+    expect(history[0]).toBe('q10');
+  });
+
+  it('peut être effacé', () => {
+    recordHistory(['a']);
+    clearHistory();
+    expect(loadHistory()).toEqual([]);
   });
 });

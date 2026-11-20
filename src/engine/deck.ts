@@ -56,10 +56,29 @@ function pickBalanced(rng: RngState, candidates: Question[]): [Question, RngStat
 }
 
 /**
+ * Choix parmi des candidates en tenant compte de l'historique des parties précédentes :
+ * d'abord les questions jamais vues récemment ; sinon, les plus anciennement vues
+ * (le quart le plus ancien), pour retarder au maximum les répétitions.
+ */
+function pickFresh(
+  rng: RngState,
+  candidates: Question[],
+  recentIds: readonly string[],
+): [Question, RngState] {
+  const age = new Map(recentIds.map((id, i) => [id, i])); // 0 = le plus ancien
+  const fresh = candidates.filter((q) => !age.has(q.id));
+  if (fresh.length > 0) return pickBalanced(rng, fresh);
+  const oldestFirst = [...candidates].sort((a, b) => age.get(a.id)! - age.get(b.id)!);
+  return pickBalanced(rng, oldestFirst.slice(0, Math.max(1, Math.ceil(oldestFirst.length / 4))));
+}
+
+/**
  * Tire une question non posée dans la catégorie.
  * 1. parmi les difficultés choisies ;
  * 2. sinon, parmi la difficulté la plus proche disponible (repli) ;
  * 3. sinon null (catégorie épuisée).
+ * À chaque étape, les questions vues lors des parties précédentes (`recentIds`, de la plus
+ * ancienne à la plus récente) ne sont reprises qu'en dernier recours.
  */
 export function drawQuestion(
   bank: QuestionBank,
@@ -67,22 +86,24 @@ export function drawQuestion(
   difficulties: readonly Difficulty[],
   askedIds: readonly string[],
   rng: RngState,
+  recentIds: readonly string[] = [],
 ): [Draw | null, RngState] {
   const pool = remaining(bank, category, new Set(askedIds));
   if (pool.length === 0) return [null, rng];
 
   const preferred = pool.filter((q) => difficulties.includes(q.difficulty));
   if (preferred.length > 0) {
-    const [question, next] = pickBalanced(rng, preferred);
+    const [question, next] = pickFresh(rng, preferred, recentIds);
     return [{ question, difficultyFallback: false }, next];
   }
 
   // Repli : difficulté la plus proche des difficultés choisies.
   const distance = (d: Difficulty) => Math.min(...difficulties.map((x) => Math.abs(x - d)));
   const best = Math.min(...pool.map((q) => distance(q.difficulty)));
-  const [question, next] = pickBalanced(
+  const [question, next] = pickFresh(
     rng,
     pool.filter((q) => distance(q.difficulty) === best),
+    recentIds,
   );
   return [{ question, difficultyFallback: true }, next];
 }

@@ -110,3 +110,33 @@ describe('mélange de thèmes', () => {
     expect(smallCount).toBeLessThan(250);
   });
 });
+
+describe('historique entre parties', () => {
+  const questions = Array.from({ length: 8 }, () => makeQuestion('lieux', 1));
+  const bank = makeBank(questions);
+  const ids = questions.map((q) => q.id);
+
+  it('évite les questions vues récemment tant qu’il en reste des inédites', () => {
+    const recent = ids.slice(0, 6);
+    for (let seed = 0; seed < 50; seed++) {
+      const [draw] = drawQuestion(bank, 'lieux', [1], [], seed, recent);
+      expect(recent).not.toContain(draw!.question.id);
+    }
+  });
+
+  it('reprend d’abord les plus anciennement vues quand tout a déjà été vu', () => {
+    // Ordre : ids[0] est la plus ancienne ; le quart le plus ancien = 2 questions.
+    for (let seed = 0; seed < 50; seed++) {
+      const [draw] = drawQuestion(bank, 'lieux', [1], [], seed, ids);
+      expect(ids.slice(0, 2)).toContain(draw!.question.id);
+    }
+  });
+
+  it('la difficulté choisie reste prioritaire sur la nouveauté', () => {
+    const easy = makeQuestion('objets', 1);
+    const hard = makeQuestion('objets', 3);
+    const b = makeBank([easy, hard]);
+    const [draw] = drawQuestion(b, 'objets', [1], [], 1, [easy.id]);
+    expect(draw!.question.id).toBe(easy.id);
+  });
+});

@@ -69,6 +69,11 @@ export const t = {
     seconds: (n: number) => `${n} secondes`,
     maxPerTurn: 'Questions d’affilée au maximum',
     start: 'Lancer la partie',
+    history: (seen: number, total: number) =>
+      seen === 0
+        ? `${total} questions disponibles, toutes inédites.`
+        : `${seen} question(s) sur ${total} déjà vue(s) lors de parties précédentes : elles ne reviendront qu’une fois les inédites épuisées.`,
+    forgetHistory: 'Oublier les questions déjà vues',
   },
 
   difficulty: {

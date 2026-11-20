@@ -220,3 +220,25 @@ function playToEnd(onStep: () => void = () => {}): Set<string> {
   }
   throw new Error('La partie ne se termine pas');
 }
+
+describe('historique entre parties', () => {
+  it('compte les questions déjà vues et permet de les oublier', () => {
+    vi.useFakeTimers();
+    goToSetup();
+    expect(root.textContent).toContain('toutes inédites');
+    clickText(t.setup.start);
+    clickText(t.turnIntro.go);
+    clickText(t.game.roll);
+    act(() => {
+      vi.advanceTimersByTime(5000);
+    });
+    clickText(t.game.quit);
+    clickText(t.game.quitYes);
+
+    goToSetup();
+    expect(root.textContent).toContain('1 question(s) sur');
+    clickText(t.setup.forgetHistory);
+    expect(root.textContent).toContain('toutes inédites');
+    vi.useRealTimers();
+  });
+});

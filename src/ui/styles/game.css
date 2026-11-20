@@ -612,3 +612,16 @@ select:focus-visible {
   color: var(--text);
   font-weight: 700;
 }
+
+.history {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-top: var(--gap);
+}
+
+.history p {
+  flex: 1 1 18rem;
+  margin: 0;
+}

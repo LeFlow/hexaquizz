@@ -31,12 +31,16 @@ interface Props {
   initialPlayers: PlayerSetup[];
   initialConfig: SetupValues;
   error: string | null;
+  /** Questions des thèmes choisis déjà vues lors des parties précédentes. */
+  seenCount: number;
+  totalCount: number;
+  onForgetHistory: () => void;
   onStart: (players: PlayerSetup[], config: SetupValues) => void;
   onBack: () => void;
 }
 
 export function SetupScreen(props: Props) {
-  const { skin, error, onStart, onBack } = props;
+  const { skin, error, seenCount, totalCount, onForgetHistory, onStart, onBack } = props;
   const [players, setPlayers] = useState(props.initialPlayers);
   const [config, setConfig] = useState(props.initialConfig);
   const titleRef = useAutoFocus<HTMLHeadingElement>();
@@ -211,6 +215,15 @@ export function SetupScreen(props: Props) {
             </label>
           </div>
         </fieldset>
+
+        <div class="history">
+          <p class="muted small">{t.setup.history(seenCount, totalCount)}</p>
+          {seenCount > 0 && (
+            <button class="btn btn--small" type="button" onClick={onForgetHistory}>
+              {t.setup.forgetHistory}
+            </button>
+          )}
+        </div>
 
         {error && (
           <p class="error" role="alert">

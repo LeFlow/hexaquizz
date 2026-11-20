@@ -144,3 +144,29 @@ export function loadPreferences(packs: readonly ThemePack[]): Preferences | null
     config: raw.config as unknown as Preferences['config'],
   };
 }
+
+// ---------------------------------------------------------------------------
+// Historique des questions vues (toutes parties confondues)
+// ---------------------------------------------------------------------------
+
+const HISTORY_KEY = `${STORAGE_PREFIX}historique`;
+/** Au-delà, on oublie les plus anciennes. */
+export const HISTORY_MAX = 1500;
+
+/** Ids des questions déjà vues, de la plus ancienne à la plus récente. */
+export function loadHistory(): string[] {
+  const raw = read(HISTORY_KEY);
+  return Array.isArray(raw) ? raw.filter((id): id is string => typeof id === 'string') : [];
+}
+
+/** Ajoute des questions vues (déplacées en fin de liste si elles y étaient déjà). */
+export function recordHistory(ids: readonly string[]) {
+  if (ids.length === 0) return;
+  const added = new Set(ids);
+  const next = [...loadHistory().filter((id) => !added.has(id)), ...added];
+  write(HISTORY_KEY, next.slice(-HISTORY_MAX));
+}
+
+export function clearHistory() {
+  remove(HISTORY_KEY);
+}

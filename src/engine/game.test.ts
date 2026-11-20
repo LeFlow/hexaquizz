@@ -4,6 +4,7 @@ import { themePacks } from '../content/loader';
 import { createQuestionBank, getQuestion } from './deck';
 import {
   activePlayer,
+  createGame,
   gameReducer,
   missingCategories,
   needsJudgement,
@@ -460,5 +461,18 @@ describe('nextStep et ranking', () => {
     const bank = fullBank();
     const won = rollAndAnswer(newGame(bank, { tokensToWin: 1 }), bank, true);
     expect(ranking(won)[0]!.player.id).toBe('p1');
+  });
+});
+
+describe('historique transmis à la partie', () => {
+  it('conserve les ids connus de la banque et les utilise au tirage', () => {
+    const bank = makeBank([makeQuestion('lieux'), makeQuestion('lieux')]);
+    const [first, second] = bank.questions;
+    const state = createGame({ ...DEFAULT_CONFIG, themeIds: ['test'] }, PLAYERS, bank, 3, [
+      'inconnue-0001',
+      first!.id,
+    ]);
+    expect(state.recentIds).toEqual([first!.id]);
+    expect(play(state, bank, { type: 'ROLL' }).current!.questionId).toBe(second!.id);
   });
 });

@@ -65,6 +65,8 @@ export function createGame(
   players: PlayerSetup[],
   bank: QuestionBank,
   seed: RngState,
+  /** Historique des parties précédentes (ids, du plus ancien au plus récent). */
+  recentIds: readonly string[] = [],
 ): GameState {
   validateSetup(config, players, bank);
   return {
@@ -89,6 +91,7 @@ export function createGame(
     rng: seed >>> 0,
     winnerId: null,
     endReason: null,
+    recentIds: recentIds.filter((id) => bank.byId.has(id)),
   };
 }
 
@@ -145,6 +148,7 @@ function startQuestion(state: GameState, category: CategoryId, bank: QuestionBan
     state.config.difficulties,
     state.askedIds,
     state.rng,
+    state.recentIds,
   );
   if (!draw) throw new GameError(`Plus aucune question dans la catégorie « ${category} ».`);
 
