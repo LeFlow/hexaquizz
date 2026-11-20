@@ -1,0 +1,90 @@
+import { describe, expect, it } from 'vitest';
+import {
+  availableCategories,
+  createQuestionBank,
+  drawQuestion,
+  hasChoices,
+  isCorrectAnswer,
+} from './deck';
+import { makeBank, makePack, makeQuestion } from './testUtils';
+
+describe('createQuestionBank', () => {
+  it('ne garde que les thèmes sélectionnés (et mélange plusieurs thèmes)', () => {
+    const a = makePack('alpha', 2);
+    const b = makePack('beta', 2);
+    expect(createQuestionBank([a, b], ['alpha']).questions).toHaveLength(12);
+    const both = createQuestionBank([a, b], ['alpha', 'beta']);
+    expect(both.questions).toHaveLength(24);
+    expect(new Set(both.questions.map((q) => q.theme))).toEqual(new Set(['alpha', 'beta']));
+  });
+});
+
+describe('drawQuestion', () => {
+  const bank = makeBank([
+    makeQuestion('lieux', 1),
+    makeQuestion('lieux', 2),
+    makeQuestion('lieux', 3),
+    makeQuestion('objets', 1),
+  ]);
+
+  it('tire dans la catégorie demandée', () => {
+    const [draw] = drawQuestion(bank, 'lieux', [1, 2, 3], [], 1);
+    expect(draw!.question.category).toBe('lieux');
+  });
+
+  it('respecte les difficultés choisies', () => {
+    for (let seed = 0; seed < 30; seed++) {
+      const [draw] = drawQuestion(bank, 'lieux', [2], [], seed);
+      expect(draw!.question.difficulty).toBe(2);
+      expect(draw!.difficultyFallback).toBe(false);
+    }
+  });
+
+  it('ne retire jamais une question déjà posée', () => {
+    const asked: string[] = [];
+    let rng = 5;
+    for (let i = 0; i < 3; i++) {
+      const [draw, next] = drawQuestion(bank, 'lieux', [1, 2, 3], asked, rng);
+      expect(asked).not.toContain(draw!.question.id);
+      asked.push(draw!.question.id);
+      rng = next;
+    }
+    expect(drawQuestion(bank, 'lieux', [1, 2, 3], asked, rng)[0]).toBeNull();
+  });
+
+  it('se replie sur la difficulté la plus proche quand la difficulté choisie est épuisée', () => {
+    const hard = bank.questions.find((q) => q.category === 'lieux' && q.difficulty === 3)!;
+    const [draw] = drawQuestion(bank, 'lieux', [3], [hard.id], 1);
+    expect(draw!.difficultyFallback).toBe(true);
+    expect(draw!.question.difficulty).toBe(2);
+  });
+});
+
+describe('availableCategories', () => {
+  it('liste les catégories qui ont encore des questions', () => {
+    const q = makeQuestion('objets');
+    const bank = makeBank([makeQuestion('lieux'), q]);
+    expect(availableCategories(bank, [])).toEqual(['lieux', 'objets']);
+    expect(availableCategories(bank, [q.id])).toEqual(['lieux']);
+  });
+});
+
+describe('réponses', () => {
+  it('compare les choix sans tenir compte de la casse ni des espaces', () => {
+    const q = makeQuestion('lieux');
+    expect(isCorrectAnswer(q, ' bon ')).toBe(true);
+    expect(isCorrectAnswer(q, 'Faux 1')).toBe(false);
+  });
+
+  it('gère le vrai/faux', () => {
+    const q = makeQuestion('lieux', 1, 'vrai-faux');
+    expect(isCorrectAnswer(q, true)).toBe(true);
+    expect(isCorrectAnswer(q, false)).toBe(false);
+  });
+
+  it('distingue questions à choix et questions à juger', () => {
+    expect(hasChoices(makeQuestion('lieux', 1, 'qcm'))).toBe(true);
+    expect(hasChoices(makeQuestion('lieux', 1, 'vrai-faux'))).toBe(true);
+    expect(hasChoices(makeQuestion('lieux', 1, 'ouverte'))).toBe(false);
+  });
+});

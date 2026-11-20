@@ -1,0 +1,87 @@
+/**
+ * Banque de questions et tirage sans répétition.
+ * Ne dépend d'aucun thème précis : seulement du modèle de question.
+ */
+import { CATEGORY_IDS, type CategoryId, type Difficulty } from '../content/categories';
+import type { Question, ThemePack } from '../content/types';
+import { pick, type RngState } from './rng';
+
+export interface QuestionBank {
+  questions: readonly Question[];
+  byId: ReadonlyMap<string, Question>;
+}
+
+/** Construit la banque à partir des packs sélectionnés. */
+export function createQuestionBank(packs: readonly ThemePack[], themeIds: string[]): QuestionBank {
+  const selected = packs.filter((p) => themeIds.includes(p.theme.id));
+  const questions = selected.flatMap((p) => p.questions);
+  return { questions, byId: new Map(questions.map((q) => [q.id, q])) };
+}
+
+export function getQuestion(bank: QuestionBank, id: string): Question {
+  const q = bank.byId.get(id);
+  if (!q) throw new Error(`Question introuvable : ${id}`);
+  return q;
+}
+
+/** Questions encore disponibles (jamais posées) dans une catégorie, toutes difficultés. */
+function remaining(bank: QuestionBank, category: CategoryId, asked: ReadonlySet<string>) {
+  return bank.questions.filter((q) => q.category === category && !asked.has(q.id));
+}
+
+/** Catégories qui ont encore au moins une question disponible. */
+export function availableCategories(bank: QuestionBank, askedIds: readonly string[]): CategoryId[] {
+  const asked = new Set(askedIds);
+  return CATEGORY_IDS.filter((c) => remaining(bank, c, asked).length > 0);
+}
+
+export interface Draw {
+  question: Question;
+  /** Vrai si on a dû sortir des difficultés choisies. */
+  difficultyFallback: boolean;
+}
+
+/**
+ * Tire une question non posée dans la catégorie.
+ * 1. parmi les difficultés choisies ;
+ * 2. sinon, parmi la difficulté la plus proche disponible (repli) ;
+ * 3. sinon null (catégorie épuisée).
+ */
+export function drawQuestion(
+  bank: QuestionBank,
+  category: CategoryId,
+  difficulties: readonly Difficulty[],
+  askedIds: readonly string[],
+  rng: RngState,
+): [Draw | null, RngState] {
+  const pool = remaining(bank, category, new Set(askedIds));
+  if (pool.length === 0) return [null, rng];
+
+  const preferred = pool.filter((q) => difficulties.includes(q.difficulty));
+  if (preferred.length > 0) {
+    const [question, next] = pick(rng, preferred);
+    return [{ question, difficultyFallback: false }, next];
+  }
+
+  // Repli : difficulté la plus proche des difficultés choisies.
+  const distance = (d: Difficulty) => Math.min(...difficulties.map((x) => Math.abs(x - d)));
+  const best = Math.min(...pool.map((q) => distance(q.difficulty)));
+  const [question, next] = pick(
+    rng,
+    pool.filter((q) => distance(q.difficulty) === best),
+  );
+  return [{ question, difficultyFallback: true }, next];
+}
+
+/** La question se joue-t-elle avec des choix (sinon : révéler puis juger) ? */
+export function hasChoices(q: Question): boolean {
+  return q.type === 'vrai-faux' || ('choices' in q && Array.isArray(q.choices));
+}
+
+const normalize = (s: string) => s.trim().toLowerCase();
+
+/** Vérifie une réponse donnée à une question à choix. */
+export function isCorrectAnswer(q: Question, given: string | boolean): boolean {
+  if (q.type === 'vrai-faux') return given === q.answer;
+  return typeof given === 'string' && normalize(given) === normalize(q.answer);
+}

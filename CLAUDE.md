@@ -48,7 +48,28 @@ Autres fichiers clés :
 - Questions ouvertes / emoji / résumé sans choix : « Révéler la réponse » puis validation par l'animateur
   (pas de saisie texte en v1).
 - Chrono facultatif (désactivé par défaut) ; temps écoulé = mauvaise réponse.
-- Pistes futures (ne pas coder, ne pas bloquer) : coop contre un boss, duel chronométré, cartes bonus,
+- Difficulté épuisée dans une catégorie : repli sur la difficulté la plus proche (`difficultyFallback`).
+  Plus aucune question nulle part : fin de partie `endReason: 'exhausted'` (sans vainqueur).
+
+## Moteur (`src/engine/`)
+
+- Point d'entrée : `src/engine/index.ts`. L'UI n'importe que depuis là.
+- `createGame(config, players, bank, seed)` puis `gameReducer(state, action, bank)` ; la banque
+  (`createQuestionBank(packs, themeIds)`) est passée en paramètre et **ne fait pas partie de l'état**.
+- L'état (`GameState`) est 100 % JSON (ids de questions + graine RNG) : sauvegardable tel quel.
+- Phases : `roll` → `question` → `result` → `roll` | `choose` (après bonus réussi) | joueur suivant |
+  `finished`. Actions : `ROLL`, `CHOOSE_CATEGORY`, `ANSWER` (questions à choix, le moteur vérifie),
+  `JUDGE` (questions à révéler, l'animateur valide), `TIMEOUT`, `CONTINUE`.
+- Action hors phase ou incohérente → `GameError` (message en français).
+- Vocabulaire du code : « token » (jeton) ; le mot affiché (« gemme »…) vient du thème.
+- Tests : `src/engine/*.test.ts`, outils dans `testUtils.ts` ; simulation de parties complètes
+  sur le vrai contenu avec vérification d'invariants.
+
+## Pistes futures
+
+(Ne pas les coder maintenant, mais ne pas les bloquer.)
+
+- Coop contre un boss, duel chronométré, cartes bonus,
   équipes, tournoi, plateau circulaire, saisie avec correspondance approximative, sons.
 
 ## Conventions de code
@@ -89,7 +110,7 @@ Autres fichiers clés :
 
 - [x] 1. Fondations
 - [x] 2. Contenu & validation (MCU : 91 questions ; Culture générale : 13, pack d'exemple)
-- [ ] 3. Moteur
+- [x] 3. Moteur
 - [ ] 4. UI jouable
 - [ ] 5. Finition visuelle
 - [ ] 6. Mélange de thèmes & sauvegarde
