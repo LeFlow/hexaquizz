@@ -623,5 +623,409 @@
     "answer": "Un ferry coupé en deux",
     "explanation": "Peter avait voulu arrêter seul les trafiquants d'armes du Vautour.",
     "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0346",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: No Way Home, que décide Peter à propos des méchants venus d'autres univers ?",
+    "choices": [
+      "Les soigner avant de les renvoyer",
+      "Les enfermer au Raft",
+      "Les envoyer dans le Royaume quantique",
+      "Les confier à la TVA"
+    ],
+    "answer": "Les soigner avant de les renvoyer",
+    "explanation": "Il veut leur éviter de mourir en retournant dans leur univers ; tante May l'y encourage.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0347",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, de quoi souffre Tony Stark depuis la bataille de New York ?",
+    "choices": ["De crises d'angoisse", "Du poison du palladium", "D'amnésie", "De paralysie"],
+    "answer": "De crises d'angoisse",
+    "explanation": "Le souvenir du portail et de l'espace le hante ; il ne dort plus.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0348",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), pourquoi Odin bannit-il Thor sur Terre ?",
+    "choices": [
+      "Pour avoir attaqué les Géants des glaces par orgueil",
+      "Pour avoir trahi Asgard au profit de Loki",
+      "Pour avoir volé le Tesseract",
+      "Pour protéger Jane Foster"
+    ],
+    "answer": "Pour avoir attaqué les Géants des glaces par orgueil",
+    "explanation": "Son expédition à Jotunheim a ravivé la guerre ; Odin lui retire ses pouvoirs.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0349",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Quel personnage apparaît pour la première fois dans la scène de mi-générique d'Avengers (2012) ?",
+    "choices": ["Thanos", "Ultron", "Ronan", "Ego"],
+    "answer": "Thanos",
+    "explanation": "On découvre que c'est lui qui a fourni l'armée chitauri à Loki.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0350",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Captain America: First Avenger, que fait Steve Rogers pour empêcher l'avion de Crâne Rouge d'atteindre sa cible ?",
+    "choices": [
+      "Il l'écrase dans l'Arctique",
+      "Il le fait exploser en vol",
+      "Il le pose à Londres",
+      "Il le détourne vers Asgard"
+    ],
+    "answer": "Il l'écrase dans l'Arctique",
+    "explanation": "Il sacrifie sa vie pour protéger New York… et se retrouve pris dans la glace.",
+    "tags": ["film:captain-america-first-avenger"]
+  },
+  {
+    "id": "mcu-0351",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, que fait Nick Fury pour échapper à HYDRA ?",
+    "choices": [
+      "Il simule sa propre mort",
+      "Il s'enfuit dans l'espace",
+      "Il se cache au Wakanda",
+      "Il rejoint HYDRA"
+    ],
+    "answer": "Il simule sa propre mort",
+    "explanation": "Grâce à un produit qui ralentit son cœur, il fait croire qu'il a succombé.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0352",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, quelle terrible vérité Ego révèle-t-il à Peter sur la mort de sa mère ?",
+    "choices": [
+      "C'est lui qui lui a implanté sa tumeur",
+      "C'est Yondu qui l'a tuée",
+      "Elle n'est pas morte",
+      "Elle a été enlevée par Thanos"
+    ],
+    "answer": "C'est lui qui lui a implanté sa tumeur",
+    "explanation": "Ego avoue avoir provoqué le cancer de Meredith Quill.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0353",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Spider-Man: Homecoming, que refuse Peter Parker ?",
+    "choices": [
+      "De rejoindre les Avengers",
+      "D'aller au bal",
+      "De garder son costume",
+      "De révéler son identité"
+    ],
+    "answer": "De rejoindre les Avengers",
+    "explanation": "Il préfère rester un « gentil Spider-Man de quartier ».",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0354",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, qui recueille T'Challa, laissé pour mort après sa chute de la cascade ?",
+    "choices": ["La tribu Jabari", "Les Dora Milaje", "La CIA", "Les Éternels"],
+    "answer": "La tribu Jabari",
+    "explanation": "M'Baku le maintient en vie dans la neige, avec l'aide des siens.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0355",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange (2016), que promet Dormammu pour sortir de la boucle temporelle ?",
+    "choices": [
+      "Quitter la Terre et emmener ses fanatiques",
+      "Rendre ses mains à Strange",
+      "Ramener l’Ancien à la vie",
+      "Donner la Pierre du Temps"
+    ],
+    "answer": "Quitter la Terre et emmener ses fanatiques",
+    "explanation": "Strange accepte de rompre la boucle en échange de ce marché.",
+    "tags": ["film:doctor-strange"]
+  },
+  {
+    "id": "mcu-0356",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Comment se termine Avengers: Infinity War pour Thanos ?",
+    "choices": [
+      "Il contemple un lever de soleil dans une cabane paisible",
+      "Il est vaincu par Thor",
+      "Il disparaît en poussière",
+      "Il est emprisonné au Wakanda"
+    ],
+    "answer": "Il contemple un lever de soleil dans une cabane paisible",
+    "explanation": "Son plan accompli, il se retire et sourit, satisfait.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0357",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, comment le Thanos de 2014 découvre-t-il le plan des Avengers ?",
+    "choices": [
+      "Grâce aux souvenirs de Nébula",
+      "Grâce à un espion skrull",
+      "Grâce à la Pierre du Temps",
+      "Grâce à Loki"
+    ],
+    "answer": "Grâce aux souvenirs de Nébula",
+    "explanation": "La Nébula du futur et celle de 2014 partagent des données ; Thanos les consulte.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0358",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Au début d'Avengers: Endgame, que découvrent les Avengers en retrouvant Thanos ?",
+    "choices": [
+      "Qu'il a détruit les Pierres",
+      "Qu'il est déjà mort",
+      "Qu'il a caché les Pierres sur Titan",
+      "Qu'il a un fils"
+    ],
+    "answer": "Qu'il a détruit les Pierres",
+    "explanation": "Impossible d'annuler le claquement : Thor, furieux, lui tranche la tête.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0359",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, comment Nick Fury perd-il son œil ?",
+    "choices": [
+      "Goose le griffe",
+      "Une explosion kree",
+      "Un combat contre un Skrull",
+      "Un accident d’avion"
+    ],
+    "answer": "Goose le griffe",
+    "explanation": "Rien d'héroïque : le Flerken l'a griffé.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0360",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man (2015), comment Scott Lang vient-il à bout de Yellowjacket ?",
+    "choices": [
+      "En rétrécissant jusqu'à l'échelle subatomique pour entrer dans son armure",
+      "En appelant les Avengers",
+      "En l'envoyant dans l'espace",
+      "En volant son costume"
+    ],
+    "answer": "En rétrécissant jusqu'à l'échelle subatomique pour entrer dans son armure",
+    "explanation": "Il risque de se perdre dans le Royaume quantique, mais parvient à en revenir.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0361",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique de Spider-Man: Far From Home, qui découvre-t-on à la place de Nick Fury ?",
+    "choices": ["Le Skrull Talos", "Mysterio", "Loki", "Phil Coulson"],
+    "answer": "Le Skrull Talos",
+    "explanation": "Talos et sa femme Soren avaient pris l'apparence de Fury et de Maria Hill.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0362",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Éternels, quel Éternel a tué Ajak pour servir le plan d'Arishem ?",
+    "choices": ["Ikaris", "Druig", "Kingo", "Phastos"],
+    "answer": "Ikaris",
+    "explanation": "Ikaris trahit les siens pour permettre l'émergence de Tiamut.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0363",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, comment s'appellent les jumeaux de Wanda et Vision ?",
+    "choices": ["Billy et Tommy", "Pietro et Wanda", "Peter et Ned", "Franklin et Valeria"],
+    "answer": "Billy et Tommy",
+    "explanation": "Les deux garçons développent eux aussi des pouvoirs.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0364",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Falcon et le Soldat de l'hiver, quel super-soldat oublié, maltraité par le gouvernement, Sam rencontre-t-il ?",
+    "choices": ["Isaiah Bradley", "John Walker", "Joaquin Torres", "Lemar Hoskins"],
+    "answer": "Isaiah Bradley",
+    "explanation": "Ce vétéran de la guerre de Corée a reçu le sérum, puis a été emprisonné et effacé de l'histoire.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0365",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Au début de la série Loki, quel objet Loki vient-il de voler, ce qui en fait une « variante » ?",
+    "choices": ["Le Tesseract", "Le sceptre", "Mjolnir", "L'Éther"],
+    "answer": "Le Tesseract",
+    "explanation": "Il s'en empare en 2012, pendant le voyage dans le temps d'Avengers: Endgame.",
+    "tags": ["serie:loki"]
+  },
+  {
+    "id": "mcu-0366",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, pourquoi Clint Barton porte-t-il un appareil auditif ?",
+    "choices": [
+      "Il a perdu une partie de son audition",
+      "Pour communiquer avec le SHIELD",
+      "Pour écouter de la musique",
+      "Pour espionner Kate"
+    ],
+    "answer": "Il a perdu une partie de son audition",
+    "explanation": "Des années de combats et d'explosions ont abîmé ses oreilles.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0367",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Miss Marvel, à quel peuple venu d'une autre dimension les ancêtres de Kamala sont-ils liés ?",
+    "choices": ["Les djinns", "Les Kree", "Les Skrulls", "Les Inhumains"],
+    "answer": "Les djinns",
+    "explanation": "Son arrière-grand-mère Aisha faisait partie de ces êtres, surnommés les Clandestins.",
+    "tags": ["serie:miss-marvel"]
+  },
+  {
+    "id": "mcu-0368",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Spider-Man: No Way Home, quel sort Doctor Strange lance-t-il ?",
+    "choices": [
+      "Le monde entier oublie qui est Peter Parker",
+      "Peter perd ses pouvoirs",
+      "Peter part dans un autre univers",
+      "Tante May revient à la vie"
+    ],
+    "answer": "Le monde entier oublie qui est Peter Parker",
+    "explanation": "Même MJ et Ned ne se souviennent plus de lui.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0369",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Love and Thunder, de quelle maladie Jane Foster est-elle atteinte ?",
+    "choices": [
+      "D'un cancer",
+      "D'une amnésie",
+      "Du poison de l’Éther",
+      "D’une malédiction de Gorr"
+    ],
+    "answer": "D'un cancer",
+    "explanation": "Le marteau lui donne des pouvoirs mais affaiblit son corps malade.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0370",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin des Gardiens de la Galaxie Vol. 3, qui devient le nouveau capitaine des Gardiens ?",
+    "choices": ["Rocket", "Groot", "Nébula", "Drax"],
+    "answer": "Rocket",
+    "explanation": "Peter Quill rentre sur Terre et confie l'équipe à Rocket.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0371",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Deadpool & Wolverine, pourquoi l'univers de Deadpool est-il menacé de disparaître ?",
+    "choices": [
+      "Son « être d’ancrage », Wolverine, est mort",
+      "Thanos a claqué des doigts",
+      "Kang veut le détruire",
+      "Deadpool a volé le Tesseract"
+    ],
+    "answer": "Son « être d’ancrage », Wolverine, est mort",
+    "explanation": "Sans Logan, cet univers s'effondre lentement selon la TVA.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0372",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thunderbolts*, quel homme mystérieux, d'abord appelé « Bob », possède des pouvoirs immenses ?",
+    "choices": ["Sentry", "Taskmaster", "Ghost", "Red Guardian"],
+    "answer": "Sentry",
+    "explanation": "Bob est le fruit d'une expérience ; ses pouvoirs cachent une part très sombre.",
+    "tags": ["film:thunderbolts"]
   }
 ]

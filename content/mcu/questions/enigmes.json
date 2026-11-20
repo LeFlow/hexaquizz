@@ -637,5 +637,317 @@
     "answer": "Les 4 Fantastiques : Premiers pas",
     "explanation": "Reed, Sue, Johnny et Ben affrontent Galactus.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0546",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🕷️👭🔴",
+    "choices": ["Black Widow", "Captain America: Civil War", "Hawkeye", "Thunderbolts*"],
+    "answer": "Black Widow",
+    "explanation": "🕷️ la Veuve noire ; 👭 Natasha et sa « sœur » Yelena ; 🔴 la Chambre Rouge.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0547",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "emoji",
+    "prompt": "🌀🏙️👽",
+    "choices": [
+      "Avengers",
+      "Avengers: Endgame",
+      "Avengers: Infinity War",
+      "Avengers : L'Ère d'Ultron"
+    ],
+    "answer": "Avengers",
+    "explanation": "🌀 le portail ouvert par Loki ; 🏙️ New York ; 👽 l'armée chitauri.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0548",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🕷️🧙‍♂️🌀",
+    "choices": [
+      "Spider-Man: No Way Home",
+      "Spider-Man: Far From Home",
+      "Spider-Man: Homecoming",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "Spider-Man: No Way Home",
+    "explanation": "🕷️ Spider-Man ; 🧙‍♂️ le sort de Doctor Strange ; 🌀 le multivers qui s'ouvre.",
+    "tags": ["film:spider-man-no-way-home"]
+  },
+  {
+    "id": "mcu-0549",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🐜🔓🏢",
+    "choices": [
+      "Ant-Man",
+      "Ant-Man et la Guêpe",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Black Widow"
+    ],
+    "answer": "Ant-Man",
+    "explanation": "🐜 Ant-Man ; 🔓 un ancien cambrioleur ; 🏢 le casse chez Pym Technologies.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0550",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🏜️🔧💡",
+    "choices": ["Iron Man", "Iron Man 2", "Iron Man 3", "Avengers"],
+    "answer": "Iron Man",
+    "explanation": "🏜️ la grotte dans le désert ; 🔧 l'armure bricolée ; 💡 le réacteur lumineux dans la poitrine.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0551",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🛡️🐍🚁",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Captain America: First Avenger",
+      "Captain America: Civil War",
+      "Avengers"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "🛡️ Captain America ; 🐍 HYDRA infiltrée au SHIELD ; 🚁 les héliporteurs du projet Insight.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0552",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "emoji",
+    "prompt": "🐐⚡💔",
+    "choices": ["Thor: Love and Thunder", "Thor: Ragnarok", "Thor", "Thor : Le Monde des ténèbres"],
+    "answer": "Thor: Love and Thunder",
+    "explanation": "🐐 les chèvres géantes de Thor ; ⚡ le dieu du tonnerre ; 💔 l'histoire d'amour avec Jane.",
+    "tags": ["film:thor-love-and-thunder"]
+  },
+  {
+    "id": "mcu-0553",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "🏎️⚡🎪",
+    "choices": ["Iron Man 2", "Iron Man", "Iron Man 3", "Black Widow"],
+    "answer": "Iron Man 2",
+    "explanation": "🏎️ le Grand Prix de Monaco ; ⚡ les fouets électriques d'Ivan Vanko ; 🎪 la Stark Expo.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0554",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé le film où un soldat d'un autre temps découvre que l'agence pour laquelle il bosse est infiltrée par ses vieux ennemis… et que son meilleur ami est devenu un assassin. »",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Captain America: Civil War",
+      "Captain America: First Avenger",
+      "Falcon et le Soldat de l'hiver"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "Steve découvre HYDRA au sein du SHIELD et retrouve Bucky, conditionné par HYDRA.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0555",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai adoré le film où le dieu du tonnerre perd ses pouvoirs et doit prouver qu'il est digne… dans un petit bled paumé du désert. »",
+    "choices": ["Thor", "Thor: Ragnarok", "Thor : Le Monde des ténèbres", "Thor: Love and Thunder"],
+    "answer": "Thor",
+    "explanation": "Banni par Odin, Thor atterrit au Nouveau-Mexique et rencontre Jane Foster.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0556",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« Trop bien le film où le grand méchant violet récupère six cailloux magiques un par un… et gagne à la fin ! »",
+    "choices": [
+      "Avengers: Infinity War",
+      "Avengers: Endgame",
+      "Les Gardiens de la Galaxie",
+      "Avengers"
+    ],
+    "answer": "Avengers: Infinity War",
+    "explanation": "Thanos réunit les Pierres d'Infinité et efface la moitié de l'univers.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0557",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé la série où une jeune archère surdouée, fan absolue de son idole, se retrouve à faire équipe avec lui pendant les fêtes. »",
+    "choices": ["Hawkeye", "Miss Marvel", "Black Widow", "Loki"],
+    "answer": "Hawkeye",
+    "explanation": "Kate Bishop fait équipe avec Clint Barton à New York, juste avant Noël.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0558",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré le film où deux sœurs espionnes retrouvent leur fausse famille d'enfance pour faire tomber leur ancien bourreau. »",
+    "choices": ["Black Widow", "Thunderbolts*", "Captain America: Civil War", "Hawkeye"],
+    "answer": "Black Widow",
+    "explanation": "Natasha et Yelena retrouvent Melina et Alexei pour abattre Dreykov.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0559",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai kiffé le film où toute une famille se fait aspirer dans un monde microscopique… et où la grand-mère cache un lourd secret sur un conquérant. »",
+    "choices": [
+      "Ant-Man et la Guêpe : Quantumania",
+      "Ant-Man et la Guêpe",
+      "Ant-Man",
+      "Doctor Strange in the Multiverse of Madness"
+    ],
+    "answer": "Ant-Man et la Guêpe : Quantumania",
+    "explanation": "Janet van Dyne avait croisé Kang le Conquérant pendant son exil dans le Royaume quantique.",
+    "tags": ["film:ant-man-et-la-guepe-quantumania"]
+  },
+  {
+    "id": "mcu-0560",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où un sorcier doit protéger une ado qui saute d'univers en univers, poursuivie par une sorcière prête à tout pour retrouver ses enfants. »",
+    "choices": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Doctor Strange",
+      "Spider-Man: No Way Home",
+      "WandaVision"
+    ],
+    "answer": "Doctor Strange in the Multiverse of Madness",
+    "explanation": "Strange protège America Chavez contre Wanda, corrompue par le Darkhold.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0561",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Trop drôle le film où le héros découvre que son père est une planète vivante… pas très sympa, le papa. »",
+    "choices": [
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Thor: Ragnarok"
+    ],
+    "answer": "Les Gardiens de la Galaxie Vol. 2",
+    "explanation": "Ego, le père de Peter Quill, est un Céleste qui a pris la forme d'une planète.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0562",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« Le film où un lycéen hyper motivé reçoit d'un milliardaire un costume bourré de gadgets… et où le méchant est le père de la fille qu'il aime. »",
+    "choices": [
+      "Spider-Man: Homecoming",
+      "Spider-Man: Far From Home",
+      "Spider-Man: No Way Home",
+      "Captain America: Civil War"
+    ],
+    "answer": "Spider-Man: Homecoming",
+    "explanation": "Tony Stark équipe Peter, et le Vautour se révèle être le père de Liz.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0563",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai trop kiffé la série où le nouveau Captain America choisi par le gouvernement s'avère être une vraie catastrophe. »",
+    "choices": [
+      "Falcon et le Soldat de l'hiver",
+      "Captain America: Brave New World",
+      "Hawkeye",
+      "Loki"
+    ],
+    "answer": "Falcon et le Soldat de l'hiver",
+    "explanation": "John Walker, désigné nouveau Captain America, perd vite le contrôle.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0564",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« Le film où une pilote amnésique tombe du ciel… droit dans un vidéoclub des années 90. »",
+    "choices": ["Captain Marvel", "The Marvels", "Black Widow", "Les Éternels"],
+    "answer": "Captain Marvel",
+    "explanation": "Carol Danvers s'écrase sur Terre en 1995 et retrouve peu à peu la mémoire.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0565",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« J'ai pleuré tout le film : les héros remontent le temps pour récupérer les Pierres et réparer le claquement de doigts. »",
+    "choices": ["Avengers: Endgame", "Avengers: Infinity War", "Ant-Man et la Guêpe", "Loki"],
+    "answer": "Avengers: Endgame",
+    "explanation": "Le « casse temporel » mène à la bataille finale contre Thanos.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0566",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 1,
+    "type": "resume",
+    "prompt": "« Le film où les héros se divisent en deux camps et se mettent sur la figure dans un aéroport allemand. »",
+    "choices": [
+      "Captain America: Civil War",
+      "Avengers : L’Ère d’Ultron",
+      "Avengers: Endgame",
+      "Spider-Man: Far From Home"
+    ],
+    "answer": "Captain America: Civil War",
+    "explanation": "L'équipe de Steve et celle de Tony s'affrontent à Leipzig-Halle.",
+    "tags": ["film:captain-america-civil-war"]
   }
 ]

@@ -550,5 +550,215 @@
     "answer": "Vision",
     "explanation": "Il tend le marteau à Thor comme si de rien n'était, preuve qu'il en est digne.",
     "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0242",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), de quelles couleurs Tony fait-il peindre sa nouvelle armure ?",
+    "choices": ["Rouge et or", "Argent et bleu", "Noir et rouge", "Bleu et blanc"],
+    "answer": "Rouge et or",
+    "explanation": "Il trouve l'argent trop discret et choisit des couleurs flamboyantes.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0243",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), quel pouvoir le sceptre de Loki lui donne-t-il sur ses victimes ?",
+    "choices": [
+      "Contrôler leur esprit",
+      "Les rendre invisibles",
+      "Les transformer en pierre",
+      "Les téléporter"
+    ],
+    "answer": "Contrôler leur esprit",
+    "explanation": "Il s'en sert notamment sur Clint Barton et Erik Selvig.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0244",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, où T'Challa range-t-il son costume quand il ne le porte pas ?",
+    "choices": ["Dans un collier", "Dans une bague", "Dans une montre", "Dans une mallette"],
+    "answer": "Dans un collier",
+    "explanation": "Le costume en nanotechnologie se déploie à partir de son collier.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0245",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Ant-Man (2015), quels insectes Scott Lang apprend-il à commander ?",
+    "choices": ["Des fourmis", "Des guêpes", "Des abeilles", "Des scarabées"],
+    "answer": "Des fourmis",
+    "explanation": "Grâce à un appareil placé près de l'oreille, il communique avec plusieurs espèces de fourmis.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0246",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, quel objet Spider-Man prend-il à Captain America lors de la bataille de l'aéroport ?",
+    "choices": ["Son bouclier", "Son casque", "Sa moto", "Sa radio"],
+    "answer": "Son bouclier",
+    "explanation": "Il le lui arrache avec une toile en se présentant au passage.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0247",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, dans quel métal est façonné le corps de Vision ?",
+    "choices": ["Le vibranium", "L'adamantium", "L'uru", "Le palladium"],
+    "answer": "Le vibranium",
+    "explanation": "Ultron voulait se fabriquer ce corps grâce au vibranium volé à Klaue.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0248",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 3, quel nom porte l'armure aux couleurs du drapeau américain de James Rhodes ?",
+    "choices": ["Iron Patriot", "War Machine", "Iron Monger", "Hulkbuster"],
+    "answer": "Iron Patriot",
+    "explanation": "L'armure War Machine a été repeinte pour l'image du gouvernement.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0249",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, que comprend Thor après la destruction de Mjolnir ?",
+    "choices": [
+      "Que son pouvoir vient de lui, pas du marteau",
+      "Qu'il doit forger une nouvelle arme",
+      "Qu'il a perdu ses pouvoirs",
+      "Que Loki a volé sa force"
+    ],
+    "answer": "Que son pouvoir vient de lui, pas du marteau",
+    "explanation": "Odin lui rappelle qu'il est le dieu du tonnerre, pas le dieu du marteau.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0250",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Homecoming, avec quoi Adrian Toomes fabrique-t-il ses armes ?",
+    "choices": [
+      "Des débris chitauri récupérés après la bataille de New York",
+      "Des armures volées à Stark",
+      "Du vibranium wakandais",
+      "Des pièces de l’Héliporteur"
+    ],
+    "answer": "Des débris chitauri récupérés après la bataille de New York",
+    "explanation": "Évincé du chantier de nettoyage, il garde la technologie extraterrestre.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0251",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor (2011), quel automate géant Loki envoie-t-il sur Terre pour éliminer Thor ?",
+    "choices": ["Le Destructeur", "Ultron", "Kurse", "Surtur"],
+    "answer": "Le Destructeur",
+    "explanation": "L'armure, gardée dans la salle des armes d'Asgard, crache un feu destructeur.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0252",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Au début de Falcon et le Soldat de l'hiver, que fait Sam Wilson du bouclier de Captain America ?",
+    "choices": [
+      "Il le confie à un musée",
+      "Il le donne à Bucky",
+      "Il le détruit",
+      "Il le garde chez lui"
+    ],
+    "answer": "Il le confie à un musée",
+    "explanation": "Il le remet au Smithsonian, ne se sentant pas prêt à le porter.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0253",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 2, quel est le titre de la nouvelle compilation que Peter écoute, cadeau de sa mère ?",
+    "choices": [
+      "« Awesome Mix Vol. 2 »",
+      "« Greatest Hits »",
+      "« Space Party »",
+      "« Mixtape 1988 »"
+    ],
+    "answer": "« Awesome Mix Vol. 2 »",
+    "explanation": "Il avait ouvert le cadeau à la fin du premier film.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0254",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Doctor Strange in the Multiverse of Madness, quel livre bienveillant est présenté comme l'opposé du Darkhold ?",
+    "choices": [
+      "Le livre de Vishanti",
+      "Le livre de Cagliostro",
+      "Le Necronomicon",
+      "Le grimoire de Kamar-Taj"
+    ],
+    "answer": "Le livre de Vishanti",
+    "explanation": "Strange et America espèrent qu'il les aidera à vaincre Wanda.",
+    "tags": ["film:doctor-strange-multiverse-of-madness"]
+  },
+  {
+    "id": "mcu-0255",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, sous quelle forme Tony reçoit-il une armure en plein Grand Prix de Monaco ?",
+    "choices": ["Une mallette", "Une voiture", "Une montre", "Un sac à dos"],
+    "answer": "Une mallette",
+    "explanation": "La valise se déplie et s'assemble autour de lui en quelques secondes.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0256",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, comment Agatha appelle-t-elle la magie de Wanda ?",
+    "choices": ["La magie du chaos", "La magie noire", "La magie runique", "La magie céleste"],
+    "answer": "La magie du chaos",
+    "explanation": "Une magie si rare qu'elle relève de la légende.",
+    "tags": ["serie:wandavision"]
   }
 ]
