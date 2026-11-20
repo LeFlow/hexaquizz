@@ -1513,5 +1513,85 @@
     "answer": "Les 4 Fantastiques : Premiers pas",
     "explanation": "Shalla-Bal, la Surfeuse d'argent, annonce l'arrivée de Galactus.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0695",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J'ai adoré quand le géant vert, devenu un intello à lunettes, prend la pose pour des selfies avec des gamins dans un resto. »",
+    "choices": [
+      "Avengers: Endgame",
+      "Thor: Ragnarok",
+      "Avengers: Infinity War",
+      "L'Incroyable Hulk"
+    ],
+    "answer": "Avengers: Endgame",
+    "explanation": "Bruce Banner a fusionné son intelligence avec la force de Hulk.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0696",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai éclaté de rire quand le dieu de la malice ressort enfin d'un portail en se plaignant d'avoir chuté pendant une demi-heure. »",
+    "choices": ["Thor: Ragnarok", "Avengers", "Loki", "Doctor Strange"],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Doctor Strange le fait tomber dans un portail pendant qu'il discute avec Thor.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0697",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« Le film où le héros, en faisant son jogging, double sans arrêt son futur meilleur pote en lui lançant “à ta gauche”. »",
+    "choices": [
+      "Captain America : Le Soldat de l'hiver",
+      "Captain America: First Avenger",
+      "Avengers: Endgame",
+      "Falcon et le Soldat de l'hiver"
+    ],
+    "answer": "Captain America : Le Soldat de l'hiver",
+    "explanation": "C'est ainsi que Steve rencontre Sam Wilson à Washington.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0698",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où l'assistant informatique de la maison du héros devient un être à la peau rouge et à la cape jaune. »",
+    "choices": [
+      "Avengers : L'Ère d'Ultron",
+      "Iron Man 3",
+      "Captain America: Civil War",
+      "WandaVision"
+    ],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "JARVIS est intégré au corps qui devient Vision.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0699",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J'ai adoré le raton laveur qui veut à tout prix la jambe artificielle d'un prisonnier… juste pour rire. »",
+    "choices": [
+      "Les Gardiens de la Galaxie",
+      "Les Gardiens de la Galaxie Vol. 2",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Les Gardiens de la Galaxie",
+    "explanation": "Pendant l'évasion du Kyln, Rocket réclame la jambe d'un détenu, puis avoue que c'était une blague.",
+    "tags": ["film:les-gardiens-de-la-galaxie"]
   }
 ]

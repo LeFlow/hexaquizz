@@ -1259,5 +1259,368 @@
     "answer": "Shalla-Bal",
     "explanation": "Elle a accepté de servir Galactus pour sauver son peuple.",
     "tags": ["film:les-4-fantastiques-premiers-pas"]
+  },
+  {
+    "id": "mcu-0659",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers (2012), pourquoi Loki se laisse-t-il capturer par les Avengers ?",
+    "choices": [
+      "Pour libérer Hulk à bord de l'Héliporteur",
+      "Pour rencontrer Thor",
+      "Parce que son sceptre ne marchait plus",
+      "Pour négocier avec Nick Fury"
+    ],
+    "answer": "Pour libérer Hulk à bord de l'Héliporteur",
+    "explanation": "Son plan était de semer le chaos de l'intérieur et de diviser l'équipe.",
+    "tags": ["film:avengers"]
+  },
+  {
+    "id": "mcu-0660",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, pourquoi Tony Stark décide-t-il de créer Ultron ?",
+    "choices": [
+      "Après une vision de ses amis morts, provoquée par Wanda",
+      "Sur ordre de Nick Fury",
+      "Pour battre Thor",
+      "Pour remplacer JARVIS"
+    ],
+    "answer": "Après une vision de ses amis morts, provoquée par Wanda",
+    "explanation": "Terrifié par cette vision, il veut une armure pour protéger le monde entier.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0661",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers : L'Ère d'Ultron, qui tue le baron Strucker ?",
+    "choices": ["Ultron", "Wanda Maximoff", "Captain America", "Nick Fury"],
+    "answer": "Ultron",
+    "explanation": "Ultron laisse même un message écrit pour les Avengers.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0662",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, à quoi sert l'algorithme créé par Arnim Zola ?",
+    "choices": [
+      "Repérer les futures menaces pour HYDRA",
+      "Contrôler le Soldat de l’hiver",
+      "Pirater les armures de Stark",
+      "Trouver le Tesseract"
+    ],
+    "answer": "Repérer les futures menaces pour HYDRA",
+    "explanation": "Les héliporteurs du projet Insight devaient éliminer ces millions de personnes.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0663",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Comment se termine Spider-Man: Homecoming ?",
+    "choices": [
+      "Tante May découvre Peter dans son costume",
+      "Peter rejoint les Avengers",
+      "Le Vautour s’évade",
+      "Peter perd son costume pour toujours"
+    ],
+    "answer": "Tante May découvre Peter dans son costume",
+    "explanation": "Le dernier plan montre sa réaction en le voyant.",
+    "tags": ["film:spider-man-homecoming"]
+  },
+  {
+    "id": "mcu-0664",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Thor: Ragnarok, que perd Thor lors de son combat contre Hela ?",
+    "choices": ["Un œil", "Un bras", "Ses pouvoirs", "Sa couronne"],
+    "answer": "Un œil",
+    "explanation": "Il finit le film avec un cache-œil, comme son père Odin.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0665",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Au tout début d'Avengers: Infinity War, quel personnage Thanos tue-t-il ?",
+    "choices": ["Loki", "Heimdall", "Valkyrie", "Korg"],
+    "answer": "Loki",
+    "explanation": "Loki tente un dernier coup de bluff pour sauver Thor.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0666",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, comment Hulk parvient-il à rejoindre la Terre ?",
+    "choices": [
+      "Heimdall l’y envoie grâce au Bifrost",
+      "Doctor Strange ouvre un portail",
+      "Il voyage à bord du Milano",
+      "Il saute depuis le vaisseau de Thanos"
+    ],
+    "answer": "Heimdall l’y envoie grâce au Bifrost",
+    "explanation": "C'est le dernier acte d'Heimdall avant d'être tué par Thanos.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0667",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, sur Titan, quel héros fait échouer le plan pour retirer le gant de Thanos ?",
+    "choices": ["Peter Quill", "Drax", "Nébula", "Spider-Man"],
+    "answer": "Peter Quill",
+    "explanation": "En apprenant la mort de Gamora, il frappe Thanos et le réveille.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0668",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, quels sont les derniers mots de Tony Stark juste avant de claquer des doigts ?",
+    "choices": [
+      "« Je suis Iron Man »",
+      "« Avengers, rassemblement »",
+      "« Je t’aime 3 000 »",
+      "« C’est fini »"
+    ],
+    "answer": "« Je suis Iron Man »",
+    "explanation": "Il reprend la phrase qui terminait le tout premier film.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0669",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther, quel allié de T'Challa le trahit en se rangeant derrière Killmonger ?",
+    "choices": ["W'Kabi", "Okoye", "M'Baku", "Nakia"],
+    "answer": "W'Kabi",
+    "explanation": "Il menait la tribu frontalière et voulait que le Wakanda prenne les armes.",
+    "tags": ["film:black-panther"]
+  },
+  {
+    "id": "mcu-0670",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, que devient la reine Ramonda pendant l'attaque de Talokan ?",
+    "choices": [
+      "Elle se noie en sauvant Riri Williams",
+      "Elle est enlevée par Namor",
+      "Elle devient la Panthère noire",
+      "Elle s’enfuit à Haïti"
+    ],
+    "answer": "Elle se noie en sauvant Riri Williams",
+    "explanation": "Sa mort pousse Shuri à vouloir se venger de Namor.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0671",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin de Shang-Chi et la Légende des Dix Anneaux, que fait Wenwu avant de mourir ?",
+    "choices": [
+      "Il sauve son fils et lui transmet ses anneaux",
+      "Il libère son épouse",
+      "Il détruit Ta Lo",
+      "Il s’enfuit avec Xialing"
+    ],
+    "answer": "Il sauve son fils et lui transmet ses anneaux",
+    "explanation": "Le Dévoreur d'âmes l'emporte, mais il protège Shang-Chi.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0672",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "À la fin des Éternels, que devient Sprite ?",
+    "choices": [
+      "Une humaine, qui peut enfin grandir",
+      "La nouvelle meneuse",
+      "Une statue",
+      "Une Céleste"
+    ],
+    "answer": "Une humaine, qui peut enfin grandir",
+    "explanation": "Sersi utilise ses pouvoirs pour exaucer son souhait.",
+    "tags": ["film:les-eternels"]
+  },
+  {
+    "id": "mcu-0673",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique d'Ant-Man et la Guêpe, que se passe-t-il pendant que Scott est dans le Royaume quantique ?",
+    "choices": [
+      "Hank, Janet et Hope disparaissent en poussière",
+      "Ghost vole le tunnel quantique",
+      "Kang apparaît",
+      "Cassie rétrécit"
+    ],
+    "answer": "Hank, Janet et Hope disparaissent en poussière",
+    "explanation": "Le claquement de doigts de Thanos laisse Scott coincé dans le Royaume quantique.",
+    "tags": ["film:ant-man-et-la-guepe"]
+  },
+  {
+    "id": "mcu-0674",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans WandaVision, que se passe-t-il quand Vision tente de sortir de Westview ?",
+    "choices": [
+      "Il commence à se désintégrer",
+      "Il retrouve la mémoire",
+      "Il devient humain",
+      "Il est capturé par Thanos"
+    ],
+    "answer": "Il commence à se désintégrer",
+    "explanation": "Il n'existe que grâce à la magie de Wanda à l'intérieur de la ville.",
+    "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-0675",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Falcon et le Soldat de l'hiver, qui se cache derrière le mystérieux « Power Broker » ?",
+    "choices": [
+      "Sharon Carter",
+      "Helmut Zemo",
+      "Karli Morgenthau",
+      "Valentina Allegra de Fontaine"
+    ],
+    "answer": "Sharon Carter",
+    "explanation": "Restée en fuite après Civil War, elle a bâti un empire criminel à Madripoor.",
+    "tags": ["serie:falcon-et-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0676",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la série Hawkeye, que découvre finalement Yelena sur la mort de Natasha ?",
+    "choices": [
+      "Qu'elle s'est sacrifiée pour sauver l'univers",
+      "Que Clint l’a tuée",
+      "Qu’elle est vivante",
+      "Que Dreykov l’a tuée"
+    ],
+    "answer": "Qu'elle s'est sacrifiée pour sauver l'univers",
+    "explanation": "Clint lui raconte Vormir, ce qui calme sa soif de vengeance.",
+    "tags": ["serie:hawkeye"]
+  },
+  {
+    "id": "mcu-0677",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Deadpool & Wolverine, quel travail fait Wade Wilson, rangé des costumes ?",
+    "choices": ["Vendeur de voitures", "Chauffeur de taxi", "Barman", "Agent de sécurité"],
+    "answer": "Vendeur de voitures",
+    "explanation": "Il a renoncé à Deadpool… jusqu'à l'arrivée de la TVA.",
+    "tags": ["film:deadpool-et-wolverine"]
+  },
+  {
+    "id": "mcu-0678",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Les Gardiens de la Galaxie Vol. 3, qu'arrive-t-il à la Contre-Terre créée par le Maître de l'Évolution ?",
+    "choices": [
+      "Il la détruit, déçu par sa société « imparfaite »",
+      "Elle devient la nouvelle base des Gardiens",
+      "Elle est vendue au Collectionneur",
+      "Elle fusionne avec Knowhere"
+    ],
+    "answer": "Il la détruit, déçu par sa société « imparfaite »",
+    "explanation": "Les Gardiens ne parviennent qu'à sauver quelques habitants.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-3"]
+  },
+  {
+    "id": "mcu-0679",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin des Gardiens de la Galaxie Vol. 2, comment les Ravageurs rendent-ils hommage à Yondu ?",
+    "choices": [
+      "En illuminant le ciel d'un feu d'artifice avec leurs vaisseaux",
+      "En gravant son nom sur Knowhere",
+      "En baptisant un vaisseau à son nom",
+      "En sifflant tous ensemble"
+    ],
+    "answer": "En illuminant le ciel d'un feu d'artifice avec leurs vaisseaux",
+    "explanation": "Ils reconnaissent ainsi qu'il est resté l'un des leurs.",
+    "tags": ["film:les-gardiens-de-la-galaxie-vol-2"]
+  },
+  {
+    "id": "mcu-0680",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin d'Iron Man 3, qui achève Aldrich Killian ?",
+    "choices": ["Pepper Potts", "Tony Stark", "James Rhodes", "Happy Hogan"],
+    "answer": "Pepper Potts",
+    "explanation": "Exposée à Extremis, elle a obtenu des pouvoirs et sauve Tony.",
+    "tags": ["film:iron-man-3"]
+  },
+  {
+    "id": "mcu-0681",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "À la fin d'Avengers: Endgame, à qui Thor confie-t-il la direction du Nouvel Asgard ?",
+    "choices": ["Valkyrie", "Korg", "Loki", "Heimdall"],
+    "answer": "Valkyrie",
+    "explanation": "Thor préfère partir avec les Gardiens de la Galaxie.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0682",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Brave New World, quel ancien super-soldat est accusé à tort d'avoir tenté d'assassiner le président ?",
+    "choices": ["Isaiah Bradley", "Bucky Barnes", "John Walker", "Joaquin Torres"],
+    "answer": "Isaiah Bradley",
+    "explanation": "Manipulé à son insu, il est emprisonné ; Sam veut prouver son innocence.",
+    "tags": ["film:captain-america-brave-new-world"]
   }
 ]

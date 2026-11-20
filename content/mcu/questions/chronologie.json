@@ -961,5 +961,182 @@
     "answer": "Captain America: Civil War",
     "explanation": "T'Challa entre en scène deux ans avant son propre film.",
     "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0683",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Loki apparaît-il pour la première fois ?",
+    "choices": ["Thor", "Avengers", "Thor : Le Monde des ténèbres", "Iron Man 2"],
+    "answer": "Thor",
+    "explanation": "Loki est le méchant de Thor (2011), avant de revenir dans Avengers.",
+    "tags": ["film:thor"]
+  },
+  {
+    "id": "mcu-0684",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans quel film Vision apparaît-il pour la première fois ?",
+    "choices": [
+      "Avengers : L'Ère d'Ultron",
+      "Avengers",
+      "Captain America: Civil War",
+      "WandaVision"
+    ],
+    "answer": "Avengers : L'Ère d'Ultron",
+    "explanation": "Vision naît du corps conçu par Ultron, de JARVIS et de la Pierre de l'Esprit.",
+    "tags": ["film:avengers-l-ere-d-ultron"]
+  },
+  {
+    "id": "mcu-0685",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel autre film que les siens Doctor Strange aide-t-il Thor et Loki à retrouver Odin ?",
+    "choices": [
+      "Thor: Ragnarok",
+      "Avengers: Infinity War",
+      "Spider-Man: No Way Home",
+      "Thor : Le Monde des ténèbres"
+    ],
+    "answer": "Thor: Ragnarok",
+    "explanation": "Il les reçoit dans son sanctuaire de New York, avant de leur indiquer la Norvège.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0686",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2021 ?",
+    "choices": ["4", "2", "3", "5"],
+    "answer": "4",
+    "explanation": "Black Widow, Shang-Chi, Les Éternels et Spider-Man: No Way Home.",
+    "tags": [
+      "film:black-widow",
+      "film:shang-chi",
+      "film:les-eternels",
+      "film:spider-man-no-way-home"
+    ]
+  },
+  {
+    "id": "mcu-0687",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2023 ?",
+    "choices": ["3", "2", "4", "5"],
+    "answer": "3",
+    "explanation": "Quantumania, Les Gardiens de la Galaxie Vol. 3 et The Marvels.",
+    "tags": [
+      "film:ant-man-et-la-guepe-quantumania",
+      "film:les-gardiens-de-la-galaxie-vol-3",
+      "film:the-marvels"
+    ]
+  },
+  {
+    "id": "mcu-0688",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Combien de films du MCU sont sortis au cinéma en 2025 ?",
+    "choices": ["3", "1", "2", "4"],
+    "answer": "3",
+    "explanation": "Captain America: Brave New World, Thunderbolts* et Les 4 Fantastiques : Premiers pas.",
+    "tags": [
+      "film:captain-america-brave-new-world",
+      "film:thunderbolts",
+      "film:les-4-fantastiques-premiers-pas"
+    ]
+  },
+  {
+    "id": "mcu-0689",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Lequel de ces films est sorti en premier ?",
+    "choices": [
+      "Black Panther: Wakanda Forever",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Les Gardiens de la Galaxie Vol. 3",
+      "The Marvels"
+    ],
+    "answer": "Black Panther: Wakanda Forever",
+    "explanation": "Wakanda Forever (fin 2022), Quantumania (début 2023), Les Gardiens Vol. 3 (printemps 2023), The Marvels (fin 2023).",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0690",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au tout début d'Avengers: Infinity War, combien de Pierres d'Infinité Thanos possède-t-il déjà ?",
+    "choices": ["1", "0", "2", "3"],
+    "answer": "1",
+    "explanation": "Il a pris la Pierre du Pouvoir en ravageant Xandar ; il obtient ensuite celle de l'Espace grâce à Loki.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0691",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Endgame, en quelle année Natasha et Clint se rendent-ils sur Vormir ?",
+    "choices": ["2014", "2012", "2013", "2018"],
+    "answer": "2014",
+    "explanation": "Ils partent avec Nébula et Rhodey, qui, eux, s'arrêtent sur Morag.",
+    "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0692",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, en quelle année Carol Danvers perd-elle la mémoire dans le crash de l'avion de Wendy Lawson ?",
+    "choices": ["1989", "1985", "1992", "1995"],
+    "answer": "1989",
+    "explanation": "Six ans avant les événements du film, qui se déroule en 1995.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0693",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année se déroule la scène d'ouverture d'Ant-Man (2015), où Hank Pym quitte le SHIELD ?",
+    "choices": ["1989", "1979", "1995", "2001"],
+    "answer": "1989",
+    "explanation": "Il refuse que sa technologie tombe entre les mains du SHIELD.",
+    "tags": ["film:ant-man"]
+  },
+  {
+    "id": "mcu-0694",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, où et quand se déroule la scène d'ouverture avec la fausse famille de Natasha ?",
+    "choices": [
+      "En Ohio, en 1995",
+      "À Moscou, en 1989",
+      "À Budapest, en 2001",
+      "En Sibérie, en 1991"
+    ],
+    "answer": "En Ohio, en 1995",
+    "explanation": "La famille d'espions doit fuir précipitamment vers Cuba.",
+    "tags": ["film:black-widow"]
   }
 ]

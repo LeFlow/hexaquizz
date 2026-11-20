@@ -866,5 +866,121 @@
     "answer": "Son armure gèle",
     "explanation": "Il s'en souviendra pour vaincre Obadiah Stane, dont l'armure a le même défaut.",
     "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0651",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Quel est le nom de code du harnais à ailes mécaniques de Sam Wilson ?",
+    "choices": ["EXO-7 Falcon", "Mark 42", "Projet Insight", "Iron Patriot"],
+    "answer": "EXO-7 Falcon",
+    "explanation": "Sam l'utilisait déjà dans l'armée, avant de rencontrer Steve Rogers.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0652",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, de quoi est faite la nouvelle armure de Tony Stark ?",
+    "choices": ["De nanotechnologie", "De vibranium", "D'adamantium", "D'uru"],
+    "answer": "De nanotechnologie",
+    "explanation": "Elle se forme à partir d'un petit boîtier sur sa poitrine.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0653",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Infinity War, quel nouveau costume Tony offre-t-il à Spider-Man ?",
+    "choices": [
+      "L'armure Iron Spider",
+      "Le costume furtif",
+      "Le costume de Ronin",
+      "L'armure War Machine"
+    ],
+    "answer": "L'armure Iron Spider",
+    "explanation": "Le costume se déploie automatiquement quand Peter est aspiré vers le vaisseau.",
+    "tags": ["film:avengers-infinity-war"]
+  },
+  {
+    "id": "mcu-0654",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man 2, quel objet historique Tony utilise-t-il pour caler son accélérateur de particules ?",
+    "choices": [
+      "Un prototype du bouclier de Captain America",
+      "Le marteau de Thor",
+      "Le Tesseract",
+      "Une maquette de la Stark Expo"
+    ],
+    "answer": "Un prototype du bouclier de Captain America",
+    "explanation": "Il le trouve dans les affaires de son père, Howard Stark.",
+    "tags": ["film:iron-man-2"]
+  },
+  {
+    "id": "mcu-0655",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Iron Man (2008), quel objet Pepper fait-elle encadrer pour Tony ?",
+    "choices": [
+      "Son premier réacteur Arc",
+      "Une photo de Howard Stark",
+      "Le casque de la Mark I",
+      "Une couverture de magazine"
+    ],
+    "answer": "Son premier réacteur Arc",
+    "explanation": "Elle y ajoute une inscription sur la preuve que Tony Stark a un cœur.",
+    "tags": ["film:iron-man"]
+  },
+  {
+    "id": "mcu-0656",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans la scène post-générique d'Avengers: Infinity War, quel objet Nick Fury utilise-t-il juste avant de disparaître ?",
+    "choices": ["Un bipeur", "Un téléphone satellite", "Une montre", "Une radio"],
+    "answer": "Un bipeur",
+    "explanation": "L'écran affiche le symbole de Captain Marvel, qu'il vient d'appeler à l'aide.",
+    "tags": ["film:avengers-infinity-war", "film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0657",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Shang-Chi et la Légende des Dix Anneaux, quelle arme Xialing manie-t-elle avec talent ?",
+    "choices": ["Une dague au bout d’une corde", "Un arc", "Deux sabres", "Un bâton de combat"],
+    "answer": "Une dague au bout d’une corde",
+    "explanation": "Elle a appris à se battre seule, en observant les entraînements de son frère.",
+    "tags": ["film:shang-chi"]
+  },
+  {
+    "id": "mcu-0658",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, de quel vêtement Yelena est-elle très fière ?",
+    "choices": [
+      "Son gilet à nombreuses poches",
+      "Sa veste en cuir",
+      "Ses bottes de combat",
+      "Sa tenue de veuve"
+    ],
+    "answer": "Son gilet à nombreuses poches",
+    "explanation": "Elle vante ses poches à Natasha, qui ne comprend pas l'enthousiasme.",
+    "tags": ["film:black-widow"]
   }
 ]

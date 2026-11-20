@@ -987,5 +987,142 @@
     "answer": "Dans un chalet au bord d’un lac",
     "explanation": "Tony s'y est retiré après le claquement de doigts.",
     "tags": ["film:avengers-endgame"]
+  },
+  {
+    "id": "mcu-0640",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America : Le Soldat de l'hiver, quel musée de Washington consacre une exposition à Captain America ?",
+    "choices": ["Le Smithsonian", "Le Pentagone", "Le Lincoln Memorial", "Le Capitole"],
+    "answer": "Le Smithsonian",
+    "explanation": "Steve y découvre son propre passé, en civil, casquette sur la tête.",
+    "tags": ["film:captain-america-le-soldat-de-l-hiver"]
+  },
+  {
+    "id": "mcu-0641",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Thor : Le Monde des ténèbres, de quel royaume sont originaires les Elfes noirs ?",
+    "choices": ["Svartalfheim", "Jotunheim", "Muspelheim", "Vanaheim"],
+    "answer": "Svartalfheim",
+    "explanation": "Malekith y a été vaincu des millénaires plus tôt par le père d'Odin.",
+    "tags": ["film:thor-le-monde-des-tenebres"]
+  },
+  {
+    "id": "mcu-0642",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Au début de Thor: Ragnarok, dans quel royaume de feu Thor est-il retenu par Surtur ?",
+    "choices": ["Muspelheim", "Svartalfheim", "Niflheim", "Sakaar"],
+    "answer": "Muspelheim",
+    "explanation": "Thor s'évade en récupérant la couronne de Surtur.",
+    "tags": ["film:thor-ragnarok"]
+  },
+  {
+    "id": "mcu-0643",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, dans quelle ville Carol Danvers s'écrase-t-elle en arrivant sur Terre ?",
+    "choices": ["Los Angeles", "New York", "Washington", "La Nouvelle-Orléans"],
+    "answer": "Los Angeles",
+    "explanation": "Elle traverse le toit d'un vidéoclub.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0644",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain Marvel, où se cache le laboratoire secret de Mar-Vell ?",
+    "choices": [
+      "En orbite autour de la Terre",
+      "Au fond du Pacifique",
+      "Sur Hala",
+      "Dans le désert du Nevada"
+    ],
+    "answer": "En orbite autour de la Terre",
+    "explanation": "Camouflé, il abrite des réfugiés skrulls… et le Tesseract.",
+    "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-0645",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, dans quelle région se trouve la base d'HYDRA où sont gardés d'autres Soldats de l'hiver ?",
+    "choices": ["La Sibérie", "L'Antarctique", "La Sokovie", "L'Alaska"],
+    "answer": "La Sibérie",
+    "explanation": "Zemo y attire Steve, Bucky et Tony pour la révélation finale.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0646",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Captain America: Civil War, dans quelle ville Bucky Barnes se cache-t-il avant d'être retrouvé ?",
+    "choices": ["Bucarest", "Vienne", "Berlin", "Budapest"],
+    "answer": "Bucarest",
+    "explanation": "Il y vit dans un petit appartement, sous une fausse identité.",
+    "tags": ["film:captain-america-civil-war"]
+  },
+  {
+    "id": "mcu-0647",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Spider-Man: Far From Home, dans quelle ville Mysterio piège-t-il Peter dans une série d'illusions ?",
+    "choices": ["Berlin", "Prague", "Venise", "Londres"],
+    "answer": "Berlin",
+    "explanation": "Peter finit percuté par un train, avant de se réveiller aux Pays-Bas.",
+    "tags": ["film:spider-man-far-from-home"]
+  },
+  {
+    "id": "mcu-0648",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Black Widow, dans quelle ville Natasha retrouve-t-elle sa « sœur » Yelena ?",
+    "choices": ["Budapest", "Prague", "Moscou", "Vienne"],
+    "answer": "Budapest",
+    "explanation": "Une ville déjà évoquée par Natasha et Clint dans Avengers.",
+    "tags": ["film:black-widow"]
+  },
+  {
+    "id": "mcu-0649",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Black Panther: Wakanda Forever, dans quel pays Nakia s'est-elle installée avec le fils de T'Challa ?",
+    "choices": ["Haïti", "Cuba", "Le Sénégal", "La Jamaïque"],
+    "answer": "Haïti",
+    "explanation": "Elle y élève Toussaint, loin des pressions du trône.",
+    "tags": ["film:black-panther-wakanda-forever"]
+  },
+  {
+    "id": "mcu-0650",
+    "theme": "mcu",
+    "category": "lieux",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans la série Loki, dans quelle ville antique Loki et Mobius se rendent-ils juste avant l'éruption du Vésuve ?",
+    "choices": ["Pompéi", "Rome", "Athènes", "Babylone"],
+    "answer": "Pompéi",
+    "explanation": "Loki y teste une théorie sur les variantes qui se cachent dans les apocalypses.",
+    "tags": ["serie:loki"]
   }
 ]
