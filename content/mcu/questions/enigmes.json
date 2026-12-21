@@ -2812,5 +2812,111 @@
     "answer": "Billy",
     "explanation": "🎱 une bille + 🛏️ un lit : « bille-lit ».",
     "tags": ["serie:wandavision"]
+  },
+  {
+    "id": "mcu-1437",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« J’ai halluciné quand le masque du grand méchant tombe… et que dessous, c’est la tête de Tony ! »",
+    "choices": [
+      "Avengers: Doomsday",
+      "Avengers: Endgame",
+      "Iron Man 3",
+      "Spider-Man: Far From Home"
+    ],
+    "answer": "Avengers: Doomsday",
+    "explanation": "Thor démasque le Docteur Doom et découvre le visage de Tony Stark.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1438",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "💥🌍 🎭 👑",
+    "hint": "Un film de 2026",
+    "answer": "Avengers: Doomsday",
+    "acceptedAnswers": ["Doomsday"],
+    "explanation": "💥🌍 les incursions entre Terres ; 🎭 le masque du Docteur Doom ; 👑 son règne de Dieu-Empereur.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1500",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "👨‍🔬 🐜 📞 👧",
+    "hint": "Un héros qui se sacrifie dans Avengers: Doomsday",
+    "answer": "Scott Lang",
+    "acceptedAnswers": ["Ant-Man"],
+    "explanation": "👨‍🔬 le savant malgré lui ; 🐜 Ant-Man ; 📞 son dernier appel ; 👧 à sa fille Cassie.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1501",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "emoji",
+    "prompt": "⚡ 🙏 👴 💪",
+    "hint": "Un héros d’Avengers: Doomsday",
+    "answer": "Thor",
+    "explanation": "⚡ le dieu du tonnerre ; 🙏 sa prière ; 👴 adressée à Odin ; 💪 qui lui accorde sa force.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1502",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 2,
+    "type": "resume",
+    "prompt": "« J’ai craqué quand Ant-Man appelle sa fille juste avant d’y passer… »",
+    "choices": [
+      "Avengers: Doomsday",
+      "Ant-Man et la Guêpe : Quantumania",
+      "Avengers: Endgame",
+      "Captain America: Civil War"
+    ],
+    "answer": "Avengers: Doomsday",
+    "explanation": "Scott Lang meurt en détruisant le canon de la Terre-828.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1503",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Le film où Steve se retrouve gladiateur à la fin, j’étais pas prêt ! »",
+    "choices": [
+      "Avengers: Doomsday",
+      "Thor: Ragnarok",
+      "Captain America: Brave New World",
+      "Avengers: Infinity War"
+    ],
+    "answer": "Avengers: Doomsday",
+    "explanation": "Doom lui réserve ce châtiment sur Battleworld.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1504",
+    "theme": "mcu",
+    "category": "enigmes",
+    "difficulty": 3,
+    "type": "resume",
+    "prompt": "« Voir des robots géants débarquer pour chasser les mutants à côté des Avengers, quel choc ! »",
+    "choices": [
+      "Avengers: Doomsday",
+      "Deadpool & Wolverine",
+      "Avengers: L’Ère d’Ultron",
+      "The Marvels"
+    ],
+    "answer": "Avengers: Doomsday",
+    "explanation": "Doom active les Sentinelles contre les X-Men.",
+    "tags": ["film:avengers-doomsday"]
   }
 ]

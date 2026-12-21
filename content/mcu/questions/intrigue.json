@@ -3419,5 +3419,213 @@
     "answer": "Elle est sa demi-sœur",
     "explanation": "Tous deux sont des enfants d’Ego.",
     "tags": ["serie:les-gardiens-de-la-galaxie-joyeuses-fetes"]
+  },
+  {
+    "id": "mcu-1429",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "ouverte",
+    "prompt": "Dans Avengers: Doomsday, comment appelle-t-on les collisions entre univers qui menacent le multivers ?",
+    "answer": "Des incursions",
+    "acceptedAnswers": ["Incursion", "Les incursions"],
+    "explanation": "Chaque incursion met en danger les deux Terres concernées.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1430",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel drame personnel le Docteur Doom impute-t-il à l’arrivée de Steve et Peggy ?",
+    "choices": [
+      "La mort de sa femme et de son fils",
+      "La mort de sa mère",
+      "La destruction de son armure",
+      "La perte de son trône"
+    ],
+    "answer": "La mort de sa femme et de son fils",
+    "explanation": "L’accident l’a aussi défiguré.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1431",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel visage Thor découvre-t-il sous le masque du Docteur Doom ?",
+    "choices": [
+      "Celui de Tony Stark",
+      "Celui de Steve Rogers",
+      "Celui de Loki",
+      "Celui de Reed Richards"
+    ],
+    "answer": "Celui de Tony Stark",
+    "acceptedAnswers": ["Tony Stark"],
+    "explanation": "Le Docteur Doom tue ensuite Thor.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1432",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel pouvoir Thor reçoit-il après avoir prié Odin ?",
+    "choices": [
+      "La Force d’Odin",
+      "Le pouvoir du Phénix",
+      "La Force de l’Enigma",
+      "Le pouvoir de la Pierre de Puissance"
+    ],
+    "answer": "La Force d’Odin",
+    "acceptedAnswers": ["Odinforce"],
+    "explanation": "Odin répond à la prière de son fils.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1433",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "À la fin d’Avengers: Doomsday, les héros parviennent à vaincre le Docteur Doom.",
+    "answer": false,
+    "explanation": "Doom l’emporte et crée Battleworld, où il règne en Dieu-Empereur.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1434",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans le monde créé par le Docteur Doom, quel sort est réservé à Steve Rogers ?",
+    "choices": [
+      "Il est forcé de combattre comme gladiateur",
+      "Il devient le bras droit de Doom",
+      "Il est renvoyé en 1945",
+      "Il prend la tête des Quatre Fantastiques"
+    ],
+    "answer": "Il est forcé de combattre comme gladiateur",
+    "explanation": "Son histoire reste ouverte pour la suite.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1487",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, pourquoi Loki avait-il aidé Steve Rogers et Peggy Carter à changer de Terre ?",
+    "choices": [
+      "Pour échapper au Tribunal des Variations Anachroniques",
+      "Pour fuir Thanos",
+      "Pour échapper à HYDRA",
+      "Pour éviter un procès au Wakanda"
+    ],
+    "answer": "Pour échapper au Tribunal des Variations Anachroniques",
+    "explanation": "Il les a installés sur la Terre-828.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1488",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, qu’est-ce qui pousse Thor à partir à la recherche de Loki ?",
+    "choices": ["Un rêve", "Un message d’Odin", "Un appel de Mobius", "Une prophétie de Heimdall"],
+    "answer": "Un rêve",
+    "explanation": "Il part ensuite avec Steve Rogers.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1489",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel héros accompagne Thor à la recherche de Loki ?",
+    "choices": ["Steve Rogers", "Sam Wilson", "Scott Lang", "Reed Richards"],
+    "answer": "Steve Rogers",
+    "explanation": "Ils découvrent le corps de Loki à Yggdrasil.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1490",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, que fait le Docteur Doom des canons à plasma de la Terre-616 et de la Terre-828 ?",
+    "choices": [
+      "Il les braque sur la Terre des X-Men",
+      "Il les détruit",
+      "Il les confie aux Avengers",
+      "Il les vise sur Asgard"
+    ],
+    "answer": "Il les braque sur la Terre des X-Men",
+    "explanation": "Il en prend le contrôle pour frapper ce troisième monde.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1491",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, comment Cyclope meurt-il ?",
+    "choices": [
+      "En se sacrifiant pour que les autres puissent fuir",
+      "En détruisant le canon de la Terre-828",
+      "En combattant Thor",
+      "En désamorçant une bombe"
+    ],
+    "answer": "En se sacrifiant pour que les autres puissent fuir",
+    "explanation": "Il se sacrifie lorsque Doom frappe la Terre-10005.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1492",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Doomsday, Steve Rogers et Peggy Carter ont un fils prénommé James.",
+    "answer": true,
+    "explanation": "La famille vivait sur la Terre-828.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1493",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel titre le Docteur Doom porte-t-il dans le monde qu’il a créé ?",
+    "choices": ["Dieu-Empereur", "Roi des Rois", "Maître du Temps", "Protecteur Suprême"],
+    "answer": "Dieu-Empereur",
+    "explanation": "Il règne sur Battleworld.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1494",
+    "theme": "mcu",
+    "category": "intrigue",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, à partir de quoi le Docteur Doom façonne-t-il son nouveau monde ?",
+    "choices": [
+      "Des réalités en collision",
+      "Des ruines d’Asgard",
+      "Du Royaume Quantique",
+      "De la planète Titan"
+    ],
+    "answer": "Des réalités en collision",
+    "explanation": "Il utilise le cœur de Loki pour son rituel.",
+    "tags": ["film:avengers-doomsday"]
   }
 ]

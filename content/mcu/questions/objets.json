@@ -2034,5 +2034,95 @@
     "answer": "La Bloodstone",
     "explanation": "Elle confère de grands pouvoirs à celui qui la porte.",
     "tags": ["serie:werewolf-by-night"]
+  },
+  {
+    "id": "mcu-1426",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, qu’est-ce que le Docteur Doom a dérobé à Loki pour provoquer les incursions ?",
+    "choices": ["Son Cœur-Monde", "Son sceptre", "Le Tesseract", "Son casque à cornes"],
+    "answer": "Son Cœur-Monde",
+    "acceptedAnswers": ["World Heart"],
+    "explanation": "En anglais, le « World Heart ».",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1427",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quelles armes le Docteur Doom demande-t-il aux Quatre Fantastiques de fabriquer ?",
+    "choices": [
+      "Des canons à plasma",
+      "Des robots Sentinelles",
+      "Des armures Iron Man",
+      "Des gants d’Infinité"
+    ],
+    "answer": "Des canons à plasma",
+    "explanation": "Trois canons sont installés sur trois Terres, puis Doom en prend le contrôle.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1428",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Doomsday, les canons à plasma sont installés sur trois Terres différentes.",
+    "answer": true,
+    "explanation": "Le Docteur Doom en prend ensuite le contrôle.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1483",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quelles machines chasseuses de mutants le Docteur Doom active-t-il contre les X-Men ?",
+    "choices": ["Les Sentinelles", "Les Doombots", "Les drones Chitauris", "Les Destructeurs"],
+    "answer": "Les Sentinelles",
+    "acceptedAnswers": ["Sentinelles"],
+    "explanation": "Plusieurs X-Men sont tués.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1484",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, quel objet Steve Rogers ne parvient-il pas à manier face au Docteur Doom ?",
+    "choices": ["Mjolnir", "Stormbreaker", "Son bouclier", "Le Tesseract"],
+    "answer": "Mjolnir",
+    "explanation": "Le marteau de Thor lui résiste.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1485",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans Avengers: Doomsday, à bord de quoi la variante de Tony Stark arrive-t-elle sur le nouveau monde ?",
+    "choices": ["Un petit vaisseau spatial", "Une armure volante", "Un Quinjet", "Le Bifrost"],
+    "answer": "Un petit vaisseau spatial",
+    "acceptedAnswers": ["Une navette", "Un vaisseau"],
+    "explanation": "L’appareil vient de la Terre-1438 et s’écrase.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1486",
+    "theme": "mcu",
+    "category": "objets",
+    "difficulty": 2,
+    "type": "vrai-faux",
+    "prompt": "Dans Avengers: Doomsday, le Docteur Doom a arraché le cœur de Loki.",
+    "answer": true,
+    "explanation": "Ce « Cœur-Monde » lui permet de déclencher l’effondrement puis son rituel.",
+    "tags": ["film:avengers-doomsday"]
   }
 ]

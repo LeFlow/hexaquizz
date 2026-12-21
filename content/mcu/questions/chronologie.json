@@ -2149,5 +2149,101 @@
     "answer": "1995",
     "explanation": "Carol s’écrase dans un vidéoclub de Los Angeles cette année-là.",
     "tags": ["film:captain-marvel"]
+  },
+  {
+    "id": "mcu-1435",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 1,
+    "type": "qcm",
+    "prompt": "En quelle année Avengers: Doomsday est-il sorti au cinéma ?",
+    "choices": ["2026", "2024", "2025", "2023"],
+    "answer": "2026",
+    "explanation": "Il est sorti en France le 16 décembre 2026.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1436",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Quel film Avengers doit faire directement suite à Avengers: Doomsday ?",
+    "choices": [
+      "Avengers: Secret Wars",
+      "Avengers: The Kang Dynasty",
+      "Avengers: Endgame",
+      "Avengers: Battleworld"
+    ],
+    "answer": "Avengers: Secret Wars",
+    "acceptedAnswers": ["Secret Wars"],
+    "explanation": "Sa sortie est annoncée pour décembre 2027.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1495",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Sous quel titre le cinquième film Avengers a-t-il d’abord été annoncé, avant de devenir Avengers: Doomsday ?",
+    "choices": [
+      "Avengers: The Kang Dynasty",
+      "Avengers: Secret Invasion",
+      "Avengers: Time Runs Out",
+      "Avengers Forever"
+    ],
+    "answer": "Avengers: The Kang Dynasty",
+    "explanation": "Le projet a changé après l’éviction de Jonathan Majors, qui jouait Kang.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1496",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année le titre Avengers: Doomsday a-t-il été dévoilé, au Comic-Con de San Diego ?",
+    "choices": ["2024", "2022", "2023", "2025"],
+    "answer": "2024",
+    "explanation": "Le retour des frères Russo et de Robert Downey Jr. a été annoncé en même temps.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1497",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "En quelle année a commencé le tournage d’Avengers: Doomsday ?",
+    "choices": ["2025", "2023", "2024", "2026"],
+    "answer": "2025",
+    "explanation": "Il s’est déroulé d’avril à septembre.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1498",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 2,
+    "type": "qcm",
+    "prompt": "Quel était le précédent film Avengers réalisé par les frères Russo avant Avengers: Doomsday ?",
+    "choices": ["Avengers: Endgame", "Avengers: Infinity War", "L’Ère d’Ultron", "Avengers"],
+    "answer": "Avengers: Endgame",
+    "explanation": "Endgame est sorti en 2019.",
+    "tags": ["film:avengers-doomsday"]
+  },
+  {
+    "id": "mcu-1499",
+    "theme": "mcu",
+    "category": "chronologie",
+    "difficulty": 3,
+    "type": "qcm",
+    "prompt": "Dans quel pays se trouvent les studios Pinewood où Avengers: Doomsday a été principalement tourné ?",
+    "choices": ["En Angleterre", "Aux États-Unis", "En Australie", "Au Canada"],
+    "answer": "En Angleterre",
+    "acceptedAnswers": ["Royaume-Uni"],
+    "explanation": "Des scènes ont aussi été tournées à Bahreïn.",
+    "tags": ["film:avengers-doomsday"]
   }
 ]
